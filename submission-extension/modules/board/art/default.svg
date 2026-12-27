@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>상대 기본 프로필</title>
+  <defs>
+    <clipPath id="portrait">
+      <circle cx="32" cy="32" r="32"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#portrait)">
+    <path fill="#ffca65" d="M0 0h64v64H0z"/>
+    <path fill="#ec9339" d="M60 9Q47 47 0 46v18h64V9Z"/>
+    <g stroke="#193850" stroke-width="3.6" stroke-linejoin="round">
+      <path fill="#c4452d" d="M6 66C8 50 18 42 32 42s24 8 26 24Z"/>
+      <path fill="#fff4db" d="M21 44 32 56l11-12-11-5Z"/>
+      <path fill="#fff4db" d="M13 27C13 16 21 8 32 8s19 8 19 19-8 18-19 18-19-7-19-18Z"/>
+    </g>
+    <path fill="#edc385" d="M46 17c3 15-9 26-25 23 7 5 18 4 24-2 5-5 6-14 1-21Z"/>
+    <g fill="none" stroke="#193850" stroke-linecap="round">
+      <path stroke-width="4.4" d="M25 24v3m14-3v3"/>
+      <path stroke-width="3.2" d="M27 33q5 5 10 0"/>
+    </g>
+  </g>
+</svg>

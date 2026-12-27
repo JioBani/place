@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#193850" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <title>질문 · 한마디</title>
+  <g id="speech">
+    <path fill="#193850" d="M27 6C1 9-3 46 19 49l-5 10 18-9c34-3 31-48-5-44Z" stroke="none"/>
+    <path d="M20 22c0-11 19-12 19-2 0 6-9 5-9 11m0 8v.3" stroke="#f7edd5" stroke-width="6"/>
+  </g>
+  <path stroke="#c4452d" d="m48 46 7 6m-3-13 8 3M41 50l3 8"/>
+</svg>

@@ -1,0 +1,19 @@
+/* board.css 위에 세 결과 칸의 자수 테두리를 덧입히고 가운데는 차례 표시를 위해 비워 둔다. */
+.spread [data-by="me"]      { --emblem: url("assets/art/slot-sun.svg") }
+.spread [data-by="partner"] { --emblem: url("assets/art/slot-moon.svg") }
+.spread [data-by="middle"]  { --emblem: url("assets/art/slot-star.svg") }
+.spread .empty .tile::before {
+  content: "";
+  inset: 0;
+  border: 0;
+  background: url("assets/art/slot-embroidery.svg") center / 100% 100% no-repeat,
+              var(--emblem) center / 53% auto no-repeat;
+  opacity: .58;
+}
+.spread .pending.empty .tile::before {
+  --emblem: none;
+  opacity: .74;
+}
+#viewer .medallion {
+  background-image: url("assets/art/reveal-halo.svg");
+}

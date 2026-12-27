@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="36" viewBox="0 0 92 36"
+     stroke="#1b2036" stroke-width="4.5" stroke-linejoin="round">
+  <title>가로 레일의 이동부</title>
+  <path fill="#72789a" d="M15 0H77V26Q77 30 72 30Q45 27 21 30Q15 29 15 26Z"/>
+  <path fill="#3d4e76" stroke="none" d="M17 2H48V26L18 27Z"/>
+  <path fill="#9c9bad" stroke="none" d="M63 3H70V27H63Z"/>
+  <path d="M14 3H78" stroke="#252944"/>
+</svg>

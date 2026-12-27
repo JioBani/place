@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360">
+  <defs>
+    <filter id="flecks" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="23" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <pattern id="paper" patternUnits="userSpaceOnUse" width="144" height="144">
+      <rect width="144" height="144" filter="url(#flecks)"/>
+    </pattern>
+    <path id="heart" d="M0 13C-4 10-15 3-15-4A8 8 0 0 1 0-8A8 8 0 0 1 15-4C15 3 4 10 0 13Z"/>
+  </defs>
+  <rect width="540" height="360" rx="22" fill="#fffaf0"/>
+  <g transform="translate(270 32)" fill="#d92e40">
+    <path d="M-20 2Q-25-14-1-14Q22-14 21-1C20 10 4 13-6 10L-18 15Q-20 16-19 13L-17 6Z" transform="rotate(-4)"/>
+    <g fill="#fffaf0">
+      <circle cx="-10" cy="-1" r="2.6"/>
+      <circle cy="-1" r="2.6"/>
+      <circle cx="10" cy="-1" r="2.6"/>
+    </g>
+  </g>
+  <g transform="translate(270 330) scale(.65)">
+    <use href="#heart" x="-9" fill="#ff9986"/>
+    <use href="#heart" x="9" fill="#e53440"/>
+  </g>
+  <rect width="540" height="360" rx="22" fill="url(#paper)" opacity="0.155"/>
+</svg>

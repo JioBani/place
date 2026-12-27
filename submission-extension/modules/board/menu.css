@@ -1,0 +1,81 @@
+/* 게임이 들어가는 자리. 전송 안내줄이 보이면 그 높이(40px)만큼 줄인다. */
+#stage>div {width:100%;height:100%}
+:host,#stage,main {display:block;width:100%;height:100%}
+:host{position:relative}
+#stage:has(+ #delivery:not([hidden])){height:calc(100% - 40px)}
+/* 전송 안내줄. data-state는 delivery.js가 바꾼다. */
+#delivery{height:40px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 10px;color:#17364b;background:#fff9e9;border-top:1px solid #17364b38;font:600 clamp(12px,1.55vw,14px)/1.3 Pretendard,"Malgun Gothic",sans-serif;letter-spacing:-.035em}
+#deliveryText{display:flex;align-items:center;gap:8px;word-break:keep-all}
+#deliveryText:before{content:"";width:8px;height:8px;border-radius:50%;background:#7a888b;flex:none}
+#delivery[data-state=sending] span:before{background:transparent;border:2px solid #17364b40;border-top-color:#17364b}
+#delivery[data-state=sent] span:before{background:#187969}
+#delivery:is([data-state=not-sent],[data-state=unknown]) span:before{background:#ba4328}
+#delivery button{flex:none;background:#17364b;color:#fff9e9;padding:6px 14px;border-radius:20px;min-height:30px}
+#delivery button:hover{background:#285777}
+@media(prefers-reduced-motion:no-preference){
+  #delivery[data-state=sending] span:before{animation:spin .86s linear infinite}
+  :host([data-covered]) #delivery[data-state=sending] span:before{animation-play-state:paused}
+  @keyframes spin{to{transform:rotate(360deg)}}
+}
+/* 게임을 준비하는 동안. 크기는 잴 수 있지만 보이지 않는다. */
+#stage[aria-busy]{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+/* 게임 목록 */
+main,dialog{color:#17364b;font:16px "Malgun Gothic",sans-serif;letter-spacing:-.04em}
+main{display:flex;flex-direction:column;overflow:auto;isolation:isolate;background:#f1e4c8}
+main>img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+header{height:clamp(56px,9vh,90px);display:flex;align-items:center;gap:14px;font-weight:bold;background:#17161f;color:white;padding:0 2.2vw;flex:none}
+button{appearance:none;background:none;border:0;font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #cc643c;outline-offset:3px}
+#back{display:grid;place-items:center;border:1px solid #fff4;width:42px;height:42px;border-radius:50%}
+#back svg{width:22px;fill:none;stroke:currentColor;stroke-width:2}
+#back:hover{background:#ffffff24}
+section{text-align:center;margin:auto;width:90%;padding:32px 0}
+section p{margin:24px 0 0;line-height:1.5;word-break:keep-all;font-size:clamp(13px,1.6vw,16px)}
+section p:empty{display:none}
+nav{display:flex;gap:2vw;justify-content:center}
+nav button,dialog{border-radius:18px;border:2px solid;box-shadow:0 5px #17364b}
+nav button{display:flex;align-items:center;flex-direction:column;width:30%;padding:2vw 1vw 3vw;background:#fffaebdb;transition:transform .18s}
+nav button:hover{transform:translateY(-6px);background:#fffcf2}
+nav button:active{transform:translateY(3px)}
+nav span{height:min(19vw,30vh);width:100%;display:flex;align-items:center;justify-content:center;margin-bottom:2vh}
+nav b{font-size:clamp(17px,2.6vw,28px)}
+nav small{font-size:clamp(13px,1.62vw,18px);line-height:1.35;margin-top:8px;word-break:keep-all;color:#465869}
+.pieces img{width:48%;transform:rotate(-10deg)}
+.pieces img+img{transform:translateY(-10%) rotate(9deg)}
+.cards img{width:51%;max-height:82%;object-fit:contain;transform:translateY(-11%) rotate(-13deg);filter:drop-shadow(1px 3px 2px #0004)}
+.cards img+img{margin-left:-16%;transform:translateY(11%) rotate(12deg)}
+.cap img{width:72%;max-height:89%;object-fit:contain;filter:drop-shadow(1px 4px 2px #31190035)}
+/* 나가기 확인창 */
+dialog{width:min(370px,calc(100% - 40px));padding:24px clamp(18px,6vw,30px) 30px;text-align:center;background:#fffaeb;word-break:keep-all}
+dialog::backdrop{background:#101523a8}
+dialog svg{display:block;margin:0 auto 14px}
+dialog h2{font-size:clamp(21px,6vw,25px);line-height:1.35;letter-spacing:-.06em;margin:0}
+dialog p{font-size:15px;line-height:1.55;color:#465869;margin:8px 0 24px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.actions button{border-radius:12px;border:2px solid #17364b;font-weight:700;min-height:46px;background:#fffcf2;box-shadow:0 3px #17364b;transition:transform .14s,background-color .14s}
+#stay{background:#17364b;color:#fffaf0;box-shadow:0 3px #081e2d}
+#stay:hover{background:#26516a}
+#leave:hover{background:#f7e6bd}
+.actions button:hover{transform:translateY(-2px)}
+.actions button:active{transform:translateY(2px)}
+@media(prefers-reduced-motion:no-preference){
+  dialog[open]{animation:arrive .18s ease-out}
+  dialog[open]::backdrop{animation:dim .16s ease-out}
+  :host([data-covered]) dialog[open],:host([data-covered]) dialog[open]::backdrop{animation-play-state:paused}
+  @keyframes arrive{from{transform:translateY(8px) scale(.97);opacity:0}}
+  @keyframes dim{from{opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){
+  nav button,.actions button{transition:none}
+}
+/* 좁은 화면에서는 게임을 세로로 놓는다. */
+@media(max-width:650px){
+nav{flex-direction:column;gap:20px}
+nav button{width:100%;display:grid;grid-template-columns:31% auto;text-align:left;padding:12px;column-gap:14px}
+nav span{height:clamp(68px,13vh,118px);margin:0;grid-row:span 2}
+nav b{align-self:end}
+nav b:last-child{grid-row:span 2;align-self:center}
+nav small{align-self:start;margin-top:5px}
+}

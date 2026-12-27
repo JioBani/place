@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800"
+     preserveAspectRatio="none" stroke-linejoin="round">
+  <title>유리 반사와 크림색 창틀</title>
+  <g id="front-glass" fill="#fff9e7" opacity=".07">
+    <path d="M43 255L200 102H286L43 345Z"/>
+    <path d="M1094 103L1155 102L1155 135L1013 277L958 240Z"/>
+  </g>
+  <g id="cream-uprights" stroke="#1d2036" stroke-width="5">
+    <path fill="#f6cb9e" d="M-3 96L41 98L43 656L-4 663Z"/>
+    <path fill="#fbd4a5" d="M1159 98L1202 97V662L1157 656Z"/>
+    <path fill="#bfa7a1" stroke="none" d="M0 100L15 101L17 649L-1 653ZM1179 101H1200V650L1186 649Z"/>
+    <path stroke="none" fill="#fedfb5" d="M17 114H24L24 467L20 497ZM1163 173L1170 149L1170 639L1165 642Z"/>
+    <path fill="none" stroke-width="3" d="M16 99Q16 385 18 652M1184 98L1186 648"/>
+  </g>
+  <g id="lower-crosspiece">
+    <path fill="#f5c898" stroke="#1d2036" stroke-width="5.2" d="M-3 651Q642 658 1204 650V674Q557 679-3 674Z"/>
+    <path fill="#ffe4b8" d="M29 655L443 658L420 664L26 661ZM953 657L1163 654L1168 659L946 663Z"/>
+    <path fill="#7d7c92" opacity=".62" d="M0 654L17 654L16 671H0Z"/>
+    <path fill="#6a85aa" d="M13 676Q587 681 1183 676L1190 691L93 688Z"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="168" viewBox="0 0 204 168" preserveAspectRatio="none"
+     stroke="#21223c" stroke-linejoin="round" stroke-width="4">
+  <title>인형이 떨어지는 투명 칸막이</title>
+  <path fill="#6587ad" fill-opacity=".68" d="M27 5H177V103H27Z"/>
+  <path fill="#24324e" d="M26 45H178L200 94H4Z"/>
+  <path fill="#374e74" d="M28 66H177L185 85H16Z" stroke="none"/>
+  <path fill="#a7c1d6" d="M26 5L3 64V137L26 70ZM178 5L201 64V134L178 70Z"/>
+  <path fill="#d6dedf" d="M3 64L25 4H179L201 64L193 69L173 12H30L10 68Z" stroke-width="3.2"/>
+  <path fill="#fff2ce" stroke="none" d="M27 6H132L118 9H28L9 59Z"/>
+  <path fill="#f8fcfa" opacity=".44" stroke="none" d="M53 43L83 14H113L85 43ZM94 43L126 14H134L104 43Z"/>
+</svg>

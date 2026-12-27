@@ -1,0 +1,62 @@
+[
+  {
+    "file": "button.ogg",
+    "title": "Button Click",
+    "author": "DeWildAshDev",
+    "source": "https://freesound.org/people/DeWildAshDev/sounds/858919/",
+    "download": "https://cdn.freesound.org/previews/858/858919_18964775-hq.ogg",
+    "evidence": "생활용품을 이용해 직접 녹음한 폴리라고 명시. 첫 클릭만 사용.",
+    "license": "CC0-1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "processing": {
+      "startSeconds": 0.008,
+      "endSeconds": 0.163,
+      "fadeInMs": 4,
+      "fadeOutMs": 35,
+      "format": "Ogg Vorbis"
+    },
+    "volume": 0.085,
+    "sourceSha256": "5ce6cd3a9846806fdd4ceeb8886cbb0661d727db0c589e1db0e4bba188709288",
+    "sha256": "a79db4adedafab0dd3de3efb2554e2f481763c8603964dd32364ea7f71d3b146"
+  },
+  {
+    "file": "land.ogg",
+    "title": "Soft Impact - Pillow Hit",
+    "author": "KoimeMatsuchiya",
+    "source": "https://freesound.org/people/KoimeMatsuchiya/sounds/872227/",
+    "download": "https://cdn.freesound.org/previews/872/872227_19256798-hq.ogg",
+    "evidence": "제작자가 일본에서 베개를 직접 쳐서 녹음한 폴리라고 명시.",
+    "license": "CC0-1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "processing": {
+      "startSeconds": 0.072,
+      "endSeconds": 0.34,
+      "fadeInMs": 4,
+      "fadeOutMs": 35,
+      "format": "Ogg Vorbis"
+    },
+    "volume": 0.29,
+    "sourceSha256": "68c750681ea10608ba0bcab94f41721e068ec6c93cff1d1b75ddf0feb43b5442",
+    "sha256": "94c716b0cf8f14413684c5ba4fc8cb2f555a01d60841a09f3416251ca861b80d"
+  },
+  {
+    "file": "prize.ogg",
+    "title": "F-low-1.WAV",
+    "author": "stomachache",
+    "source": "https://freesound.org/people/stomachache/sounds/130524/",
+    "download": "https://cdn.freesound.org/previews/130/130524_177850-hq.ogg",
+    "evidence": "6음 대나무 마림바를 Sony PCM-D50으로 스테레오 녹음한 F 단음.",
+    "license": "CC0-1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "processing": {
+      "startSeconds": 0,
+      "endSeconds": 0.395,
+      "fadeInMs": 0,
+      "fadeOutMs": 35,
+      "format": "Ogg Vorbis"
+    },
+    "volume": 0.046,
+    "sourceSha256": "d04524a05560f7b962edec2a941b54871c504fab690a8bbdf57b104db4255cfd",
+    "sha256": "7001472aed0cd5e996e269d5d44d9a6211b169fa18b0a2b732b89198e5fdfcfa"
+  }
+]

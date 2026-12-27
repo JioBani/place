@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" stroke-linejoin="round" stroke-linecap="round">
+ <title>게임센터 안의 초록색 두더지 잡기 기계</title>
+ <defs>
+  <linearGradient id="paint" x2=".8" y2=".85">
+   <stop stop-color="#67ba97"/><stop offset="1" stop-color="#7ccaa0"/>
+  </linearGradient>
+  <linearGradient id="floor" x2=".6" y2="1">
+   <stop stop-color="#26365a"/><stop offset="1" stop-color="#3e5681"/>
+  </linearGradient>
+  <path id="rim" d="M125 130Q130 113 157 112L1042 112Q1069 113 1076 131L1196 601Q1208 656 1153 657L45 657Q-8 656 4 605Z"/>
+  <path id="top" d="M162 145L1039 145L1154 600Q1162 629 1137 630L61 630Q38 630 46 602Z"/>
+  <g id="pin">
+   <ellipse cy="2" rx="7" ry="7.2" fill="#f4e7ae"/>
+   <circle r="6.5" fill="#a7b284" stroke="#252439" stroke-width="2"/>
+   <path d="M-2.8 2.5L2.5-2.7" stroke="#303045" stroke-width="2"/>
+  </g>
+  <g id="speaker" stroke="#1a2838" stroke-width="6">
+   <path d="M0 7H47M0 21H46M0 35H47M0 49H46"/>
+  </g>
+  <filter id="grain">
+   <feTurbulence type="fractalNoise" baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/>
+   <feColorMatrix type="saturate" values="0"/>
+  </filter>
+ </defs>
+ <!-- Fragments of the neighboring claw machine and the tiled arcade floor. -->
+ <path fill="url(#floor)" d="M0 0H1200V800H0Z"/>
+ <g fill="none" stroke="#1c2b4c" stroke-width="4">
+  <path d="M0 45H1200M0 182H1200M0 355H1200M215 0L-45 350M1063 0L1270 344"/>
+ </g>
+ <path fill="#202b47" d="M0 0H337L164 245L0 303ZM1200 78L1030 226L1100 485L1200 382Z"/>
+ <g stroke="#1e2033" stroke-width="5">
+  <path fill="#f9cfa3" d="M0-15H189L124 196L0 238Z"/>
+  <path fill="#ddaa88" d="M53-10L19 231L124 196L189-11" stroke="none"/>
+  <path fill="#627eaa" d="M0 18L150-15L119 78L0 111Z"/>
+  <path fill="#96b1d5" d="M0 19L92-6L0 93Z" stroke="none"/>
+  <path fill="#fbe8d3" d="M0 25L128-11L121 7L0 48Z" stroke="none"/>
+  <path d="M0 111L41 100L28 228" fill="none"/>
+  <path fill="#513752" d="M970-20H1215V109L1058 57Z"/>
+  <path fill="#a24a45" d="M1003-12L1207 47V98L1027 42Z"/>
+  <path fill="#f2bd83" d="M1020-7L1209 49V65L1017 10Z"/>
+ </g>
+ <!-- Front wall, soft mint edging and the broad, unprinted playfield. -->
+ <path d="M4 608H1197L1193 739Q1192 756 1175 759V820H25V759Q6 754 5 738Z" fill="#488f7c" stroke="#201e34" stroke-width="7"/>
+ <path d="M31 693H1171V810H31Z" fill="#66b895"/>
+ <path d="M24 762H1175M40 764V800M1158 764V800" stroke="#262337" stroke-width="4"/>
+ <path d="M6 623H1194L1190 728Q1190 754 1152 756H40Q8 754 7 729Z" fill="#6dbb98" stroke="#201e34" stroke-width="5"/>
+ <path d="M10 639Q11 664 51 668L1155 666Q1186 662 1191 639L1190 689Q1179 686 1153 686H49Q18 685 12 669Z" fill="#549e88"/>
+ <path d="M7 704Q17 726 38 729V753Q9 753 7 728Z" fill="#4d927e"/>
+ <use href="#rim" fill="#b8d39a" stroke="#202035" stroke-width="7"/>
+ <path d="M1071 134Q1112 281 1186 587L1181 581Q1105 307 1071 134M13 615Q12 647 48 648H1144Q1184 646 1185 620Q1183 653 1153 653H45Q11 652 13 615" fill="#fff0ba"/>
+ <use href="#top" fill="url(#paint)" stroke="#222336" stroke-width="5"/>
+ <path d="M164 147H1037L1049 198Q831 173 626 179Q368 179 151 204Z" fill="#397865" opacity=".32"/>
+ <path d="M165 150L154 193M1035 149L1048 198" stroke="#a4dca9" stroke-width="3"/>
+ <!-- Low backboard with two recessed counters. -->
+ <path d="M127 134L130 46Q130 12 166 10L1035 10Q1069 10 1072 45L1075 135L1038 148L162 148Z" fill="#aeca8d" stroke="#221f34" stroke-width="7"/>
+ <path d="M140 33Q146 16 174 16H1033Q1057 17 1064 39Q1052 24 1033 24H167Q146 24 140 33Z" fill="#f4e6b1"/>
+ <path d="M158 146V60Q158 30 183 30H1016Q1041 30 1042 59V146Z" stroke="#201f32" stroke-width="5" fill="url(#paint)"/>
+ <path d="M161 129Q167 135 184 135L1013 135Q1033 135 1039 123V144H161Z" fill="#569e85"/>
+ <use href="#speaker" x="194" y="57"/>
+ <use href="#speaker" x="960" y="57"/>
+ <use href="#pin" x="174" y="49"/>
+ <use href="#pin" x="1025" y="49"/>
+ <use href="#pin" x="174" y="128"/>
+ <use href="#pin" x="1025" y="128"/>
+ <path d="M289 46H911Q923 46 923 59V116Q923 129 911 129H289Q276 129 276 116V59Q276 46 289 46Z" fill="#f9dcac" stroke="#252231" stroke-width="5"/>
+ <path d="M283 58Q283 50 294 50H909Q917 50 917 57L917 62Q910 58 903 58Z" fill="#ffefd1"/>
+ <use href="#pin" x="38" y="698"/>
+ <use href="#pin" x="1162" y="698"/>
+ <path d="M78 759H1124V801H78Z" stroke="#1f2136" stroke-width="4" fill="#5dac91"/>
+ <path d="M81 763H1119V774H81Z" fill="#428e7c"/>
+ <rect x="0" y="0" width="1200" height="800" filter="url(#grain)" opacity=".115" style="mix-blend-mode:soft-light"/>
+</svg>

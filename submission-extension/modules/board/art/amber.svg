@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" fill="#ffb441" stroke="#193850" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+  <title>호박색 고양이 말</title>
+  <path fill="#da6329" d="M13 77Q13 65 50 65T87 77V82C87 97 13 97 13 82Z"/>
+  <ellipse cx="50" cy="76" rx="37" ry="10" stroke-width="3.5"/>
+  <path d="M19 36L20 13Q20 4 27 9L41 19Q50 17 59 19L73 9Q80 4 80 13L81 36C93 61 77 77 50 77S7 61 19 36Z"/>
+  <path d="M26 30L27 17L36 24ZM74 30L73 17L64 24Z" fill="#ff8466" stroke="none"/>
+  <path d="M44 25L45 30M56 25L55 30" stroke="#d96526"/>
+  <path d="M25 58Q50 43 75 58L71 69Q50 81 29 69Z" fill="#fff2d9" stroke="none"/>
+  <path d="M35 46V49M65 46V49" stroke-width="6"/>
+  <path d="M43 56Q46 62 50 56Q54 62 57 56" fill="none" stroke-width="3.2"/>
+  <path d="M26 55H31M69 55H74" stroke="#ef7657"/>
+  <path d="M27 73C27 64 41 65 41 74C41 82 27 82 27 73ZM59 74C59 65 73 64 73 73C73 82 59 82 59 74Z" stroke-width="3.5"/>
+</svg>

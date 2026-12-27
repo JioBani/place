@@ -1,0 +1,175 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300" viewBox="0 0 320 300">
+  <title>개봉한 녹색 소주 뚜껑 안쪽과 꺾인 금속 띠의 뿌리</title>
+  <defs>
+    <linearGradient id="green">
+      <stop stop-color="#123420"/>
+      <stop offset=".024" stop-color="#317943"/>
+      <stop offset=".044" stop-color="#004020"/>
+      <stop offset=".13" stop-color="#006431"/>
+      <stop offset=".195" stop-color="#009346"/>
+      <stop offset=".227" stop-color="#36b66a"/>
+      <stop offset=".256" stop-color="#70c577"/>
+      <stop offset=".279" stop-color="#25a75a"/>
+      <stop offset=".39" stop-color="#00773b"/>
+      <stop offset=".52" stop-color="#00522b"/>
+      <stop offset=".7" stop-color="#00311b"/>
+      <stop offset=".805" stop-color="#002617"/>
+      <stop offset=".867" stop-color="#034224"/>
+      <stop offset=".919" stop-color="#09603b"/>
+      <stop offset=".95" stop-color="#024128"/>
+      <stop offset=".97" stop-color="#10301e"/>
+      <stop offset="1" stop-color="#32703a"/>
+    </linearGradient>
+    <linearGradient id="inner">
+      <stop stop-color="#f7e899"/>
+      <stop offset=".034" stop-color="#fff9c0"/>
+      <stop offset=".07" stop-color="#e2d08b"/>
+      <stop offset=".14" stop-color="#b39c53"/>
+      <stop offset=".22" stop-color="#d7c57c"/>
+      <stop offset=".39" stop-color="#d5c585"/>
+      <stop offset=".56" stop-color="#c7b66d"/>
+      <stop offset=".67" stop-color="#c3ad61"/>
+      <stop offset=".77" stop-color="#e8da91"/>
+      <stop offset=".87" stop-color="#f6e6a2"/>
+      <stop offset=".94" stop-color="#c4ac65"/>
+      <stop offset=".981" stop-color="#fff9d1"/>
+      <stop offset="1" stop-color="#9b8647"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#8d7b4f"/>
+      <stop offset=".04" stop-color="#f6d990"/>
+      <stop offset=".12" stop-color="#fffdea"/>
+      <stop offset=".24" stop-color="#fffdf5"/>
+      <stop offset=".34" stop-color="#e8d897"/>
+      <stop offset=".43" stop-color="#fffff5"/>
+      <stop offset=".59" stop-color="#e3d692"/>
+      <stop offset=".68" stop-color="#fff4c1"/>
+      <stop offset=".74" stop-color="#998852"/>
+      <stop offset=".89" stop-color="#fff8cd"/>
+      <stop offset="1" stop-color="#f4e1a5"/>
+    </linearGradient>
+    <linearGradient id="shine">
+      <stop stop-color="#e3f797"/>
+      <stop offset=".093" stop-color="#93f99a" stop-opacity=".3"/>
+      <stop offset=".24" stop-color="#fffde5"/>
+      <stop offset=".31" stop-color="#b7fe9d" stop-opacity=".54"/>
+      <stop offset=".54" stop-color="#69eb9b" stop-opacity=".23"/>
+      <stop offset=".81" stop-color="#154329" stop-opacity=".09"/>
+      <stop offset=".91" stop-color="#8ef9b1" stop-opacity=".43"/>
+      <stop offset="1" stop-color="#efd079" stop-opacity=".2"/>
+    </linearGradient>
+    <radialGradient id="liner" cx=".7" cy=".29" r=".72">
+      <stop stop-color="#fffef5"/>
+      <stop offset=".55" stop-color="#f6f4e6"/>
+      <stop offset=".86" stop-color="#e0ddc7"/>
+      <stop offset=".95" stop-color="#b6ae8c"/>
+      <stop offset="1" stop-color="#616339"/>
+    </radialGradient>
+    <linearGradient id="seal" x1=".36" y1="0" x2=".63" y2="1">
+      <stop stop-color="#a6a182"/>
+      <stop offset=".05" stop-color="#d9d7c2"/>
+      <stop offset=".19" stop-color="#fffff4"/>
+      <stop offset=".46" stop-color="#eeeacf"/>
+      <stop offset="1" stop-color="#b5b196"/>
+    </linearGradient>
+    <radialGradient id="wallShade" cx=".56" cy=".31" r=".71">
+      <stop stop-color="#67430f" stop-opacity="0"/>
+      <stop offset=".6" stop-color="#67430f" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#351f02" stop-opacity=".57"/>
+    </radialGradient>
+    <linearGradient id="folded" x1=".12" x2=".97" y1=".84" y2=".56">
+      <stop stop-color="#03311b"/>
+      <stop offset=".24" stop-color="#0c8439"/>
+      <stop offset=".57" stop-color="#00783d"/>
+      <stop offset=".89" stop-color="#169e56"/>
+      <stop offset="1" stop-color="#046336"/>
+    </linearGradient>
+    <path id="shell" d="M5 117a140 109 0 0 1 280 0v11q4 7 0 15v11q4 8 0 14l2 6q5 19-12 53c-25 43-78 65-130 65C69 292 3 247 3 181l2-9q-4-9 0-16v-9q-4-8 0-15Z"/>
+    <clipPath id="outer"><use href="#shell"/></clipPath>
+    <clipPath id="inside"><ellipse cx="145" cy="117" rx="137.5" ry="107"/></clipPath>
+    <path id="grip" d="M3 173a142 109 0 0 0 284 0v10A142 108 0 0 1 3 183Z"/>
+    <clipPath id="grips"><use href="#grip"/></clipPath>
+    <pattern id="knurl" patternUnits="userSpaceOnUse" width="5" height="20">
+      <path d="M.4 0v20" stroke="#011909" stroke-width="2" opacity=".58"/>
+      <path d="M1.6 0v20" stroke="#001807" stroke-width="1" opacity=".26"/>
+      <path d="M3.4 0v20" stroke="#efffe4" stroke-width="1.5" opacity=".5"/>
+    </pattern>
+    <path id="back" d="M6 138C5 82 67 27 143 24S283 71 284 116"/>
+    <g id="inThread" fill="none">
+      <use href="#back" stroke="#62551e" stroke-width="17" opacity=".21"/>
+      <use href="#back" stroke="#5b4f20" stroke-width="10" opacity=".28"/>
+      <use href="#back" y="-2" stroke="#776c38" stroke-width="5" opacity=".41"/>
+      <use href="#back" y="3" stroke="url(#inner)" stroke-width="7"/>
+      <use href="#back" y="2" stroke="url(#edge)" stroke-width="3.7" opacity=".74"/>
+      <use href="#back" y="4" stroke="#fffadc" stroke-width=".94" opacity=".92"/>
+    </g>
+    <path id="front" d="M4 126C4 188 72 243 155 244C223 245 286 205 286 142"/>
+    <g id="outThread" fill="none">
+      <use href="#front" stroke="#00190f" stroke-width="20" opacity=".24"/>
+      <use href="#front" stroke="#00160a" stroke-width="14" opacity=".49"/>
+      <use href="#front" y="-2" stroke="#011a10" stroke-width="7" opacity=".49"/>
+      <use href="#front" y="5" stroke="url(#green)" stroke-width="10"/>
+      <use href="#front" y="3" stroke="url(#shine)" stroke-width="3.8" opacity=".6"/>
+      <use href="#front" y="2" stroke="url(#shine)" stroke-width="1.6" opacity=".76"/>
+      <use href="#front" y="-9" stroke="url(#shine)" stroke-width="1.6" opacity=".31"/>
+    </g>
+    <filter id="satin" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".71 .98" numOctaves="2" seed="4"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <!-- The claws of the crimping wheel leave shallow ribs at the closed end. -->
+  <use href="#shell" fill="url(#green)" stroke="#14351d" stroke-width="1.45"/>
+  <g clip-path="url(#outer)">
+    <use href="#grip" fill="url(#green)" stroke-width="2.6" stroke="url(#shine)"/>
+    <g clip-path="url(#grips)" fill="url(#knurl)">
+      <path d="M42 177H248V292H42Z"/>
+      <path transform="scale(.69 1)" d="M25 177H61V292H25ZM359 177H395V292H359Z"/>
+      <path transform="scale(.45 1)" d="M8 177H39V292H8ZM605 177H639V292H605Z"/>
+    </g>
+    <path d="M3 182a142 108 0 0 0 284 0" stroke="#031c0f" opacity=".65" stroke-width="4" fill="none"/>
+    <use href="#outThread" y="23"/>
+    <use href="#outThread"/>
+    <path d="M3 117a142 110 0 0 0 284 0" stroke="url(#shine)" stroke-width="3" fill="none"/>
+    <path d="M6 128q-1 11 9 26m32 67 7 6 2 4m31 29 46 10m80-33 23-10m-53 32 6 0" fill="none" stroke="#ecf59a" stroke-width=".74" opacity=".37"/>
+  </g>
+  <!-- Pale inner coating, stamped thread and soft recessed gasket. -->
+  <g clip-path="url(#inside)">
+    <ellipse cx="145" cy="117" rx="138" ry="108" fill="url(#inner)"/>
+    <use href="#inThread"/>
+    <use href="#inThread" y="24"/>
+    <path d="M9 184A136 110 0 0 1 281 184" stroke="#675828" stroke-width="18" opacity=".52" fill="none"/>
+    <path d="M9 184A136 110 0 0 1 281 184" stroke="url(#inner)" stroke-width="14" fill="none"/>
+    <path d="M9 184A136 110 0 0 1 281 184" stroke="#62501b" stroke-dasharray="2.6 2.2" stroke-width="8" opacity=".47" fill="none"/>
+    <path d="M9 185A136 110 0 0 1 281 185" stroke="#fffad8" stroke-dasharray="1 3.8" stroke-width="6" opacity=".81" fill="none"/>
+    <path d="M11 188A134 109 0 0 1 279 188" stroke="#61552a" stroke-width="2" fill="none"/>
+    <g transform="translate(145 184) scale(1 .78)">
+      <circle r="132" fill="url(#liner)" stroke="#776833" stroke-width="1.7"/>
+      <circle r="120" fill="none" stroke="#fffffe" stroke-width="4" opacity=".61"/>
+      <circle r="106" fill="none" stroke="#97916c" opacity=".23" stroke-width="7"/>
+      <circle cy="2" r="106" fill="none" stroke="url(#seal)" stroke-width="9"/>
+      <circle r="97" fill="none" stroke="#fffefb" stroke-width="3.7" opacity=".82"/>
+      <circle cy="2" r="88" fill="none" stroke="#989471" stroke-width="2.1" opacity=".3"/>
+      <circle cy="4" r="88" fill="none" stroke="white" stroke-width="2.1" opacity=".94"/>
+      <path fill="none" d="M-107-46A117 117 0 0 1-41-110M41-110A117 117 0 0 1 107-46" stroke="#fff" stroke-width="2.5" opacity=".7"/>
+    </g>
+    <ellipse cx="145" cy="117" rx="138" ry="108" fill="url(#wallShade)"/>
+  </g>
+  <!-- The torn skirt emerges from the open lip, leaving this short bridge. -->
+  <g fill="none">
+    <ellipse cx="145" cy="117" rx="139" ry="108.2" stroke="#665322" stroke-width="3.2"/>
+    <ellipse cx="145" cy="116.6" rx="139" ry="108.2" stroke="url(#edge)" stroke-width="2.8"/>
+    <path stroke="#ffffef" stroke-width="1.6" d="M11 89Q27 38 89 18M21 165Q47 206 108 220M174 222Q217 214 236 198"/>
+    <path stroke="#fffddd" stroke-width="3" d="M14 76l3-5m69-53 6-2m76-6 7 1m58 21 5 3M55 199l7 3m66 22h7m62-7 6-2m51-30 3-4"/>
+  </g>
+  <path d="M280 128Q287 124 296 125L294 132 297 134 295 139 302 143 301 149 298 150 298 153 294 155 296 161 292 166Q278 167 270 171Q277 152 280 128Z" fill="url(#folded)"/>
+  <path d="M280 128Q287 124 296 125L294 129Q288 130 285 136C282 151 277 160 270 171Q279 143 280 128Z" fill="url(#edge)"/>
+  <path fill="#051f13" opacity=".72" d="M271 170Q283 156 296 161L292 166Q282 166 271 170Z"/>
+  <path d="M276 165Q286 146 289 131" fill="none" stroke="#cfc87a" stroke-width="1.5"/>
+  <path d="M288 134 293 138 295 132M281 159 298 150 292 158 287 155Z" fill="#03301b" opacity=".66"/>
+  <path d="M294 134 295 139 302 143 294 142 290 147 285 149 292 140Z" fill="#a2f6bf" opacity=".7"/>
+  <path d="M295 139 302 143 301 149 298 150 298 153 294 155" fill="none" stroke="url(#edge)" stroke-opacity=".56" stroke-width=".85" stroke-linejoin="bevel"/>
+  <g opacity=".1" clip-path="url(#outer)">
+    <rect x="0" y="0" width="300" height="300" filter="url(#satin)"/>
+  </g>
+</svg>

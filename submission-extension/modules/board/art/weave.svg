@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <title>광목 평직 · 인쇄면 위에 덮는 투명 직물</title>
+  <defs>
+    <!-- Warp and weft alternate over and under at 2 CSS pixel intervals. -->
+    <pattern id="plain" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#5e381e" fill-opacity=".24" d="M0 1h2v1H0zm3-1h1v2H3zM1 2h1v2H1zm1 1h2v1H2z"/>
+      <path fill="#fff7d9" fill-opacity=".17" d="M0 0h3v1H0zm2 1h1v1H2zM0 2h1v2H0zm2 0h2v1H2z"/>
+      <path fill="#452807" fill-opacity=".19" d="M1.5 1.5h1v1h-1zM0 0h.7v.7H0z"/>
+    </pattern>
+    <filter id="twist" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".12 .19" numOctaves="2" seed="7" stitchTiles="stitch" result="yarn"/>
+      <feDisplacementMap in="SourceGraphic" in2="yarn" scale="2.8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="flecks" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".37 .36" numOctaves="2" seed="24" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 .19  0 0 0 0 .12  0 0 0 0 .08  1.35 0 0 0 -.68"/>
+    </filter>
+    <filter id="slubs" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".034 .39" numOctaves="2" seed="4" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 .99  0 0 0 0 .94  0 0 0 0 .82  0 1.15 0 0 -.57"/>
+    </filter>
+    <rect id="swatch" width="144" height="144"/>
+  </defs>
+  <use href="#swatch" fill="url(#plain)" filter="url(#twist)" opacity=".68"/>
+  <use href="#swatch" filter="url(#flecks)" opacity=".42"/>
+  <use href="#swatch" filter="url(#slubs)" opacity=".52"/>
+  <use href="#swatch" filter="url(#slubs)" transform="rotate(90 72 72)" opacity=".44"/>
+  <g stroke-linecap="round" fill="none">
+    <path stroke="#653c1f" opacity=".23" d="M11 57h5m10 78h2m43-54h3m29-17v4m16-38 1-1m-41-14v5m56 85h4m-94-4v3"/>
+    <path stroke="#fff8db" opacity=".19" d="M15 55h6m27 27v8m9-65h9m41 34v7m-25 44 1 6m32 16h9"/>
+  </g>
+</svg>

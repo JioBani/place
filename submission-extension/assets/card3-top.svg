@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="400" viewBox="0 0 1024 400">
+  <title>도서관 책장 위쪽</title>
+  <defs>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#111a39" stop-opacity=".54"/>
+      <stop offset=".74" stop-color="#151c44" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#151c44" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="#181c41" d="M0 0H1024V400H0Z"/>
+  <g id="upper-row">
+    <path fill="#384b76" d="M0 0H58V210H0Z"/>
+    <path fill="#2c3c69" d="M65 0H101V211H65ZM108 0H150V211H108Z"/>
+    <path fill="#462e58" d="M156 0H203V210H156Z"/>
+    <path fill="#673656" d="M209 0H260V211H209Z"/>
+    <path fill="#383970" d="M269 0H305V211H269ZM311 0H378V210H311Z"/>
+    <path fill="#33416e" d="M401 0H444L426 209L384 205Z"/>
+    <path fill="#4e3159" d="M467 0H515L477 210L430 202Z"/>
+    <path fill="#303e6b" d="M533 174H741V211H533Z"/>
+    <path fill="#563355" d="M557 130H747V167H557Z"/>
+    <path fill="#343867" d="M538 78H734V123H538Z"/>
+    <path fill="#344c71" d="M763 0H806V210H763Z"/>
+    <path fill="#372959" d="M812 0H841V210H812ZM896 0H935V210H896Z"/>
+    <path fill="#343e74" d="M945 0H1004V210H945ZM1013 0H1024V210H1013Z"/>
+    <path fill="#9f796c" opacity=".58" d="M209 135H260V141H209ZM209 152H260V155H209ZM161 172H198V186H161ZM557 96H563V123H557ZM715 96H720V123H715Z"/>
+    <path fill="#7980a0" opacity=".45" d="M76 175H92V195H76ZM117 175H140V195H117ZM311 152H378V163H311ZM311 169H378V172H311ZM768 27H800V37H768Z"/>
+  </g>
+  <g id="shelf">
+    <path fill="#333a6f" d="M0 220H1024V249H0Z"/>
+    <path fill="#454674" d="M0 220H1024V226H0Z"/>
+    <path fill="#101636" d="M0 249H1024V266H0Z"/>
+    <path fill="#161b40" d="M841 0H895V400H841Z"/>
+    <path fill="#383d75" d="M850 0H887V400H850Z"/>
+  </g>
+  <!-- Spines continue into the same x positions on card3.png. -->
+  <g id="reading-table-row">
+    <path fill="#2e3163" d="M0 311H24V400H0Z"/>
+    <path fill="#433363" d="M32 293H76V400H32Z"/>
+    <path fill="#364370" d="M85 295H132V400H85Z"/>
+    <path fill="#353c71" d="M178 306H223V400H178Z"/>
+    <path fill="#2e3a65" d="M234 294H276V400H234Z"/>
+    <path fill="#1e2853" d="M294 315H329V400H294Z"/>
+    <path fill="#423f75" d="M337 281H379V400H337Z"/>
+    <path fill="#1e264f" d="M379 307H412V400H379Z"/>
+    <path fill="#2e4468" d="M412 295H448V400H412Z"/>
+    <path fill="#633854" d="M456 297H501V400H456Z"/>
+    <path fill="#412952" d="M508 306H554V400H508Z"/>
+    <path fill="#4f2d56" d="M562 304H590V400H562Z"/>
+    <path fill="#3d3e74" d="M586 305L617 302L628 400H597Z"/>
+    <path fill="#693d5b" d="M704 317L745 327L727 400H684Z"/>
+    <path fill="#2f4667" d="M741 297H782V400H741Z"/>
+    <path fill="#2b4263" d="M790 297H841V400H790Z"/>
+    <path fill="#6b3b59" d="M948 314H994V400H948Z"/>
+    <path fill="#643857" d="M1003 313H1024V400H1003Z"/>
+  </g>
+  <path fill="url(#shade)" d="M0 0H1024V400H0Z"/>
+</svg>

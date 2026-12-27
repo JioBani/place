@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360" stroke="#193850" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="none">
+  <title>두근두근 마블 · 가까워진 사이</title>
+  <desc>서로 기댄 토끼와 고양이 위에 빨간 하트가 뜨고, 산호색 말판 위로 붉은 주사위가 굴러왔어요.</desc>
+
+  <g id="mat">
+    <path fill="#ac3943" d="M16 305 87 78H454L524 306V318Q524 333 503 333L34 333Q14 333 16 305Z"/>
+    <path fill="#ff7968" d="M84 85Q88 73 104 73H435Q451 73 455 85L523 303Q529 321 506 321L30 321Q11 321 17 302Z"/>
+    <path stroke="#ffd9ab" stroke-width="3.3" d="M96 85H444L512 309H28Z"/>
+    <g id="track" stroke-linecap="butt">
+      <path d="M64 273H401C469 273 459 191 394 191H142C85 191 99 120 157 120H411" stroke-width="58"/>
+      <path d="M70 273H401C469 273 459 191 394 191H142C85 191 99 120 157 120H405" stroke="#fff4d9" stroke-width="47"/>
+      <path stroke="#ffa893" stroke-width="47" d="M137 273H207M279 273H349M269 191H332M156 120H211M327 120H383"/>
+      <path stroke="#f6c9c5" stroke-width="47" d="M70 273H137M206 273H279M394 191Q420 191 435 207M142 191H205M211 120H269"/>
+      <path stroke-width="4.6" d="M137 247V300M207 247V300M279 247V300M349 247V300M401 247V300M420 233L472 230M394 164V217M332 164V217M269 164V217M205 164V217M142 164V217M132 160L82 151M156 93V147M211 93V147M269 93V147M327 93V147M383 93V147"/>
+    </g>
+    <g id="print" fill="#193850" stroke="none">
+      <path d="M85 268H102V258L121 273 102 288V278H85ZM225 268H242V258L261 273 242 288V278H225ZM323 185H307V176L288 191 307 206V197H323Z"/>
+      <path d="M0 26C-15 17-35 2-30-14Q-22-36 0-19C13-36 34-26 32-9Q31 5 0 26Z" transform="translate(312 274) scale(.61)" fill="#d72846"/>
+      <path d="M0 26C-15 17-35 2-30-14Q-22-36 0-19C13-36 34-26 32-9Q31 5 0 26Z" transform="translate(375 274) scale(.61)" fill="#d72846"/>
+      <path d="M438 215Q429 201 419 202L418 193L402 212L426 219L423 211Q427 209 438 215Z"/>
+    </g>
+  </g>
+
+  <g id="together">
+    <ellipse cx="271" cy="165" rx="133" ry="19" fill="#7a242c" fill-opacity=".28" stroke="none"/>
+    <g transform="translate(127 28) scale(1.5) rotate(6 50 92)" fill="#45cfbe" stroke="#193850" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#18877e" d="M13 77Q13 65 50 65T87 77V82C87 97 13 97 13 82Z"/>
+      <ellipse cx="50" cy="76" rx="37" ry="10" stroke-width="3.5"/>
+      <path d="M28 33C18 5 37-6 45 28Q50 27 55 28C63-6 82 5 72 33C84 41 92 61 77 71C64 80 36 80 23 71C8 61 16 41 28 33Z"/>
+      <path d="M35 26L33 17M65 26L67 17" stroke="#fff0ce" stroke-width="5"/>
+      <ellipse cx="50" cy="56" rx="29" ry="19" fill="#fff2d9" stroke="none"/>
+      <path d="M30 54Q35 47 40 54M60 54Q65 47 70 54" stroke-width="4"/>
+      <path d="M44 58Q46 64 50 59Q54 64 56 58" fill="none" stroke-width="3.2"/>
+      <path d="M28 60H33M67 60H72" stroke="#f58e7e"/>
+      <path d="M27 73C27 64 41 65 41 74C41 82 27 82 27 73ZM59 74C59 65 73 64 73 73C73 82 59 82 59 74Z" stroke-width="3.5"/>
+    </g>
+    <g transform="translate(246 31) scale(1.5) rotate(-7 50 92)" fill="#ffb441" stroke="#193850" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#da6329" d="M13 77Q13 65 50 65T87 77V82C87 97 13 97 13 82Z"/>
+      <ellipse cx="50" cy="76" rx="37" ry="10" stroke-width="3.5"/>
+      <path d="M19 36L20 13Q20 4 27 9L41 19Q50 17 59 19L73 9Q80 4 80 13L81 36C93 61 77 77 50 77S7 61 19 36Z"/>
+      <path d="M26 30L27 17L36 24ZM74 30L73 17L64 24Z" fill="#ff8466" stroke="none"/>
+      <path d="M44 25L45 30M56 25L55 30" stroke="#d96526"/>
+      <path d="M25 58Q50 43 75 58L71 69Q50 81 29 69Z" fill="#fff2d9" stroke="none"/>
+      <path d="M30 48Q35 41 40 48M60 48Q65 41 70 48" stroke-width="4"/>
+      <path d="M43 56Q46 62 50 56Q54 62 57 56" fill="none" stroke-width="3.2"/>
+      <path d="M26 55H31M69 55H74" stroke="#ef7657"/>
+      <path d="M27 73C27 64 41 65 41 74C41 82 27 82 27 73ZM59 74C59 65 73 64 73 73C73 82 59 82 59 74Z" stroke-width="3.5"/>
+    </g>
+  </g>
+  <g id="heart" transform="translate(261 32) rotate(8) scale(.79)">
+    <path d="M0 26C-15 17-35 2-30-14Q-22-36 0-19C13-36 34-26 32-9Q31 5 0 26Z" fill="#ed3647" stroke-width="7"/>
+    <path d="M-22-10q1-9 10-9" stroke="#fff5dc" stroke-width="5"/>
+  </g>
+  <g id="die" transform="translate(109 253) rotate(-10) scale(1.06)">
+    <ellipse cx="8" cy="55" rx="61" ry="13" stroke="none" fill="#4c211b" fill-opacity=".26"/>
+    <path fill="#ec3e47" d="M-65 -32Q-66 -42 -55 -46L-15 -64Q-10 -67 0 -64L55 -47Q65 -44 65 -33V24Q65 34 56 39L15 63Q9 67 0 64L-55 43Q-65 39 -65 27Z"/>
+    <path fill="#b12543" stroke="none" d="M10 -13 62 -39 62 27Q62 33 54 37L14 60 10 62Z"/>
+    <path fill="#ff8b75" d="M-63 -39Q-62 -43 -55 -46L-15 -64Q-10 -67 0 -64L55 -47Q62 -45 64 -40L17 -16Q8 -11 -1 -15Z"/>
+    <path d="M8 -13V63" stroke-width="5"/>
+    <g stroke="none" fill="#fff8ec">
+      <g transform="matrix(.97 .34 0 1 -29 14)">
+        <circle cx="-18" cy="-18" r="6.6"/><circle cx="18" cy="-18" r="6.6"/>
+        <circle r="6.6"/><circle cx="-18" cy="18" r="6.6"/><circle cx="18" cy="18" r="6.6"/>
+      </g>
+      <g transform="matrix(.75 .25 -.7 .34 0 -39)">
+        <circle cx="-19" cy="-19" r="8"/><circle cx="19" cy="-19" r="8"/>
+        <circle cx="-19" cy="19" r="8"/><circle cx="19" cy="19" r="8"/>
+      </g>
+    </g>
+    <ellipse transform="matrix(.8 -.41 0 1 37 11)" rx="16" ry="15" fill="#fff8ec" stroke="none"/>
+  </g>
+</svg>

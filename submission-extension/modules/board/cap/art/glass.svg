@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="340" viewBox="0 0 300 340">
+  <title>투명한 소주가 조금 담긴 두꺼운 유리잔</title>
+  <defs>
+    <filter id="soft" x="-50%" y="-55%" width="210%" height="220%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="glow" x="-40%" y="-55%" width="180%" height="210%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+    <linearGradient id="bowl">
+      <stop stop-color="#092036" stop-opacity=".9"/>
+      <stop offset=".018" stop-color="#e1ffff" stop-opacity=".88"/>
+      <stop offset=".036" stop-color="#547f9d" stop-opacity=".82"/>
+      <stop offset=".07" stop-color="#092439" stop-opacity=".81"/>
+      <stop offset=".11" stop-color="#b9ecf5" stop-opacity=".71"/>
+      <stop offset=".17" stop-color="#d7fdff" stop-opacity=".22"/>
+      <stop offset=".25" stop-color="#0b3449" stop-opacity=".37"/>
+      <stop offset=".42" stop-color="#83bcd5" stop-opacity=".18"/>
+      <stop offset=".66" stop-color="#b1d8e5" stop-opacity=".17"/>
+      <stop offset=".78" stop-color="#091f35" stop-opacity=".5"/>
+      <stop offset=".87" stop-color="#9bc4ce" stop-opacity=".34"/>
+      <stop offset=".91" stop-color="#dafaf4" stop-opacity=".68"/>
+      <stop offset=".95" stop-color="#0f2e43" stop-opacity=".93"/>
+      <stop offset=".985" stop-color="#5b90a4" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#d2f7ff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".12" y1=".11" x2=".75" y2=".97">
+      <stop stop-color="#fffeeb"/>
+      <stop offset=".17" stop-color="#96c6cf"/>
+      <stop offset=".3" stop-color="#eaffff"/>
+      <stop offset=".42" stop-color="#365966"/>
+      <stop offset=".52" stop-color="#c6e7ed"/>
+      <stop offset=".7" stop-color="#668695"/>
+      <stop offset=".85" stop-color="#e2fafe"/>
+      <stop offset=".92" stop-color="#3a5c6b"/>
+      <stop offset="1" stop-color="#bddfe0"/>
+    </linearGradient>
+    <radialGradient id="floor" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#578ca1" stop-opacity=".11"/>
+      <stop offset=".5" stop-color="#a5e5f6" stop-opacity=".15"/>
+      <stop offset=".68" stop-color="#062f47" stop-opacity=".25"/>
+      <stop offset=".77" stop-color="#619ab0" stop-opacity=".48"/>
+      <stop offset=".815" stop-color="#d9f4f5" stop-opacity=".73"/>
+      <stop offset=".85" stop-color="#0c354a" stop-opacity=".8"/>
+      <stop offset=".89" stop-color="#102e40" stop-opacity=".88"/>
+      <stop offset=".938" stop-color="#87bcca" stop-opacity=".74"/>
+      <stop offset=".975" stop-color="#12354f" stop-opacity=".83"/>
+      <stop offset="1" stop-color="#e9ffff" stop-opacity=".65"/>
+    </radialGradient>
+    <radialGradient id="liquid" cx=".46" cy=".47" r=".55">
+      <stop stop-color="#98d7f1" stop-opacity=".08"/>
+      <stop offset=".57" stop-color="#c8ebed" stop-opacity=".17"/>
+      <stop offset=".76" stop-color="#305d74" stop-opacity=".17"/>
+      <stop offset=".91" stop-color="#83ccd7" stop-opacity=".33"/>
+      <stop offset=".955" stop-color="#dffaff" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#103748" stop-opacity=".44"/>
+    </radialGradient>
+    <linearGradient id="window" x1=".28" y1="0" x2=".62" y2="1">
+      <stop stop-color="#fffdef" stop-opacity=".9"/>
+      <stop offset=".18" stop-color="#f7fff9" stop-opacity=".55"/>
+      <stop offset=".63" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#dcf4ed" stop-opacity="0"/>
+    </linearGradient>
+    <path id="side" d="M18 117C18 61 71 18 133 18S248 61 248 117L227 215C220 257 182 290 133 290S44 258 38 216Z"/>
+  </defs>
+  <!-- The centre of the contact patch stays transparent. -->
+  <ellipse cx="155" cy="226" rx="92" ry="77" fill="none" stroke="#021c33" stroke-width="33" opacity=".57" filter="url(#soft)"/>
+  <ellipse cx="145" cy="220" rx="89" ry="74" fill="none" stroke="#001a31" stroke-width="15" opacity=".55" filter="url(#glow)"/>
+  <path d="M94 287Q156 319 225 250C204 290 153 320 94 287Z" fill="#acf2ee" opacity=".5" filter="url(#glow)"/>
+  <path d="M198 282Q218 272 226 248L234 252Q217 280 198 282" fill="#bfeffd" opacity=".3" filter="url(#glow)"/>
+  <use href="#side" fill="url(#bowl)" stroke="#122b3b" stroke-width="2"/>
+  <ellipse cx="133" cy="208" rx="94" ry="81" fill="url(#floor)" stroke="#abcacc" stroke-width="1.6"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M48 218C55 290 182 317 220 222" stroke="#061f30" stroke-width="5"/>
+    <path d="M52 221Q63 256 101 271M114 275Q169 288 206 245" stroke="#cef9f7" stroke-width="3.4" opacity=".8"/>
+    <path d="M49 236Q63 270 105 282M146 286Q198 282 220 239" stroke="#e5faf3" stroke-width="2.8"/>
+    <path d="M65 243Q123 312 201 241" stroke="#072638" stroke-width="4.4" opacity=".7"/>
+    <path d="M156 265Q184 258 193 240" stroke="#fffdeb" stroke-width="4.6"/>
+  </g>
+  <ellipse cx="133" cy="184" rx="84" ry="72" fill="url(#floor)" opacity=".7"/>
+  <path d="M25 115C24 58 91 15 152 25Q208 32 232 78C166 51 96 43 25 115" fill="url(#window)" opacity=".53"/>
+  <path d="M40 112Q75 27 188 59Q128 43 76 100Z" fill="#d6f8fc" opacity=".21" filter="url(#glow)"/>
+  <path d="M23 114C28 69 72 20 133 22Q182 21 219 57" fill="none" stroke="#0b3346" stroke-width="6"/>
+  <!-- Meniscus behind the upper lip, with broken highlights along the near edge. -->
+  <ellipse cx="133" cy="153" rx="100" ry="84" fill="url(#liquid)" stroke="#06293a" stroke-opacity=".72" stroke-width="3"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M35 146C41 88 118 52 177 80M213 106Q235 131 229 163" stroke="#effffc" stroke-width="2.7" opacity=".8"/>
+    <path d="M67 94Q95 69 145 73" stroke="#fffeed" stroke-width="3.6"/>
+    <path d="M56 202C107 257 192 241 221 189" stroke="#cae9ed" stroke-width="3" opacity=".63"/>
+    <path d="M93 225Q137 245 179 224" stroke="#faf7e5" stroke-width="1.7"/>
+    <path d="M34 130Q30 164 46 183M68 221Q113 255 178 232M230 157Q224 194 201 213" stroke="#092c43" stroke-width="2.6" opacity=".75"/>
+  </g>
+  <path d="M27 113Q29 86 52 60L70 74Q49 93 38 129L28 120Z" fill="url(#window)"/>
+  <path d="M51 79L62 87Q80 140 71 168L56 154Z" fill="url(#window)" opacity=".52"/>
+  <path d="M212 64Q235 87 235 116L210 111L195 78Z" fill="url(#window)" opacity=".44"/>
+  <path d="M80 90L94 84L98 108L83 118Z" fill="url(#window)" opacity=".58"/>
+  <path d="M201 170Q219 144 227 160Q218 191 207 194L182 227Z" fill="#fcf8df" opacity=".24"/>
+  <path d="M186 213L201 199L187 248L171 259Z" fill="url(#window)"/>
+  <path d="M36 162L51 180L63 236L53 226Z" fill="#e6faf4" opacity=".71"/>
+  <path d="M234 158L226 172L211 243L221 223Z" fill="#dcf9ff" opacity=".82"/>
+  <path d="M99 211L119 216L119 290L102 281Z" fill="url(#window)" opacity=".38"/>
+  <!-- Polished rolled rim. -->
+  <ellipse cx="133" cy="119" rx="112" ry="96.5" fill="none" stroke="#041d30" stroke-width="9" opacity=".89"/>
+  <ellipse cx="133" cy="116" rx="112" ry="96" fill="none" stroke="url(#edge)" stroke-width="7"/>
+  <ellipse cx="133" cy="116" rx="108" ry="92" fill="none" stroke="#dbf8ea" stroke-opacity=".65" stroke-width="1.7"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M22 95Q37 38 103 22M119 19Q153 15 177 26M203 40Q248 71 246 118" stroke="#f8fffd" stroke-width="2.5"/>
+    <path d="M26 95Q32 74 49 59M50 52Q61 41 83 33M131 22L154 24M198 39L205 45M28 150Q43 187 92 205M109 209Q148 216 171 206M214 183Q237 158 243 135" stroke="#fffef2" stroke-width="4.6"/>
+    <path d="M40 65L47 60M86 27L100 23M172 208Q212 196 228 167" stroke="#fff" stroke-width="2"/>
+    <path d="M216 176Q199 194 182 198M110 213Q130 216 147 214" stroke="#6c9dab" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="none">
+  <title>두근두근 마블 · 접힌 광목과 사방 박음질</title>
+  <defs>
+    <radialGradient id="cotton" cx=".43" cy=".38" r=".73">
+      <stop stop-color="#fff5df"/>
+      <stop offset=".66" stop-color="#faedd4"/>
+      <stop offset="1" stop-color="#eeddbf"/>
+    </radialGradient>
+    <!-- Soft ridges from storing the board folded in quarters. -->
+    <linearGradient id="ridge">
+      <stop stop-color="#ae825e" stop-opacity="0"/>
+      <stop offset=".29" stop-color="#966e4d" stop-opacity=".08"/>
+      <stop offset=".44" stop-color="#846245" stop-opacity=".22"/>
+      <stop offset=".475" stop-color="#976f49" stop-opacity=".12"/>
+      <stop offset=".54" stop-color="#fffbed" stop-opacity=".76"/>
+      <stop offset=".72" stop-color="#fffbed" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#fffbed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hem">
+      <stop stop-color="#6e4a29" stop-opacity=".29"/>
+      <stop offset=".06" stop-color="#fff8e7" stop-opacity=".85"/>
+      <stop offset=".48" stop-color="#fffaee" stop-opacity=".13"/>
+      <stop offset=".58" stop-color="#705133" stop-opacity=".18"/>
+      <stop offset=".73" stop-color="#fdf3d4" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a1875d" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soften" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <g id="crease" transform="skewX(.43)">
+      <rect width="96" height="900" fill="url(#ridge)"/>
+      <path fill="#a5896c" opacity=".16" filter="url(#soften)" d="M40 0Q71 97 40 285 48 89 23 0ZM48 409Q48 599 26 635 38 560 28 464ZM44 900 53 761 65 900Z"/>
+    </g>
+    <g id="wrinkles" filter="url(#soften)">
+      <path fill="#946b47" opacity=".18" d="M0 41Q66 105 126 234 48 95 0 76ZM0 183Q53 164 141 178 80 152 0 166ZM114 0Q143 88 241 115 153 72 153 0ZM356 0 171 136 327 0"/>
+      <path fill="#fff9e9" d="M0 23Q82 112 126 216 31 67 0 60ZM0 175Q53 152 141 174 80 147 0 150ZM150 0Q152 81 261 120 163 75 175 0ZM322 0 154 143 284 0"/>
+    </g>
+    <path id="stitch" d="M17 17Q309 15 571 18T1183 17Q1181 295 1184 516L1183 883Q880 886 613 882T17 883Q15 596 17 360Z"/>
+  </defs>
+  <rect width="1200" height="900" fill="url(#cotton)"/>
+  <g id="folds">
+    <use href="#crease" transform="translate(548 0)" opacity=".78"/>
+    <use href="#crease" transform="translate(1200 389) rotate(90) scale(1.2 1.334)" opacity=".65"/>
+    <use href="#wrinkles" opacity=".94"/>
+    <use href="#wrinkles" transform="translate(1200 900) rotate(180) scale(1.3 .83)"/>
+    <use href="#wrinkles" transform="translate(1200 0) rotate(90) scale(.68 .7)" opacity=".79"/>
+    <use href="#wrinkles" transform="translate(0 900) rotate(-90) scale(1.27 1.28)" opacity=".86"/>
+  </g>
+  <g id="turned-edges">
+    <rect width="30" height="900" fill="url(#hem)"/>
+    <rect width="30" height="900" transform="translate(1200 0) scale(-1 1)" fill="url(#hem)"/>
+    <rect width="30" height="1200" transform="translate(1200 0) rotate(90)" fill="url(#hem)"/>
+    <rect width="30" height="1200" transform="translate(0 900) rotate(-90)" fill="url(#hem)"/>
+    <path stroke="#8c6945" stroke-width="1.8" opacity=".48" d="M0 0l18 18M1200 0l-18 18M0 900l18-18M1200 900l-18-18"/>
+    <g fill="none" stroke-linecap="round">
+      <use href="#stitch" stroke="#7e5a3f" stroke-width="3" stroke-dasharray=".5 8.5" opacity=".66"/>
+      <use href="#stitch" stroke="#fff8e4" stroke-width="2.1" stroke-dasharray="6 3" stroke-dashoffset="-1.5" transform="translate(0 -1)"/>
+    </g>
+  </g>
+</svg>

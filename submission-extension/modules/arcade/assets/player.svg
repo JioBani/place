@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke="#241f35" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1">
+  <title>오락실 조작 레버</title>
+  <circle id="player-badge" cx="32" cy="32" r="32" fill="#642947" stroke="none"/>
+  <g id="control-panel">
+    <path fill="#7485a7" d="M7 42H57V48Q57 51 53 52L32 58Q30 58.5 27 58L10 54Q7 53 7 50Z"/>
+    <path fill="#c1d5df" stroke="none" d="M8 44L29 48V57L11 53Q8 52 8 50Z"/>
+    <path fill="#ffe3ac" d="M10 39L30 34Q32 33.5 35 34L54 38Q57 39 57 41V42Q57 44 54 45L32 51Q30 51.5 27 51L10 47Q7 46 7 44V42Q7 40 10 39Z"/>
+    <path fill="#fff9dc" stroke="none" d="M10 41L31 35Q33 34.5 36 35.3L54 39Q57 40 54 41.5L31 48Q29 48.5 27 48L10 44Q7 43 10 41Z"/>
+    <path fill="#3b4e66" d="M15 42Q15 39 22 38L31 37Q39 38 36 41Q34 44 26 45Q17 45 15 42Z"/>
+    <path fill="#ec8842" d="M39 37A6 3 0 0 1 51 37V40A6 3 0 0 1 39 40Z"/>
+    <ellipse fill="#ffda57" stroke="none" cx="45" cy="37" rx="5" ry="2.2"/>
+  </g>
+  <g id="chrome-shaft">
+    <path fill="#7788a6" d="M18 23L26 21L30 40Q28 43 23 42Z"/>
+    <path fill="#ecfaff" stroke="none" d="M20 26L23 24L27 41H24Z"/>
+  </g>
+  <g id="ball-top" transform="translate(2 1)">
+    <circle fill="#a72f49" cx="19" cy="18" r="13"/>
+    <path fill="#ff6155" stroke="none" d="M7 18A12 12 0 0 1 30 13Q29 23 20 25Q11 27 7 18Z"/>
+    <path fill="none" stroke="#fff3cf" stroke-width="4.3" d="M11.5 16Q13 11 18 10.5"/>
+    <circle fill="#ffb382" stroke="none" cx="24" cy="11" r="1.6"/>
+  </g>
+</svg>

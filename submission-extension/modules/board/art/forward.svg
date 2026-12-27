@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#193850" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <title>앞으로 · 한 번 더</title>
+  <g>
+    <path id="arrow" fill="#193850" stroke="none" d="M4 48C5 33 12 20 32 19L30 6Q46 13 62 28L34 51 33 37C19 35 12 39 4 48Z"/>
+    <path d="M16 32q5-7 17-7" stroke="#f7edd5" stroke-width="3.6"/>
+    <path id="dash" d="M8 21 4 18m11-3-5-8m12 5-1-6M11 53l13-9m-2 13 5-5" stroke="#c4452d"/>
+  </g>
+</svg>

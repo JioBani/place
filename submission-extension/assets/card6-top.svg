@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 400" width="1024" height="400">
+  <defs>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#171b48"/>
+      <stop offset=".84" stop-color="#1e255e"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#night)" d="M0 0h1024v400H0z"/>
+  <g fill="#ffda91">
+    <circle cx="83" cy="232" r="3.5"/>
+    <circle cx="242" cy="101" r="4"/>
+    <circle cx="409" cy="277" r="3.5"/>
+    <circle cx="568" cy="158" r="3"/>
+    <circle cx="896" cy="82" r="3"/>
+    <circle cx="944" cy="335" r="4"/>
+    <path d="M735 178a58 58 0 1 0 64 83 67 67 0 0 1-64-83Z"/>
+  </g>
+</svg>

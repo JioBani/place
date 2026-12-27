@@ -1,0 +1,111 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800" stroke-linejoin="round" stroke-linecap="round">
+  <title>에어하키 테이블</title>
+  <defs>
+    <linearGradient id="floor" x2=".2" y2="1">
+      <stop stop-color="#25365a"/><stop offset="1" stop-color="#415480"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".2" y2="1">
+      <stop stop-color="#5d80c2"/><stop offset="1" stop-color="#5a74b6"/>
+    </linearGradient>
+    <linearGradient id="bed" x1=".12" y1=".08" x2=".85" y2=".96">
+      <stop stop-color="#dfd1cf"/><stop offset=".56" stop-color="#ece0d8"/><stop offset="1" stop-color="#e0d1d0"/>
+    </linearGradient>
+    <linearGradient id="ivory" x2="1" y2=".16">
+      <stop stop-color="#f4caa3"/><stop offset="1" stop-color="#faddb9"/>
+    </linearGradient>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <pattern id="grain" patternUnits="userSpaceOnUse" width="220" height="220"><rect width="220" height="220" filter="url(#paper)"/></pattern>
+    <g id="cap" stroke="#1b2038" stroke-width="3.6">
+      <path d="M68 256L68 216Q69 148 145 146L177 146L186 186V206L150 205Q120 205 120 233L120 247Z" fill="url(#ivory)"/>
+      <path d="M120 247L109 240V212Q110 186 145 186H186V205H147Q120 205 120 232Z" fill="#273965" stroke-width="2.5"/>
+      <path d="M77 231L77 215Q80 158 150 155H172" fill="none" stroke="#fff0cf" stroke-width="6"/>
+    </g>
+    <g id="mouth" stroke="#191d36" stroke-width="3.5">
+      <path d="M69 250H107L120 247V359H69ZM69 531H120V650L107 656H69Z" fill="url(#ivory)"/>
+      <path d="M106 247L120 244V359L106 352ZM106 538L120 531V650L106 656Z" fill="#2a3d72"/>
+      <path d="M76 254V350M76 540V648" stroke="#fff0cf" stroke-width="5.5"/>
+      <path d="M46 353Q47 340 59 340L88 339Q99 339 102 351L118 359V531L102 539Q99 551 85 551H61Q46 551 46 535Z" fill="#303c67"/>
+      <path d="M46 352Q46 341 59 341H87Q99 341 102 353L118 359V531L103 537Q100 549 85 549H59Q46 549 46 536Z" fill="#222640"/>
+      <path d="M77 359H120V531H77Q67 531 67 520V371Q67 359 77 359Z" fill="#14182c" stroke-width="2"/>
+      <path d="M78 359H119V531H77Q69 531 69 523V510L79 519H110V373H76Q70 373 69 385V371Q69 359 78 359Z" fill="#393653" stroke="none"/>
+      <path d="M68 358L79 362H119V350L104 338H65Q40 338 39 361V527Q39 551 63 551H102L119 539V529H79L68 532Z" fill="#445b94"/>
+      <path d="M47 502V362Q47 348 65 347H102" fill="none" stroke="#7588b7" stroke-width="5"/>
+      <path d="M51 381V425" stroke="#b9c4df" stroke-width="4"/>
+      <path d="M80 351H102M80 541H101" stroke="currentColor" stroke-width="7"/>
+    </g>
+    <g id="screw" stroke="#21253e" stroke-width="2.5">
+      <circle r="6" fill="#b4b2bf"/><path d="M-2.8 2.8L2.8 -2.8"/>
+    </g>
+    <g id="grille" fill="none" stroke="#1d294b" stroke-width="6">
+      <path d="M0 0H75M0 9H75M0 18H75"/>
+    </g>
+  </defs>
+  <!-- The same blue-tiled floor and neighbouring cabinets seen in the lobby. -->
+  <rect width="1200" height="800" fill="url(#floor)"/>
+  <g fill="none" stroke="#192844" stroke-width="2.7" opacity=".82">
+    <path d="M-30 92L1230 112M-20 292L1250 313M-36 518L1238 539M-40 752L1220 771"/>
+    <path d="M144 -40L-30 613M405 -40L308 811M660 -40L684 811M932 -40L1044 818M1156 -40L1210 166"/>
+  </g>
+  <g stroke="#181e35" stroke-width="4">
+    <path d="M-18 -8L-18 60L112 95L174 42L174 -7Z" fill="#533d6e"/>
+    <path d="M109 95L110 -10H174V41Z" fill="#352f55"/>
+    <path d="M-6 24L111 52L175 0V-10H-6Z" fill="#715288"/>
+    <path d="M-6 8L111 36L165 -6" fill="none" stroke="#965e89" stroke-width="5"/>
+    <path d="M968 -5L955 30Q951 54 978 61L1210 108V-6Z" fill="#633041"/>
+    <path d="M981 -4L973 22Q969 34 987 39L1210 83V-7Z" fill="#a43c42"/>
+    <path d="M986 20L1201 62" stroke="#d05b50" stroke-width="7"/>
+    <path d="M-11 574L17 589Q27 594 26 615L21 805H-6" fill="#386b6e"/>
+    <path d="M-11 536L20 553Q28 557 27 572L23 635Q22 643 14 638L-8 626" fill="#6cb994"/>
+    <path d="M-7 544L17 558Q23 563 21 575L20 604" fill="none" stroke="#bdce90" stroke-width="6"/>
+  </g>
+  <path d="M0 135L185 104L1189 115L1203 382V800H63L1 737Z" fill="#151a32" opacity=".43"/>
+  <g stroke="#191d35" stroke-width="5">
+    <!-- Deep blue front apron with pale end caps. -->
+    <path d="M68 604L1133 603L1133 718Q1133 791 1055 791H152Q68 791 68 718Z" fill="#1d2440"/>
+    <path d="M68 583H1133V710Q1132 775 1058 776H150Q68 776 68 711Z" fill="#344b90"/>
+    <path d="M69 661Q105 672 179 718L180 776H147Q68 777 68 710Z" fill="#7081b8" stroke-width="3.2"/>
+    <path d="M1132 661Q1095 672 1021 718V776H1056Q1133 777 1132 710Z" fill="#626eab" stroke-width="3.2"/>
+    <path d="M181 750L1019 737V773H181Z" stroke="none" fill="#293d7a"/>
+    <path d="M68 216Q68 146 145 146L1054 146Q1132 146 1132 218V666Q1132 734 1055 735H149Q68 734 68 666Z" fill="#344b90"/>
+    <path d="M178 146H1022L1014 186H186ZM186 699H1014L1022 727H178Z" fill="url(#ivory)" stroke-width="3.2"/>
+    <path d="M106 215Q106 186 146 186H1055Q1094 186 1094 215V665Q1094 699 1054 699H145Q106 699 106 666Z" fill="#273a70" stroke-width="3.4"/>
+  </g>
+  <path d="M136 205H1064Q1080 205 1080 221L1080 669Q1080 685 1064 685H137Q120 685 120 669V221Q120 205 136 205Z" fill="url(#bed)" stroke="#191c33" stroke-width="3"/>
+  <g fill="#ffe7cb" opacity=".91">
+    <path d="M194 244Q195 237 206 236L333 234Q343 234 342 241Q342 246 330 246L204 249Q194 249 194 244Z"/>
+    <path d="M890 235L1006 234Q1019 234 1017 241Q1017 246 1006 246L889 248Q879 247 880 241Q880 236 890 235Z"/>
+    <path d="M171 641L288 639Q299 639 298 645Q296 651 286 651L169 653Q158 653 159 647Q159 642 171 641Z"/>
+    <path d="M838 641L991 637Q1002 638 1001 644Q999 651 988 651L835 654Q826 654 826 648Q827 642 838 641Z"/>
+  </g>
+  <path d="M600 206L600 360M600 530L600 684" fill="none" stroke="#cd5a60" stroke-width="5.5"/>
+  <path d="M600 360C647 360 685 397 685 445C685 493 648 530 600 530C552 530 515 493 515 445C515 397 553 360 600 360Z" fill="none" stroke="#ce5a5d" stroke-width="4.2"/>
+  <ellipse cx="600" cy="445" rx="8" ry="7" fill="#d98485"/>
+  <path d="M121 359V224Q121 206 136 206H1063Q1077 206 1078 219H152Q133 219 133 237V355Z" fill="#766884" opacity=".29"/>
+  <path d="M184 155H1015M186 719H1014" fill="none" stroke="#fff0cf" stroke-width="6.4"/>
+  <use xlink:href="#mouth" color="#d85851"/>
+  <use xlink:href="#mouth" color="#7190d1" transform="translate(1200 0) scale(-1 1)"/>
+  <use xlink:href="#cap"/>
+  <use xlink:href="#cap" transform="translate(1200 0) scale(-1 1)"/>
+  <use xlink:href="#cap" transform="translate(0 859) scale(1 -.85)"/>
+  <use xlink:href="#cap" transform="translate(1200 859) scale(-1 -.85)"/>
+  <use xlink:href="#grille" x="226" y="744"/>
+  <use xlink:href="#grille" x="899" y="744"/>
+  <g stroke="#191d36" stroke-width="4">
+    <!-- A low score housing fixed to the far rail. -->
+    <path d="M205 161L206 69Q206 17 263 17H933Q994 17 994 72L995 161Z" fill="#304787"/>
+    <path d="M196 139L199 68Q200 14 259 14H939Q998 14 1000 68L1004 139Q1005 153 989 153H211Q196 153 196 139Z" fill="url(#paint)"/>
+    <path d="M198 69Q201 14 259 14H295V149L210 149Q196 149 196 135Z" fill="url(#ivory)" stroke-width="3"/>
+    <path d="M1001 69Q999 14 938 14H905V149L990 149Q1005 149 1004 135Z" fill="url(#ivory)" stroke-width="3"/>
+    <path d="M210 61Q213 25 263 24H289M910 24H941Q984 25 990 62" stroke="#fff0d1" fill="none" stroke-width="6"/>
+    <path d="M302 23H898" stroke="#c7c9e2" stroke-width="5.5"/>
+    <path d="M227 68Q228 40 259 40H940Q972 41 973 69L975 117Q974 132 956 132H244Q225 132 225 117Z" fill="#21223a"/>
+    <path d="M231 72Q231 46 261 46H470L405 126H240Q231 126 231 116Z" stroke="none" fill="#2d2e48"/>
+    <path d="M445 126L508 46H549L485 126ZM811 126L872 46H909L846 126Z" fill="#39374f" stroke="none" opacity=".61"/>
+  </g>
+  <use xlink:href="#screw" x="211" y="114"/>
+  <use xlink:href="#screw" x="989" y="114"/>
+  <rect width="1200" height="800" fill="url(#grain)" opacity=".089"/>
+</svg>

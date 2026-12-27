@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1800" height="1200" stroke-linecap="round" stroke-linejoin="round" stroke="#1c1b32" stroke-width="5">
+<title>오락실 안쪽의 빨간 펀치머신</title>
+<defs>
+  <linearGradient id="back" x2=".08" y2="1">
+   <stop stop-color="#243558"/><stop offset="1" stop-color="#203052"/>
+  </linearGradient>
+  <linearGradient id="enamel" x2=".72" y2=".5">
+   <stop stop-color="#d35147"/><stop offset="1" stop-color="#be4043"/>
+  </linearGradient>
+  <linearGradient id="wall" x2=".62" y2=".4">
+   <stop stop-color="#96708d"/><stop offset="1" stop-color="#6e557b"/>
+  </linearGradient>
+  <linearGradient id="bulb" x2="0" y2="1">
+   <stop stop-color="#ffda8a"/><stop offset="1" stop-color="#ebac65"/>
+  </linearGradient>
+  <g id="seat" stroke-width="4">
+   <path d="M-38 3l-8 105h12L-25 5m55 1 6 101h11L41 4M-4 5v89h10V5Z" fill="#45517a"/>
+   <path d="M-49-5Q-51-16 0-16t49 11v14c0 11-97 12-98-1Z" fill="#773e57"/>
+   <path d="M-45-8C-29-18 38-15 46-6C49 2-45 3-45-8" fill="#ac4e56" stroke="none"/>
+  </g>
+  <pattern id="grip" width="26" height="14" patternUnits="userSpaceOnUse">
+    <rect width="26" height="14" fill="#918095" stroke="none"/>
+    <path d="M3 9l9-4m4 0 6 4" stroke="#534760" stroke-width="3"/>
+  </pattern>
+</defs>
+<!-- Back wall and the row of machines beyond the punching bag. -->
+<rect x="-5" y="-5" width="1210" height="810" fill="url(#back)" stroke="none"/>
+<path d="M-4-6v83L721 104 1209 76V-8" fill="#2b4064"/>
+<path d="M73 0l349 85m95-88 140 102m355-105L856 102" fill="none" stroke="#162443" stroke-width="4"/>
+<path d="M268 88l948 8v53l-946 11" fill="#1f2c48" stroke="#172540"/>
+<path d="M332 145l392 4 4 276-401 1Z" fill="#2d466d" stroke="#19243a"/>
+<path d="M360 145l350 5-5 91-343 17" fill="#28426d" stroke="none"/>
+<path d="M365 264l383-19v214l-390 13Z" fill="#1e304f" stroke="none"/>
+<path d="M665 152v85m-7 10-16 216M363 236l358-12" fill="none" stroke="#16223d" stroke-width="3"/>
+<path d="M-10 539l896-31 320-31v330H-11Z" fill="#30466c" stroke="#1c2c49"/>
+<path d="M-9 619l851-42m-204-57-103 285m-30-281L104 808" stroke-width="3" stroke="#1b2942" fill="none"/>
+<path d="M-13 560l588-18-345 104-250-15zM625 560l450-48 146 58-67 100-579-20Z" stroke="none" fill="#20314f"/>
+<g stroke-width="3.6" stroke="#19243f">
+  <path d="M271 334l48-111q5-16 28-16l94 4 27 84-4 97-12 130-128 3Z" fill="#192944"/>
+  <path d="M349 212l92 1 19 79-83 1Z" fill="#3b517a"/>
+  <path d="M360 227l76 1 14 51-71-1Z" fill="#314267"/>
+  <path d="M382 296l75-1-6 95-82 4Z" fill="#192842"/>
+  <path d="M388 303l64-1-6 74-65 1Z" fill="#345584"/>
+  <path d="M374 391l78-4 43 20v17l-123 4Z" fill="#344970"/>
+  <path d="M402 425l89-3-9 105-68 4Z" fill="#1b2843"/>
+  <path d="M373 318l108-6" stroke="none"/>
+  <path d="M366 392l11-4 74-1 44 20-90 5Z" fill="#40577b"/>
+  <path d="M419 399l8-1m10 0 8-1" fill="none"/>
+</g>
+<use href="#seat" transform="translate(422 427)scale(.92)"/>
+<!-- The blue-violet shooting booth just to the left in the lobby. -->
+<g stroke-width="4" stroke="#241d38">
+  <path d="M-9 105l218-9q47-1 65 24l51 50q12 8 16 57l11 304-72 47-290-1Z" fill="#403966"/>
+  <path fill="#694883" d="M-10 101l233-7c42 0 54 25 56 70l-291 7Z"/>
+  <path fill="#4a3867" d="M279 164l47 34q-3-48-51-79q9 8 4 45"/>
+  <path d="M-9 172l283-8 1 233-284 9Z" fill="url(#wall)"/>
+  <path d="M-8 172l267-6-32 36-235 8" fill="#3c2d52"/>
+  <path d="M-18 179l210-6-23 18-182 6" fill="#f6d09c" stroke="none"/>
+  <path d="M44 207l165-2 40 47-155 147H-7L-8 270Z" fill="#a87f99" stroke="none"/>
+  <g transform="translate(94 291)rotate(-1)">
+    <ellipse rx="71" ry="73" fill="#be5055"/>
+    <g stroke="none" fill="#f9c696">
+     <ellipse rx="59" ry="61"/>
+     <ellipse rx="46" ry="47" fill="#bf5156"/>
+     <ellipse rx="33" ry="34"/>
+     <ellipse rx="18" ry="19" fill="#c04a4e"/>
+    </g>
+  </g>
+  <path d="M4 205h56L-7 269v-55M226 272L94 410l151-4Z" fill="#dd9e9d" stroke="none" opacity=".8"/>
+  <path d="M231 165l39-1 5 236-42-3Z" fill="#734b85"/>
+  <path d="M249 165l20 1 6 231-18-8Z" fill="#815695" stroke="none"/>
+  <path d="M-14 408l289-12v174l-285 13Z" fill="#62437d"/>
+  <path d="M-8 445l191-6-149 141h-42" fill="#73467e" stroke="none"/>
+  <path d="M-13 403l277-9 44 19-22 19-297 10Z" fill="#a46c98"/>
+  <path d="M-12 419l293-2 2 27-295 7Z" fill="#82548b"/>
+  <path d="M281 417l27-4 2 18-27 13Z" fill="#554377"/>
+  <path d="M279 443l1 127" fill="none"/>
+  <!-- Orange carnival rifle grip and loop of cable -->
+  <path d="M79 409l19-65 32 3 5 57 13 7-77 2Z" fill="#9b4744"/>
+  <path d="M125 377l31 4-10 12-22-1" fill="none" stroke-width="5"/>
+  <path d="M161 344l27-3 5 6v16l-18 3" fill="#ab5640"/>
+  <path d="M60 355l113-13c12-1 10 24 6 26l-69 12-14 31-35 1 4-33-16-1q-7-21 11-23Z" fill="#d96c47"/>
+  <path d="M61 358l110-13 5 8-109 14Z" fill="#ffc47b" stroke="none"/>
+  <path d="M60 356c14 1 12 20 9 23l-18-1c-6-12-3-22 9-22Z" fill="#efa356"/>
+  <path d="M58 372c-32 31-38 144-4 149 32 7 32-72 33-111" fill="none" stroke-width="7"/>
+</g>
+<!-- Fluorescent ceiling lamp -->
+<g stroke="#1b2037" stroke-width="4">
+ <path d="M62 36L450 49 442 75 48 65Z" fill="#485172"/>
+ <path d="M48 65L442 75 427 91 58 79Z" fill="#ffdfa7"/>
+ <path d="M71 36L428 48" fill="none" stroke="#657090"/>
+ <path d="M245 42V-5h13v46" fill="#2e3453"/>
+</g>
+<!-- The side aisle, recessed wall panels and the far bank of games. -->
+<path d="M345 187H1210V541L698 527 344 541Z" fill="#243858" stroke="#182541"/>
+<path fill="#182843" d="M347 175H1202V205L349 229Z" stroke="none"/>
+<path d="M348 231L1207 207M345 506l863-21" stroke="#182441" stroke-width="5"/>
+<g stroke="#151f3b" stroke-width="3">
+ <path d="M965 204l177-5v296l-177 6Z" fill="#1b2c49"/>
+ <path d="M980 218l147-5v270l-148 6Z" fill="#2f476e"/>
+ <path d="M995 226h117v251H995Z" fill="#203453"/>
+ <path d="M997 226h113v54L995 358Z" fill="#2c4467" stroke="none"/>
+ <path d="M1011 361h20v7h-20Z" fill="#556488"/>
+ <path d="M345 167L1199 145v24l-854 26Z" fill="#344568"/>
+ <path d="M955 105l237-18 8 19-235 18Z" fill="#3c5073"/>
+ <path d="M959 117l241-20-4 15-232 18Z" fill="#edbd8b"/>
+ <path d="M996 102V-8m176 96V-8" stroke-width="6" fill="none"/>
+</g>
+<!-- Distant arcade cabinets and stools remain behind the glove. -->
+<g fill="#1c2a47" stroke="#14213c" stroke-width="4">
+ <g id="arcade-row">
+  <path d="M351 290l13-67 85 2 20 72-11 86 24 17-13 117-102-3-16-106 9-37Z"/>
+  <path d="M363 235l78 3 14 37-98-1Z" fill="#384f73"/>
+  <path d="M369 243l63 1 8 22h-75Z" fill="#4d6182" stroke="none"/>
+  <path d="M359 284l85 2 11 92-103 2Z" fill="#304666"/>
+  <path d="M368 296h64l7 64h-74Z" fill="#192b4b"/>
+  <path d="M374 302h49l-55 38Z" fill="#203656" stroke="none"/>
+  <path d="M353 383l101-3 24 19-109 6-20-7Z" fill="#3e5174"/>
+  <path d="M375 395v-15m28 10h8m7 0h6" fill="none"/>
+  <circle cx="375" cy="379" r="6" fill="#a45255"/>
+  <path d="M374 418l72-2-7 85-59 2Z" fill="#21314f"/>
+ </g>
+ <use href="#arcade-row" transform="translate(168 55)scale(.89)"/>
+ <use href="#arcade-row" transform="translate(737 -41)scale(1.08)"/>
+</g>
+<path d="M345 520l318-6 108 38-320 17-96-8ZM1020 513l191-5v68l-239-30Z" stroke="none" fill="#1b2b48"/>
+<use href="#seat" transform="translate(409 465)scale(.82)"/>
+<use href="#seat" transform="translate(528 456)scale(.69)"/>
+<path d="M0 578l1200-20v235L0 802Z" fill="#31476b" stroke="none"/>
+<path d="M0 590l1200-26M0 655l1200-34M0 757l1200-51M351 564L-32 794M516 571L373 803M785 570l192 231M984 566l231 146" fill="none" stroke="#1c2c48" stroke-width="3"/>
+<path d="M0 569l360-10-179 105L0 676Zm1054-7 146-6v29l-104 17Zm-748 92 168-4-65 95-282 10Z" fill="#293e61" stroke="none"/>
+<ellipse cx="1137" cy="569" rx="57" ry="10" fill="#202d4a" stroke="none"/>
+<use href="#seat" transform="translate(1138 467)scale(.94)"/>
+<path d="M4 101l232-6q37-1 54 28l53 76 7 346-73 36-283 10Z" fill="#132345" stroke="none" opacity=".17"/>
+<!-- Steel footboard, raised red plinth and cast shadow. -->
+<path d="M307 741l379-103 353 31 155 83-279 44-479 8Z" fill="#192644" opacity=".86" stroke="none"/>
+<path d="M403 739l243-60 353 7 24 31-8 26-146 39-486-5Z" fill="#181931" stroke-width="7"/>
+<path d="M383 761l4-14 226-75 388 7 16 34-165 47Z" fill="#756179"/>
+<path d="M383 755l461-2 173-43-4 24-165 41-464-5Z" fill="#423952"/>
+<path d="M393 758l446 1m15-1 150-39" stroke="#ac8684" stroke-width="4"/>
+<path d="M405 745l196-62 229 7-86 56Z" fill="url(#grip)" stroke-width="4"/>
+<path d="M445 742l165-51M495 743l143-50M550 743l114-45" fill="none" stroke="#483f59" stroke-width="3"/>
+<path d="M661 649l59-22 235 4q36 2 42 34l13 45-115 28-273-11 19-61q5-14 20-17Z" fill="#8f3342" stroke-width="7"/>
+<path d="M639 676l9-17q10-16 29-13l182 8q30 0 32 20l4 63-268-12Z" fill="#cc4845"/>
+<path d="M646 671q7-21 35-18l168 9q26 0 29 13l-207-5-31 21Z" fill="#f37e5b" stroke="none"/>
+<path d="M679 699l144 5m-149 7 149 4" stroke="#8c303d" stroke-width="6"/>
+<path d="M906 680l66-14 10 34-73 16Z" fill="#6b303f"/>
+<!-- Upright housing and seam on the shaded right side. -->
+<path d="M740 134l217-16 20 523-99 27-199-13 13-94 29-299Z" fill="#9b3744" stroke-width="7"/>
+<path d="M730 161l181-33-3 265-12 259-218 2 13-118 18-215Z" fill="url(#enamel)"/>
+<path d="M899 307q-69 19-83 91l-15 252 91 1Z" fill="#ae373f" stroke="none"/>
+<path d="M730 159l177-32v67l-182 35Z" fill="#ac3840" stroke="none"/>
+<path d="M687 648l48-411 8-3-37 413Z" fill="#f47259" stroke="none"/>
+<path d="M910 126l45 10 19 500-77 17Z" fill="#933441"/>
+<path d="M942 184l12 4 13 436-9 3Z" fill="#af3d46" stroke="none"/>
+<path d="M931 502l25-5m-24 18 24-5m-24 18 25-5m-24 18 24-5" fill="none" stroke-width="5"/>
+<!-- Rounded overhang, dark underside and steel retaining collar. -->
+<path d="M446 173l-1-75q0-41 64-53c80-17 249-20 370-9q71 7 83 46l5 102-72-22-158 27-174 16Z" fill="url(#enamel)" stroke-width="7"/>
+<path d="M451 120V92q2-38 85-47 101-13 285-8l-116 7Q530 46 490 64q-30 11-39 56Z" fill="#ff8c70" stroke="none"/>
+<path d="M459 161l-1-61 11-22v80Z" fill="#e46859" stroke="none"/>
+<path d="M895 42q59 11 63 42l6 95-53-17-2-88Z" fill="#b44044" stroke="none"/>
+<path d="M898 43l9 26 2 89m-92 17 4-22q77-15 141 11" fill="none" stroke-width="4"/>
+<path d="M447 169q44-27 170-21c78 1 171 10 202 37q7 6-7 13l-87 29-46-10c-49-6-135-6-191-23q-35-10-41-25Z" fill="#211f34" stroke-width="6"/>
+<path d="M491 167c59-14 206-12 287 24q-128 28-287-24" fill="#302a42" stroke="none"/>
+<path d="M545 176c-1-18 112-22 112-2l-1 22-111 3Z" fill="#584969" stroke-width="4"/>
+<ellipse cx="600" cy="198" rx="56" ry="11" fill="#262034" stroke-width="4"/>
+<path d="M552 191l-1-15 12-5v19Z" fill="#867190" stroke="none"/>
+<g transform="translate(90 32) scale(.79)">
+<!-- Inset translucent dial and round amber button -->
+<path d="M798 450C802 311 862 207 1031 187l1 98C946 310 920 359 912 454Z" fill="#f7be79"/>
+<path d="M799 439c8-143 77-235 232-251l-2 18C890 222 826 303 820 445Z" fill="#ee7464" stroke="none"/>
+<path d="M799 448c0-48 9-137 68-194l13 11c-48 60-53 104-57 184Z" fill="#ffdfa6" stroke="none"/>
+<path d="M815 450c1-145 81-225 216-246l1 81C945 307 915 356 912 454Z" fill="#211f34"/>
+<path d="M828 450c4-116 66-212 202-232l1 67c-85 25-116 75-118 167Z" fill="#ffca61" stroke-width="4"/>
+<path d="M902 273q58-50 128-54l1 65q-38 10-70 39" fill="#fc904d" stroke="none"/>
+<path d="M948 243q39-18 81-23v63l-36 14Z" fill="#f36f56" stroke="none"/>
+<path d="M896 276l63 47m-101 7 71 31m-94 20 79 17m-47 23 42 5m38-184 41 56" fill="none" stroke-width="4"/>
+<path d="M871 460c-51 2-66 44-57 79q8 46 60 45c39-1 64-39 61-74-3-32-27-53-64-50Z" fill="#242239"/>
+<ellipse cx="866" cy="519" rx="55" ry="60" fill="#57516e"/>
+<ellipse cx="864" cy="520" rx="42" ry="48" fill="url(#bulb)" stroke-width="4"/>
+<path d="M832 511q6-27 31-32" fill="none" stroke="#ffe5ab" stroke-width="6"/>
+</g>
+<!-- Recessed coin door. The removable token and slide are separate controls. -->
+<path d="M724 492l173-2-5 149-182 1Z" fill="#a13640" stroke-width="4"/>
+<path d="M728 496l164-2-4 139-173 3Z" fill="#b64241" stroke="#de6650" stroke-width="3"/>
+<rect x="748" y="505" width="126" height="95" rx="12" fill="#553c50"/>
+<rect x="756" y="509" width="110" height="83" rx="8" fill="#827184"/>
+<rect x="777" y="547" width="68" height="13" rx="6" fill="#1b1a31"/>
+<path d="M739 609l138-1" stroke="#702737" stroke-width="4"/>
+<path d="M745 623h127" stroke="#7e2a38" stroke-width="6"/>
+</svg>

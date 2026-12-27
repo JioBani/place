@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"
+     preserveAspectRatio="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>인형뽑기 유리장과 조작대</title>
+  <!-- The lobby's peach hood, blue back panel and flat powder-blue control shelf. -->
+  <path fill="#242b49" d="M0 0H1200V800H0Z"/>
+  <g id="painted-back">
+    <path fill="#3d6388" d="M0 78H1200V643H0Z"/>
+    <path fill="#395778" d="M87 146L1110 143L1090 266Q815 246 490 245L85 260Z"/>
+    <path fill="#41678b" d="M115 239Q571 235 1088 233V480H115Z"/>
+    <path fill="#355577" d="M110 405L1091 399V522H113Z"/>
+    <path fill="#53779b" d="M115 200L1090 198L1089 232L116 234Z"/>
+    <path fill="#2c476d" d="M92 242Q528 237 1091 238L1089 232Q730 231 95 235Z"/>
+    <path fill="#365474" d="M108 193L186 201L187 482L108 492ZM1010 199L1094 189V494L1010 480Z"/>
+    <path fill="#5e82a2" d="M109 199L177 205L179 481L115 487ZM1020 205L1094 199V487L1019 481Z"/>
+    <path fill="#7391ad" d="M109 199L125 199L126 485L115 487ZM1076 202L1094 199V487L1078 484Z"/>
+  </g>
+  <g id="side-panes">
+    <path fill="#567ca1" d="M25 89L109 186L115 481L31 651Z"/>
+    <path fill="#4b7299" d="M1178 90L1094 186L1088 480L1176 650Z"/>
+    <path fill="#637e9f" d="M26 238L113 258L115 471L23 616ZM1172 247L1096 260L1090 475L1176 618Z"/>
+    <path fill="#486184" d="M28 453L115 404L115 482L33 649ZM1172 451L1088 403V480L1177 650Z"/>
+    <path fill="none" stroke="#2d486a" stroke-width="4" d="M108 170Q111 306 114 482M1095 186L1088 488"/>
+  </g>
+  <g id="ceiling">
+    <path fill="#293e60" d="M8 94H1192L1105 204L1031 211Q642 207 182 215L104 206Z"/>
+    <path fill="#4b7397" d="M13 98H1181L1096 194L1016 205Q616 198 186 206L105 198Z"/>
+    <path fill="#3b5e83" d="M18 106L1192 97L1152 153L584 161L372 201L185 205L107 198Z"/>
+    <path fill="#345071" d="M36 102L1157 100L1144 128Q839 142 56 136Z"/>
+    <path fill="#243d60" d="M36 98H1171L1151 115L49 116Z"/>
+    <path fill="#6984a4" d="M48 104H1155L1147 110L56 111Z"/>
+  </g>
+  <g id="prize-bed">
+    <path fill="#293d61" d="M114 475L1088 474L1198 619V675H2L4 618Z"/>
+    <path fill="#7795b0" d="M116 482L1086 480L1191 623V672H7V626Z"/>
+    <path fill="#a5bdd0" d="M127 502L1076 499L1184 638L1180 666H9L12 640Z"/>
+    <path fill="#6987ad" d="M42 641L123 500L1078 496L1102 528L895 531L828 548L196 548L153 613Z"/>
+    <path fill="#d0d4d2" d="M893 655L994 548H1024L934 655ZM1042 547H1053L964 655H950Z" opacity=".54"/>
+    <path fill="#3d587e" d="M40 537L169 511L246 558L294 650L242 665H31Z"/>
+  </g>
+  <defs>
+    <linearGradient id="reflected-lamp" x2="0" y2="1">
+      <stop stop-color="#fffef7" stop-opacity=".74"/>
+      <stop offset="1" stop-color="#f5f6f0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Main lamp streaks sit on the rear pane so the claw remains legible at both stops. -->
+  <g id="window-streaks" fill="#fffdf1">
+    <path opacity=".53" d="M43 255L200 102H286L43 345Z"/>
+    <path opacity=".16" d="M44 370L310 103L335 104L44 398Z"/>
+    <path fill="url(#reflected-lamp)" d="M1094 103L1155 102L1155 135L932 358L871 328Z"/>
+    <path opacity=".12" d="M1157 184L1036 302L1028 334L1155 207Z"/>
+    <path opacity=".09" d="M1102 649L1159 592V620L1127 649Z"/>
+  </g>
+  <g id="rounded-hood" stroke="#1d2036">
+    <path fill="#f8ce9f" stroke-width="5.4" d="M-3 98L-1 72Q6 6 89 1Q508-1 1111 1C1162 1 1195 23 1201 72L1202 97Q924 101 575 99Z"/>
+    <path fill="#c6b2ac" stroke="none" d="M2 95V71C6 26 42 7 89 4L99 4Q23 11 21 91L21 96Z"/>
+    <path fill="#edb98f" stroke="none" d="M22 80Q688 89 1053 78Q1177 76 1178 61Q1195 64 1198 94Q782 99 22 95Z"/>
+    <path fill="#ffe3b8" stroke="none" d="M33 29Q57 4 115 4L1114 4Q1161 5 1180 33Q1154 14 1104 14L100 12Q56 13 33 29Z"/>
+    <path fill="none" stroke="#fff0c1" stroke-width="4" d="M82 15Q100 11 161 12M966 13L1092 13Q1148 13 1165 29"/>
+    <path fill="none" stroke-width="3.6" d="M21 95C21 37 43 11 91 2M1179 96C1177 46 1157 9 1109 2"/>
+    <path fill="none" stroke="#8f686b" stroke-width="2.6" d="M42 33Q49 21 64 16M1158 33Q1150 21 1137 16"/>
+  </g>
+  <g id="control-shelf">
+    <path fill="#f7cfa1" stroke="#1c2037" stroke-width="6" d="M0 657H1200L1199 782Q1199 800 1177 800H24Q2 800 1 785Z"/>
+    <path fill="#7384a3" d="M3 743L36 754L44 797H19Q5 797 4 784Z"/>
+    <path fill="#abcae0" stroke="#1c2037" stroke-width="5.7" d="M32 664Q609 660 1168 665L1197 751Q1202 771 1179 771Q596 775 21 771Q-2 770 3 753Z"/>
+    <path fill="#7895bd" d="M34 666L1166 668L1177 699L1083 686L220 685L16 728Z"/>
+    <path fill="#c5d9e4" d="M30 767L111 704H182L116 767ZM122 767L207 702H218L147 767ZM894 767L997 683L1107 692L1010 767Z" opacity=".66"/>
+    <path fill="#ffdeae" d="M32 776Q374 781 707 778L1177 776L1164 781L49 783Z"/>
+    <path fill="none" stroke="#282238" stroke-width="3.7" d="M35 775L40 797M1165 774L1162 799"/>
+  </g>
+</svg>

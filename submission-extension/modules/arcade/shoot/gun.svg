@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="200" height="320" viewBox="0 0 200 320" preserveAspectRatio="none" stroke="#271932" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+  <title>회전축 위의 주황색 아케이드 사격총</title>
+  <defs>
+    <linearGradient id="enamel" x2="0" y2="1"><stop stop-color="#ffb049"/><stop offset=".6" stop-color="#fa7328"/><stop offset="1" stop-color="#e85627"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#a93325"/><stop offset=".25" stop-color="#ff8736"/><stop offset=".82" stop-color="#bc3923"/><stop offset="1" stop-color="#72213a"/></linearGradient>
+    <linearGradient id="groove" x2="0" y2="1"><stop stop-color="#76232a"/><stop offset="1" stop-color="#cd4d23"/></linearGradient>
+    <g id="grooves" stroke-width="1.8"><rect width="60" height="8" rx="3.7" fill="url(#groove)"/><path d="M3 9H57" stroke="#ffac52"/></g>
+  </defs>
+  <!-- Receding barrel and front sight. -->
+  <path d="M66 16Q66 9 76 9H124Q133 9 134 16L145 62H55Z" fill="url(#edge)"/>
+  <path d="M75 15H126L134 48H66Z" fill="url(#enamel)" stroke-width="1.75"/>
+  <path d="M94 4Q94 2 98 2H103Q106 2 106 4L108 23H92Z" fill="#f7952c" stroke-width="3"/>
+  <path d="M97 5H104" stroke="#ffe294" stroke-width="3"/>
+  <path d="M67 28L73 16H88" fill="none" stroke="#ffe891" stroke-width="3"/>
+  <!-- Central moulded slide. -->
+  <path d="M59 52Q61 40 73 40H129Q143 40 144 53L166 132Q171 152 156 197L137 244H62L41 197Q30 153 33 133Z" fill="url(#edge)" stroke-width="5"/>
+  <path d="M72 41H128Q137 41 139 54L154 130L137 197L64 196L46 132L61 54Q64 42 72 41Z" fill="url(#enamel)" stroke="#8d3028" stroke-width="2.5"/>
+  <path d="M46 130L62 53Q64 42 73 42H125L78 49Q73 49 71 59L57 126Z" stroke="none" fill="#ffcd68"/>
+  <path d="M80 47L116 46M62 77L68 55Q69 49 75 49" stroke="#fff3aa" stroke-width="3.7" fill="none"/>
+  <path d="M129 41Q140 41 141 49L157 126L151 145L127 43Z" fill="#df4b23" stroke="none"/>
+  <path d="M68 84L131 84L137 114H62Z" fill="#dc5124" stroke="#983323" stroke-width="1.9"/>
+  <path d="M67 87H129L132 106H64Z" fill="#fc852c" stroke="none"/>
+  <path d="M38 115L56 110H144L162 115" fill="none" stroke-width="2.4"/>
+  <path d="M54 115H145" stroke="#ffbe59" stroke-width="3.1"/>
+  <path d="M36 130Q37 119 57 119H143Q163 119 164 133L158 189L137 239H63L41 188Z" fill="#ae3523"/>
+  <path d="M55 120H143Q157 117 157 130L152 179H50L44 131Q43 120 55 120Z" fill="#f3762a" stroke="#9e3324" stroke-width="2"/>
+  <path d="M41 149L42 131Q42 121 57 122H134L65 127L62 150Z" fill="#ffc55a" stroke="none"/>
+  <path d="M61 182V135Q61 128 69 128H132Q140 128 140 135V183Z" fill="#eb6124" stroke="#973629" stroke-width="2.6"/>
+  <use href="#grooves" x="70" y="135"/><use href="#grooves" x="70" y="149"/><use href="#grooves" x="70" y="163"/>
+  <!-- Raised metal sight and grip behind the breech. -->
+  <path d="M76 125V108Q76 106 81 106H93V115H108V106H122Q126 106 126 110V125Z" fill="#3e2838" stroke-width="3"/>
+  <path d="M80 111H89M112 111H121" stroke="#ffd487" stroke-width="3.5"/>
+  <path d="M40 187Q40 179 51 179H149Q160 179 160 187L152 228Q147 250 127 256H73Q53 251 48 229Z" fill="url(#edge)"/>
+  <path d="M60 184H143L137 218H63Z" fill="#ff8c34" stroke="#ad3b28" stroke-width="2.5"/>
+  <path d="M64 190H123" stroke="#ffda83" stroke-width="3"/>
+  <path d="M50 165L46 135" stroke="#ffe38f" stroke-width="2.2"/>
+  <path d="M67 231L59 295Q58 306 68 314H132Q141 306 141 295L133 231Z" fill="#632334"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="400" viewBox="0 0 1024 400">
+  <title>백화점 쇼윈도 위쪽의 남색 커튼</title>
+  <defs>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#0e122c" stop-opacity=".56"/>
+      <stop offset=".82" stop-color="#151b3c" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#151b3c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="#1a2445" d="M0 0H1024V400H0Z"/>
+  <!-- The folds meet card4.png at its top edge. -->
+  <g id="velvet">
+    <path fill="#293765" d="M0 0H158Q128 222 77 400H0Z"/>
+    <path fill="#2f3f73" d="M160 0H271Q248 171 172 400H80Q109 263 160 0Z"/>
+    <path fill="#3b4b83" d="M307 0H389C365 200 346 297 319 400H237Q284 199 307 0Z"/>
+    <path fill="#283563" d="M396 0H482Q480 221 460 400H356Q387 177 396 0Z"/>
+    <path fill="#293766" d="M493 0H519L507 400H472Q491 233 493 0Z"/>
+    <path fill="#2a3867" d="M523 0H608Q623 219 644 400H549Q536 240 523 0Z"/>
+    <path fill="#283564" d="M630 0H681Q697 221 734 400H675Q651 280 630 0Z"/>
+    <path fill="#394880" d="M727 0H842Q870 212 903 400H805Q758 237 727 0Z"/>
+    <path fill="#2d3b6d" d="M844 0H1024V400H910Q853 192 844 0Z"/>
+  </g>
+  <g id="valance">
+    <path fill="#111a39" d="M0 0H1024V161Q927 208 817 227Q727 233 671 194Q509 296 352 195Q206 278 0 169Z"/>
+    <path fill="#39497f" d="M0 0H1024V143Q858 229 721 196Q626 166 511 168Q404 164 314 193Q177 233 0 149Z"/>
+    <path fill="#202b55" d="M0 50Q128 172 353 142Q168 218 0 104ZM1024 47Q886 174 665 137Q850 216 1024 96Z"/>
+    <path fill="#303e76" stroke="#172041" stroke-width="8" d="M176 -12H850Q769 220 528 230Q272 236 176 -12Z"/>
+    <path fill="#1d2853" d="M204 17Q304 160 506 173Q715 174 823 17Q729 200 507 199Q293 195 204 17Z"/>
+    <path fill="#414e85" d="M311 87Q492 192 708 88Q504 225 311 87Z"/>
+  </g>
+  <path fill="url(#shade)" d="M0 0H1024V400H0Z"/>
+</svg>

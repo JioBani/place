@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360" stroke="#193850" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="none">
+  <title>두근두근 마블 · 알아가는 사이</title>
+  <desc>물음표를 띄운 청록 토끼 말과 아이보리 주사위가 민트빛 말판 위에 놓여 있어요.</desc>
+
+  <g id="mat">
+    <path fill="#217d76" d="M16 305 87 78H454L524 306V318Q524 333 503 333L34 333Q14 333 16 305Z"/>
+    <path fill="#5bc7b3" d="M84 85Q88 73 104 73H435Q451 73 455 85L523 303Q529 321 506 321L30 321Q11 321 17 302Z"/>
+    <path stroke="#fff1c6" stroke-width="3.3" d="M96 85H444L512 309H28Z"/>
+    <g id="track" stroke-linecap="butt">
+      <path d="M64 273H401C469 273 459 191 394 191H142C85 191 99 120 157 120H411" stroke-width="58"/>
+      <path d="M70 273H401C469 273 459 191 394 191H142C85 191 99 120 157 120H405" stroke="#fff5da" stroke-width="47"/>
+      <path stroke="#b2ebdb" stroke-width="47" d="M137 273H207M279 273H349M269 191H332M156 120H211M327 120H383"/>
+      <path stroke="#8acdeb" stroke-width="47" d="M70 273H137M206 273H279M394 191Q420 191 435 207M142 191H205M211 120H269"/>
+      <path stroke-width="4.6" d="M137 247V300M207 247V300M279 247V300M349 247V300M401 247V300M420 233L472 230M394 164V217M332 164V217M269 164V217M205 164V217M142 164V217M132 160L82 151M156 93V147M211 93V147M269 93V147M327 93V147M383 93V147"/>
+    </g>
+    <g id="print" fill="#193850" stroke="none">
+      <path d="M85 268H102V258L121 273 102 288V278H85ZM225 268H242V258L261 273 242 288V278H225ZM323 185H307V176L288 191 307 206V197H323Z"/>
+      <path d="M297 264Q296 254 309 254C331 253 328 270 318 273Q312 275 312 279" fill="none" stroke="#193850" stroke-width="7"/><circle cx="312" cy="289" r="4"/>
+      <path d="M172 287C158 277 151 265 164 262Q169 261 172 267C176 256 190 262 188 270Q187 276 172 287Z" fill="#e34339"/>
+    </g>
+  </g>
+
+  <g id="rabbit">
+    <ellipse cx="192" cy="175" rx="76" ry="19" fill="#143851" fill-opacity=".27" stroke="none"/>
+    <g transform="translate(88 5) scale(1.87)" fill="#45cfbe" stroke="#193850" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#18877e" d="M13 77Q13 65 50 65T87 77V82C87 97 13 97 13 82Z"/>
+      <ellipse cx="50" cy="76" rx="37" ry="10" stroke-width="3.5"/>
+      <path d="M28 33C18 5 37-6 45 28Q50 27 55 28C63-6 82 5 72 33C84 41 92 61 77 71C64 80 36 80 23 71C8 61 16 41 28 33Z"/>
+      <path d="M35 26L33 17M65 26L67 17" stroke="#fff0ce" stroke-width="5"/>
+      <ellipse cx="50" cy="56" rx="29" ry="19" fill="#fff2d9" stroke="none"/>
+      <path d="M35 51V54M65 51V54" stroke-width="6"/>
+      <path d="M44 58Q46 64 50 59Q54 64 56 58" fill="none" stroke-width="3.2"/>
+      <path d="M28 60H33M67 60H72" stroke="#f58e7e"/>
+      <path d="M27 73C27 64 41 65 41 74C41 82 27 82 27 73ZM59 74C59 65 73 64 73 73C73 82 59 82 59 74Z" stroke-width="3.5"/>
+    </g>
+  </g>
+  <g id="question" transform="translate(314 68) rotate(9)">
+    <path fill="#fff9e6" d="M-45 29C-72 6-58-51-4-51 31-52 57-34 58-4 59 31 32 49-14 44L-43 63-37 35Z"/>
+    <path d="M-16-13Q-15-29 2-28C24-28 25-7 11 0Q0 5 0 11M0 26V26.2" stroke-width="12"/>
+    <path d="M65 -36 77 -45M72 -13 90 -15M41 -55 46 -61" stroke-width="7"/>
+  </g>
+  <g id="die" transform="translate(424 257) rotate(6) scale(1.02)">
+    <ellipse cx="8" cy="55" rx="61" ry="13" stroke="none" fill="#4c211b" fill-opacity=".26"/>
+    <path fill="#fce9bd" d="M-65 -32Q-66 -42 -55 -46L-15 -64Q-10 -67 0 -64L55 -47Q65 -44 65 -33V24Q65 34 56 39L15 63Q9 67 0 64L-55 43Q-65 39 -65 27Z"/>
+    <path fill="#e8b27e" stroke="none" d="M10 -13 62 -39 62 27Q62 33 54 37L14 60 10 62Z"/>
+    <path fill="#fffbea" d="M-63 -39Q-62 -43 -55 -46L-15 -64Q-10 -67 0 -64L55 -47Q62 -45 64 -40L17 -16Q8 -11 -1 -15Z"/>
+    <path d="M8 -13V63" stroke-width="5"/>
+    <g stroke="none" fill="#193850">
+      <g transform="matrix(.97 .34 0 1 -29 14)">
+        <circle cx="-18" cy="-18" r="6.6"/><circle cx="18" cy="-18" r="6.6"/>
+        <circle r="6.6"/><circle cx="-18" cy="18" r="6.6"/><circle cx="18" cy="18" r="6.6"/>
+      </g>
+      <g transform="matrix(.75 .25 -.7 .34 0 -39)">
+        <circle cx="-19" cy="-19" r="8"/><circle cx="19" cy="-19" r="8"/>
+        <circle cx="-19" cy="19" r="8"/><circle cx="19" cy="19" r="8"/>
+      </g>
+    </g>
+    <ellipse transform="matrix(.8 -.41 0 1 37 11)" rx="16" ry="15" fill="#e34339" stroke="none"/>
+  </g>
+</svg>

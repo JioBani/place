@@ -1,0 +1,268 @@
+/* ── 공통: 글꼴·색·버튼 ── */
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+:host {
+  display:block;height:100%;color:#47252a;font:16px Pretendard,"Malgun Gothic",sans-serif;
+  letter-spacing:-.03em;--ink:#442427;--cherry:#bf2c42;--cream:#fff9ee;
+}
+main {height:100%;display:flex;flex-direction:column;overflow:auto;background:#eee0cc}
+button,input,textarea {appearance:none;font:inherit;letter-spacing:inherit;color:inherit;border:0}
+button {
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;background:none;
+  cursor:pointer;padding:0;font-weight:bold;
+  transition:background-color .2s,box-shadow .2s,transform .2s;
+}
+button:focus-visible,input:focus-visible,textarea:focus-visible {outline:3px solid #881a31;outline-offset:3px}
+button:disabled {cursor:default}
+svg {
+  width:21px;height:21px;fill:none;stroke:currentColor;stroke-linejoin:round;
+  stroke-linecap:round;stroke-width:2;
+}
+
+/* ── 위쪽 막대: 뒤로 가기, 묶음 이름, 음소거 ── */
+header {
+  display:flex;align-items:center;gap:clamp(5px,1.4vw,14px);
+  min-height:clamp(56px,8vh,78px);padding:0 2.5%;background:var(--cream);
+  box-shadow:0 1px #68341a29,0 4px 16px #6b341916;z-index:1;
+}
+h1 {
+  position:relative;margin:0 auto 0 0;display:flex;min-width:0;align-items:center;
+  font-size:clamp(16px,2.4vw,22px);white-space:nowrap;
+}
+header button {border-radius:99px;width:clamp(34px,5vh,44px);aspect-ratio:1;background:#f5e7db;color:var(--ink)}
+header button:enabled:hover {background:#ffd3d1}
+header:not(:has(.tutorial-help))::after {content:"";flex:0 0 44px}
+#choose {background:none;width:32px;color:var(--cherry)}
+/* 화살표뿐 아니라 묶음 이름 전체를 눌러도 되게 넓힌다 */
+#choose::before {content:'';position:absolute;inset:0}
+h1:has(#choose:enabled:hover) {color:var(--cherry)}
+#mute[aria-pressed=true] svg:first-child,#mute[aria-pressed=false] svg:last-child {display:none}
+
+/* ── 탁자 배경 ── */
+section {
+  /* 종이 옆면과 바닥 그림자. 카드와 더미가 함께 쓴다 */
+  --paper:0 1px #fff8df,0 2px #b09483;
+  --shade:2px 6px 6px #5a2f2757,5px 15px 18px #64351f47,14px 30px 36px #5e361d2b;
+  position:relative;isolation:isolate;flex:1;min-height:440px;display:flex;align-items:center;flex-direction:column;justify-content:center;
+  background:#ddae83;
+  padding:clamp(18px,4vh,50px) 0 clamp(22px,4.5vh,58px);overflow:clip
+}
+section>img {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;
+  z-index:-2;pointer-events:none;
+}
+section::before {
+  content:"";z-index:-1;position:absolute;inset:-8%;filter:blur(14px);pointer-events:none;
+  background:radial-gradient(ellipse at 48% 42%,#fff1db27,#98572a18 83%,#7e4d2627),linear-gradient(125deg,#71382032 16%,transparent 16% 33%,#71382024 33% 36%,transparent 36% 71%,#71382025 71% 74%,transparent 74% 89%,#7138202a 89%),linear-gradient(14deg,transparent 61%,#92471d14 61% 64%,transparent 64%)
+}
+
+/* ── 묶음 고르기 화면: 두 묶음과 이름표 ── */
+#play {display:contents}
+#decks {display:flex;gap:min(7vw,9vh)}
+.set {position:relative;display:flex;align-items:center;flex-direction:column;gap:clamp(30px,5vw,66px)}
+.preview {
+  display:block;position:relative;width:min(38vw,58vh);aspect-ratio:3/2;
+  border-radius:4.075% / 6.11%;transform:rotate(var(--angle));transition:transform .28s;
+}
+.preview img {
+  position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;
+  transition:transform .28s,box-shadow .28s;box-shadow:0 1px 1px #871e3580;
+}
+.set:has([data-deck=flirt]) {--angle:-5deg}
+.set:has([data-deck=couple]) {--angle:5deg}
+.set:has([data-deck]:is(:hover,:focus-visible)) .preview {transform:rotate(0deg) translateY(-5%)}
+.set:has([data-deck]:is(:hover,:focus-visible)) .preview img {
+  transform:translateY(-3%);box-shadow:1px 6px 12px #5415226b;
+}
+.tag {display:flex;align-items:center;white-space:nowrap;padding:5px}
+.tag button {height:clamp(38px,5.3vh,52px);padding:0 16px}
+[data-deck] {font-size:clamp(16px,2vw,22px)}
+[data-deck]::before {content:'';position:absolute;inset:0}
+.tag svg {width:17px;color:var(--cherry)}
+[data-edit] {position:relative;font-size:14px;color:#78363a}
+[data-edit]::before {content:'';position:absolute;left:0;height:50%;border-left:1px solid #d4aa8f}
+.tag button:hover {color:var(--cherry)}
+
+/* ── 강조 버튼과 사람 이름표 ── */
+.primary {
+  border-radius:60px;padding:0 1.55em;height:clamp(36px,4.9vh,50px);
+  background:var(--cherry);color:#fff;box-shadow:inset 0 1px #ff948b,inset 0 -2px #82132959,0 2px 4px #80233126
+}
+.primary:enabled:hover {filter:brightness(1.1);transform:translateY(-1px)}
+.place {
+  display:flex;align-items:center;justify-content:center;gap:10px;min-width:112px;
+  padding:0 25px;min-height:clamp(42px,5.3vh,54px);font-size:clamp(16px,2.1vh,21px);font-weight:bold;
+}
+.place,.tag {
+  color:#663039;background:linear-gradient(112deg,#fff4e3,#fff9ee 66%,#feeacf);border:1px solid #fff9ee;
+  outline:1px solid #d4aa8f;outline-offset:-5px;border-radius:5px;
+  box-shadow:0 2px 0 #bc906d,0 4px 0 #986241,1px 7px 10px #532e2947
+}
+#players {max-width:86vw}
+#players:enabled:hover {transform:translateY(-2px);filter:brightness(1.04)}
+#opponent {display:flex;min-width:0;white-space:nowrap}
+#opponent i {font-style:normal;overflow:hidden;text-overflow:ellipsis}
+#change {display:flex;color:var(--cherry)}
+#change svg {width:17px}
+.initials {display:grid;place-items:center;background:#ffedea;width:30px;height:30px;border-radius:50%;flex:none}
+.initials::after {content:attr(data-name);font-size:12px;font-weight:bold;color:#902338}
+
+/* ── 카드 탁자 ──
+   카드 크기와 자리는 #table의 변수로만 정한다.
+   --w 카드 너비, --rest 뒤집기 전 자리, --aside 뒤집은 뒤 더미가 비키는 자리, --face 뒤집은 카드 자리 */
+#table {
+  width:100%;flex:1;display:grid;place-items:center;container-type:size;isolation:isolate;
+  --w:min(62cqw,108cqh);
+  --rest:translate(-1%,-4%) rotate(-5deg);
+  --aside:translate(-27%,-3%) rotate(-12deg) scale(.92);
+  --offset:14%;--face:translate(var(--offset),0);
+}
+/* 더미는 종이(i)를 --depth만큼 조금씩 내려 겹쳐 두께를 만든다 */
+#stack,.card,.discard {
+  position:absolute;width:var(--w);aspect-ratio:3/2;border-radius:4.075% / 6.11%;
+  transform:var(--rest);
+}
+#stack {pointer-events:none;will-change:transform;transition:transform .38s cubic-bezier(.2,.7,.26,1)}
+#stack i,.preview i {
+  position:absolute;inset:0;border-radius:inherit;
+  transform:translate(calc(var(--depth)*.15%),calc(var(--depth)*.52%));
+  background:linear-gradient(95deg,#ffe5df,#fffbf3 20%,#f1cab9 65%,#fff3e6);
+  box-shadow:0 .8px 1px #65332370,inset 0 -1px .5px #a3715c38;
+}
+#stack i:first-child,.preview i:first-child {box-shadow:var(--paper),var(--shade)}
+#stack i:nth-child(3n) {rotate:.04deg}
+#stack i:nth-child(4n) {rotate:-.09deg}
+#stack i:last-child,.front {background:var(--back) center/100% 100%}
+.back img {display:block;width:100%;height:100%;border-radius:inherit}
+#stack i:last-child {box-shadow:0 1px 1px #4b161ea1,inset 0 -1px #b78a77}
+#stack i:only-child {box-shadow:var(--paper),var(--shade)}
+/* 카드 한 장은 .card(자리) > .lift(들썩임) > .flip(회전) > .back·.front(앞뒤 면) 순서로 겹친다 */
+.card {perspective:1500px;z-index:2;transition:none;user-select:none}
+.lift,.flip,.back,.front:not(.discard) {position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+.lift,.flip {transform-style:preserve-3d}
+.lift {transition:transform .26s cubic-bezier(.17,.83,.31,1)}
+.back,.front {backface-visibility:hidden;box-shadow:var(--paper),0 2px 2px #531d2640}
+#stack[hidden]+.card .back {box-shadow:var(--paper),var(--shade)}
+.back::after {
+  content:"";position:absolute;inset:0;border-radius:inherit;
+  background:linear-gradient(117deg,#fff3,transparent 54%,#5b151114);
+  transition:opacity .25s;
+}
+.card:enabled:is(:hover,:focus-visible) .lift {transform:translate(3.5%,-5%) rotate(2deg)}
+.card:enabled:is(:hover,:focus-visible) .back {
+  box-shadow:var(--paper),1px 4px 8px #69252645,1px 14px 20px #48200d52;
+}
+.card:enabled:is(:hover,:focus-visible) .back::after {opacity:.35}
+/* .open은 뒤집기 시작부터, .settled는 문구 공개 뒤부터 붙는다. 시간을 바꾸면 index.js의 flipTime도 맞춘다 */
+#table.open #stack {transform:var(--aside);transition-duration:.56s;transition-delay:.09s}
+.open .card {transform:var(--face);animation:draw .94s cubic-bezier(.27,.55,.21,1)}
+.open .flip {transform:rotateX(180deg);animation:flip .78s .12s cubic-bezier(.24,.19,.75,.83) backwards}
+.open:not(.settled) :is(.back,.front) {will-change:transform}
+.settled .card {perspective:none}
+.settled .back {visibility:hidden}
+.settled .flip,.settled .front:not(.discard) {transform:none}
+.settled .lift,.settled .flip {transform-style:flat}
+.open .back {box-shadow:var(--paper),var(--shade)}
+/* 앞면. 글자 크기는 카드 너비에 비례하고, 긴 문구는 .long으로 줄인다 */
+.front {
+  transform:rotateX(180deg);container-type:inline-size;background-image:var(--ask);
+  color:#371e21;box-shadow:var(--paper),var(--shade);
+}
+.act .front,.front.act {background-image:var(--act)}
+.front em,.front strong {position:absolute;left:9.5%;right:9.5%;text-align:center}
+.front em {top:16%;font-size:4.1cqw;color:var(--cherry);font-style:normal;letter-spacing:.08em}
+.front strong {
+  top:57%;transform:translateY(-50%);font-size:6.8cqw;line-height:1.36;word-break:keep-all;
+  text-wrap:balance;overflow-wrap:anywhere;letter-spacing:-.045em;
+}
+.front strong.long {font-size:5.2cqw;line-height:1.29}
+/* 다음 장: 읽은 카드(.discard)는 날아가고 새 카드는 제자리로 돌아온다 */
+#table:not(.open):has(.discard) .card {animation:return .38s cubic-bezier(.2,.7,.26,1)}
+.front.discard {
+  transform:var(--face);animation:discard .4s cubic-bezier(.53,0,.8,.48) forwards;
+  pointer-events:none;z-index:4;
+}
+@keyframes draw {
+  from {transform:var(--rest)}
+  32% {transform:translate(var(--offset),-10%) rotate(4deg) scale(1.04)}
+  70% {transform:translate(calc(var(--offset) + 1%),-2%) rotate(-1deg) scale(1.07)}
+  to {transform:var(--face)}
+}
+@keyframes flip {from {transform:rotateX(0)} to {transform:rotateX(180deg)}}
+@keyframes discard {to {transform:translate(150%,45%) rotate(17deg) scale(.97);opacity:0}}
+@keyframes return {from {transform:var(--aside)}to {transform:var(--rest)}}
+
+/* ── 카드 아래 안내와 다음 카드 버튼 ── */
+#instruction {font-size:clamp(16px,2.25vh,23px);font-weight:bold;text-align:center;text-shadow:0 1px 1px #fff8}
+#actions {
+  display:flex;align-items:center;justify-content:center;user-select:none;
+  min-height:clamp(45px,6vh,62px);margin-bottom:3.4vh;
+}
+#next:disabled {background:#825a4b;color:#fff3e1;box-shadow:inset 0 1px 3px #451a2066}
+img {width:30px;height:30px;object-fit:cover;border-radius:50%}
+#message {position:absolute;bottom:1vh;font-size:13px}
+
+/* ── 창: 상대 선택(#people)과 카드 편집(#editor) ── */
+dialog {
+  color:var(--ink);border:none;border-radius:22px;background:var(--cream);
+  box-shadow:0 20px 60px #3213186e;padding:clamp(20px,4vw,34px);width:min(92vw,420px);
+  max-height:92vh;scrollbar-color:#be996a transparent;scrollbar-width:thin;
+}
+dialog::backdrop {background:#190b13b8}
+dialog[open] {display:flex;flex-direction:column;gap:14px}
+dialog>* {flex:none}
+dialog button {min-height:36px;border-radius:24px;padding:0 13px;background:#8d482114;border:1px solid #be894a55}
+dialog button:enabled:hover {background-color:#ffcfcf}
+dialog .primary {border-color:#c5954e}
+dialog button:disabled {opacity:.5}
+dialog h2,dialog p {margin:0}
+dialog h2,form,.tools,#list div {display:flex;align-items:center;gap:7px}
+dialog h2 {font-size:21px;justify-content:space-between}
+dialog h2 .close {margin-left:auto}
+dialog p {line-height:1.65;word-break:keep-all;font-size:15px}
+.close,.delete {width:36px;font-size:22px;padding:0;flex:none}
+#choices,#list {display:grid;gap:7px;overflow:auto;min-height:54px;padding:5px;flex:auto;scrollbar-width:thin}
+#choices:empty,#peopleNote:empty {display:none}
+#choices img {flex:none}
+#choices button {justify-content:start;overflow-wrap:anywhere;padding:5px 12px}
+#choices [aria-current=true] {border-color:var(--cherry);background:#ffe1de}
+input,textarea {
+  flex:1;min-width:0;height:41px;padding:0 10px;border:1px solid #d0aa79;
+  background:#fffaf1;color:#522b33;border-radius:10px;box-shadow:inset 0 2px 4px #61322115;
+}
+textarea {
+  field-sizing:content;height:auto;min-height:40px;resize:none;scroll-margin-block:6px;
+  padding:9px 10px;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere;
+}
+input::placeholder,textarea::placeholder {color:#946b5e}
+/* 카드 편집 목록 */
+#list {grid-template-columns:minmax(0,1fr)}
+#editor {width:min(96vw,640px)}
+#restore {margin-left:auto}
+#count {font-size:13px}
+.kind {color:#3a4379;background:#e1dfe9}
+.kind[data-kind=행동] {color:#952a3c;background:#ffd6c8}
+
+/* ── 좁은 화면: 650px 이하에서는 묶음을 위아래로 놓고 카드를 키운다 ── */
+@media(max-width:800px) {
+  .tag button {padding:0 12px;gap:4px}
+  [data-edit] {font-size:13px}
+}
+@media(max-width:650px) {
+  #decks {flex-direction:column;gap:6vh}
+  .set {gap:clamp(25px,5vh,52px)}
+  .preview {width:min(73vw,31vh)}
+  #players {padding:0 16px;min-width:95px}
+  #table {--w:min(81cqw,103cqh);--offset:1%;--aside:translate(-8%,-5%) rotate(-9deg) scale(.9)}
+}
+@media(max-width:510px) {
+  #instruction {font-size:15px}
+  #editor {font-size:14px;padding:18px 12px}
+  .kind {padding:0 7px}
+  #list div {gap:4px}
+}
+
+/* 동작 줄이기를 켠 사용자에게는 움직임을 모두 끈다 */
+@media(prefers-reduced-motion:reduce) {
+  *,*::after {animation:none!important;transition:none!important}
+}

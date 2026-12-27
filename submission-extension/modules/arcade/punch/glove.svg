@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 294" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="#1c1b32" stroke-width="6">
+ <title>짙은 파란색 복싱 글러브</title>
+ <path d="M80 218Q10 197 5 127C1 83 41 68 62 98Q80 142 91 194Z" fill="#3c4b83"/>
+ <path d="M61 96Q22 72 15 117C14 140 26 158 46 173Z" fill="#637eb9" stroke="none"/>
+ <path d="M65 222c-6-47-32-98-33-138C29 32 76 7 129 5c51-3 95 25 95 78 0 37-19 82-20 134l-2 68-129 2Z" fill="#465d9d"/>
+ <path d="M171 16c82 34 32 114 29 178L64 197l-12-57c27 32 73 38 103 16 40-30 54-110 16-140Z" fill="#2f3b70" stroke="none"/>
+ <path d="M46 80c2-39 36-56 63-61l-13 8C71 36 63 59 56 78Z" fill="#96a7d8" stroke="none"/>
+ <path d="M128 18l18 1" stroke="#a8b3dc" stroke-width="6"/>
+ <path d="M58 69c14-42 66-55 108-48m23 17c23 38 3 89-4 113M46 149l-21-21" stroke-width="3"/>
+ <path d="M62 188q69-17 145-5l-3 84q-81-6-138 7Z" fill="#f9cf9c"/>
+ <path d="M67 192q62-17 136-6l-3 37q-99-4-128 39Z" fill="#ffe4b8" stroke="none"/>
+ <path d="M71 199q55-13 123-6m-116 68q72-11 114-5" stroke-width="2" stroke="#bd8066" stroke-dasharray="6 5"/>
+ <path d="M100 197l71-3v54l-66 3Z" fill="#394573" stroke-width="4"/>
+ <path d="M135 201l6 15h18l-14 11 6 15-15-10-15 11 5-17-14-8 18-2Z" stroke="none" fill="#f5bb69"/>
+</svg>

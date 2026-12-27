@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>달의 금실 문양</title>
+  <defs>
+    <path id="spark" d="M0-17C2-3 3-2 14 0C3 2 2 3 0 17C-2 3-3 2-14 0C-3-2-2-3 0-17Z"/>
+  </defs>
+  <g fill="#edbe78" id="orbit">
+    <path fill="none" stroke="#cb9351" stroke-width="3" stroke-dasharray="1 10" d="M53 162A77 77 0 0 1 74 27"/>
+    <use href="#spark" transform="translate(24 98) scale(.75)"/>
+    <use href="#spark" transform="translate(66 61) scale(.83)"/>
+    <use href="#spark" transform="translate(61 136) scale(.52)"/>
+    <use href="#spark" transform="translate(100 25) scale(.45)"/>
+    <path d="M38 87L59 92L66 72L71 92L92 89L75 104L80 124L65 112L49 123L55 103Z"/>
+    <path fill="#ffeab8" d="M38 87L59 92L66 72L65 102L49 123L55 103Z"/>
+  </g>
+  <path fill="#e4a85d" d="M65 16C130 3 183 42 183 100C183 158 123 195 53 175C93 167 114 147 111 130C110 125 103 127 104 122L108 118L102 115L104 108Q91 107 95 102C102 93 111 85 107 71C104 55 112 35 65 16Z"/>
+  <path fill="#ffe0a2" d="M65 16C116 10 154 53 154 101C154 148 118 181 53 175C93 167 114 147 111 130C110 125 103 127 104 122L108 118L102 115L104 108Q91 107 95 102C102 93 111 85 107 71C104 55 112 35 65 16Z"/>
+  <g id="face" fill="#421e24">
+    <path d="M110 85Q119 69 141 85Q120 80 110 85ZM113 92Q128 103 144 85Q131 110 113 92ZM102 115Q113 116 121 110Q116 118 108 118Z"/>
+    <path d="M118 64Q123 61 124 54Q125 61 132 62Q126 64 125 71Q123 65 118 64Z"/>
+  </g>
+  <path d="M120 28Q171 51 165 111Q161 135 145 149" fill="none" stroke="#b8713e" stroke-width="3"/>
+</svg>

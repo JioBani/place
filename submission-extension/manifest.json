@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "118",
+  "name": "제타플레이스",
+  "version": "1.0.0",
+  "description": "제타에서 대화하던 캐릭터와 게임센터에 가고, 보드게임도 하고, 연애 타로도 봐요.",
+  "background": {"service_worker":"relay.js"},
+  "content_scripts": [{
+    "matches":["https://zeta-ai.io/*","https://frame.pingpong.ai/*"],
+    "all_frames":true,
+    "js":["content.js"],
+    "run_at":"document_idle"
+  }],
+  "web_accessible_resources": [{
+    "resources":["panel.html"],
+    "matches":["https://zeta-ai.io/*"]
+  }],
+  "content_security_policy": {
+    "extension_pages":"script-src 'self'; object-src 'none'; connect-src 'self'; img-src 'self' data: blob: https://image.zeta-ai.io; media-src 'self' blob: data:; frame-src 'self'; base-uri 'none'; form-action 'none'"
+  }
+}

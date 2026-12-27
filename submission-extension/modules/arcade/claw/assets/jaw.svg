@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160"
+     stroke-linecap="round" stroke-linejoin="round">
+  <title>왼쪽 집게발</title>
+  <!-- Drawn in the open pose. The parent rotates about (81,48) from 20 degrees.
+       The free end rests at (68,142) in the unrotated collision coordinates. -->
+  <g id="folded-arm" transform="rotate(-20 81 48)">
+    <path d="M72 37Q84 35 88 44L87 56L36 101Q30 107 39 128Q40 134 35 134Q21 124 15 97Q13 92 19 86Z"
+          fill="#ce9e8d" stroke="#181c31" stroke-width="4.6"/>
+    <path fill="#f3c6a1" d="M74 39Q83 37 86 45L85 52L29 100Q25 104 35 129L33 129Q23 113 21 98Q20 93 24 89Z"/>
+    <path fill="#ffdeb4" d="M70 44Q77 39 82 43L25 95L22 96L24 90Z"/>
+    <path fill="none" stroke="#805869" stroke-width="2.5" d="M21 107Q18 99 19 94L26 87"/>
+    <path fill="#ebba97" stroke="#1a1d34" stroke-width="3.6" d="M69 40Q76 33 84 39Q90 43 88 53L83 57L72 55L68 51Z"/>
+    <path fill="#f4c69e" d="M64 48L72 41Q73 49 83 51L75 60Z"/>
+  </g>
+</svg>

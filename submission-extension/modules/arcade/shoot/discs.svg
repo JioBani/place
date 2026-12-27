@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <title>다섯 가지 색의 법랑 과녁</title>
+  <defs>
+    <linearGradient id="cream" x2=".2" y2="1">
+      <stop stop-color="#ffefc1"/><stop offset=".48" stop-color="#ffde99"/><stop offset="1" stop-color="#da8551"/>
+    </linearGradient>
+    <linearGradient id="red" x2=".17" y2="1">
+      <stop stop-color="#ff8456"/><stop offset=".35" stop-color="#ee593c"/><stop offset="1" stop-color="#aa2738"/>
+    </linearGradient>
+    <linearGradient id="jade" x2=".17" y2="1">
+      <stop stop-color="#85e1b3"/><stop offset=".35" stop-color="#2ca990"/><stop offset="1" stop-color="#1f646d"/>
+    </linearGradient>
+    <linearGradient id="violet" x2=".18" y2="1">
+      <stop stop-color="#eea3d3"/><stop offset=".36" stop-color="#bc629d"/><stop offset="1" stop-color="#713777"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".18" y2="1">
+      <stop stop-color="#81d5dd"/><stop offset=".36" stop-color="#448ec3"/><stop offset="1" stop-color="#32427c"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".26" y2="1">
+      <stop stop-color="#fff48e"/><stop offset=".42" stop-color="#ffbe1a"/><stop offset="1" stop-color="#d36216"/>
+    </linearGradient>
+    <g id="disc">
+      <circle cx="120" cy="120" r="114" fill="#98453c" stroke="#28182f" stroke-width="12"/>
+      <circle cx="119" cy="115" r="108" fill="url(#cream)" stroke="#411e32" stroke-width="5"/>
+      <circle cx="119" cy="115" r="91" stroke="#522135" stroke-width="5"/>
+      <circle cx="119" cy="115" r="57" fill="#fff1c7" stroke="#46233c" stroke-width="5"/>
+      <circle cx="119" cy="115" r="27" stroke="#4b2437" stroke-width="6"/>
+      <path d="M23 79Q57 8 133 11L92 26Q49 42 23 79Z" fill="#fff8d6"/>
+      <path d="M172 41Q207 66 203 126L185 70Z" fill="#fff8dc" opacity=".45"/>
+      <path d="M54 190Q150 249 218 151Q172 258 54 190Z" fill="#b26655" opacity=".48"/>
+      <path d="M101 32Q75 37 60 52M49 66L46 71" stroke="#ffefcf" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <use href="#disc" fill="url(#red)"/>
+  <use href="#disc" x="240" fill="url(#jade)"/>
+  <use href="#disc" x="480" fill="url(#violet)"/>
+  <use href="#disc" x="720" fill="url(#blue)"/>
+  <use href="#disc" x="960" fill="url(#gold)"/>
+</svg>

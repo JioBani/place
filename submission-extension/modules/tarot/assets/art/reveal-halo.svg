@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-256 -256 512 512" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>카드 공개 때 회전하는 별빛 광륜</title>
+  <defs>
+    <path id="spark" d="M0-14C2-3 3-2 12 0C3 2 2 3 0 14C-2 3-3 2-12 0C-3-2-2-3 0-14Z"/>
+    <!-- Each eighth of the corona has one flame and five tapering rays. -->
+    <g id="flame">
+      <path fill="#e59b41" d="M-7-54C-11-83 7-103-3-128C-12-151-6-160 0-172C-7-148 9-138 9-119C10-97 1-91 6-56Z"/>
+      <path fill="#ffe08a" d="M-7-54C-11-83 7-103-3-128C-12-151-6-160 0-172C-9-148 5-139 4-117C4-97-8-84-1-56Z"/>
+      <path fill="#daa354" d="M-1-147L0-197L1-147Z"/>
+    </g>
+    <g id="rays" fill="#eeb159">
+      <path d="M-2-55L0-193L3-54Z" transform="rotate(14)"/>
+      <path d="M-1-55L0-173L3-54Z" transform="rotate(22.5)"/>
+      <path d="M-2-55L0-193L3-54Z" transform="rotate(31)"/>
+      <path d="M-1-55L0-155L3-54Z" transform="rotate(7)"/>
+      <path d="M-1-55L0-155L3-54Z" transform="rotate(38)"/>
+    </g>
+    <g id="setting">
+      <path stroke="#d59744" stroke-width="2.5" d="M15-223A224 224 0 0 1 147-169"/>
+      <path stroke="#ffd779" stroke-width="1.4" d="M13-211A211 211 0 0 1 140-158"/>
+      <path fill="#ffe499" d="M16-222Q47-221 69-212Q47-218 16-222ZM102-199Q126-188 146-168Q124-186 102-199Z"/>
+      <use href="#spark" y="-217" fill="#f7bf61"/>
+      <path fill="#fff0b4" d="M0-231V-217L-12-217Q-2-219 0-231Z"/>
+      <path fill="#d88b3d" d="M0-203V-217H12Q2-215 0-203Z"/>
+      <g transform="rotate(22.5)">
+        <circle cy="-217" r="3.5" fill="#ffdf8d"/>
+        <path stroke="#d39245" stroke-width="2" d="M-18-215L-19-211M-10-216V-213M10-216V-213M18-215L19-211"/>
+        <use href="#spark" fill="#ffcf73" transform="translate(0 -191) scale(.49 .65)"/>
+      </g>
+    </g>
+    <g id="sector">
+      <use href="#flame"/>
+      <use href="#rays"/>
+      <use href="#setting"/>
+    </g>
+    <g id="quarter">
+      <use href="#sector"/>
+      <use href="#sector" transform="rotate(45)"/>
+    </g>
+  </defs>
+  <g id="ring">
+    <use href="#quarter"/>
+    <use href="#quarter" transform="rotate(90)"/>
+    <use href="#quarter" transform="rotate(180)"/>
+    <use href="#quarter" transform="rotate(270)"/>
+  </g>
+  <!-- The centre shows briefly as the card turns edge-on. -->
+  <g id="eclipse">
+    <circle r="56" stroke="#df9b4e" stroke-width="5"/>
+    <circle r="49" stroke="#ffe08f" stroke-width="2"/>
+    <path fill="#f6b44d" d="M-36-5C-33 29 31 32 36-5C43 47-43 47-36-5Z"/>
+    <use href="#spark" fill="#ffe9a4" transform="translate(0 -12) scale(1.6)"/>
+  </g>
+</svg>

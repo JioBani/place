@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#193850" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <title>도착 · 휘날리는 체크 깃발</title>
+  <g transform="rotate(-10 32 32)">
+    <path d="M14 7v49" stroke-width="5"/>
+    <circle cx="14" cy="6" r="2" fill="#193850"/>
+    <path fill="#f7edd5" d="M15 11c16-9 26 13 43 3l-2 26c-16 9-25-12-41-3Z"/>
+    <path fill="#193850" stroke="none" d="M15 11q6-4 14-1v13q-8-3-14 1Zm14 12 14 5v13l-14-5Zm14-8q7 3 15-1l-1 13q-6 4-14 1Z"/>
+    <path stroke="#c4452d" d="m22 51 7-5m-6 11 11-1M6 46l-3-6"/>
+  </g>
+</svg>

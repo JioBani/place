@@ -1,0 +1,424 @@
+{
+  "collection": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_&_Lilies)",
+  "notes": "Original JPEG files from Wikimedia Commons, renamed only. Public domain markings and edition descriptions from individual Commons file pages. No card backs or title cards included.",
+  "cards": [
+    {
+      "file": "00.jpg",
+      "description": "RWS1909 - 00 Fool.jpeg Fool card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_00_Fool.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_00_Fool.jpeg&oldid=1179675442",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/RWS1909_-_00_Fool.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        825,
+        1429
+      ],
+      "sha256": "889fae03c0ddd4918de6e8c8801874181d017245421b3246897295f0da00247b"
+    },
+    {
+      "file": "01.jpg",
+      "description": "RWS1909 - 01 Magician.jpeg Magician card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_01_Magician.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_01_Magician.jpeg&oldid=868589721",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/RWS1909_-_01_Magician.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        849,
+        1429
+      ],
+      "sha256": "e5aa3df345d9ea9f1a2155b9c86d8c3342569ec67d1cedd4a2756e9eed6e7100"
+    },
+    {
+      "file": "02.jpg",
+      "description": "RWS1909 - 02 High Priestess.jpeg High Priestess card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_02_High_Priestess.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_02_High_Priestess.jpeg&oldid=950466744",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/RWS1909_-_02_High_Priestess.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        819,
+        1451
+      ],
+      "sha256": "1d43b8da0ea05f2359caa2d1e4ddff4e8a008968bfd4fdfed1e0a521ae3686e0"
+    },
+    {
+      "file": "03.jpg",
+      "description": "RWS1909 - 03 Empress.jpeg Empress card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_03_Empress.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_03_Empress.jpeg&oldid=898808873",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/RWS1909_-_03_Empress.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        860,
+        1455
+      ],
+      "sha256": "ff13b579cad45d32f5a98b0fb323e9a6fab5ea6082613d5b1b33972f563b5161"
+    },
+    {
+      "file": "04.jpg",
+      "description": "RWS1909 - 04 Emperor.jpeg Emperor card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_04_Emperor.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_04_Emperor.jpeg&oldid=868589833",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/RWS1909_-_04_Emperor.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        816,
+        1417
+      ],
+      "sha256": "357702d260530fced6d22e91b5d9a29da7bb3210365af99ca4b301467fd39975"
+    },
+    {
+      "file": "05.jpg",
+      "description": "RWS1909 - 05 Hierophant.jpeg Hierophant card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_05_Hierophant.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_05_Hierophant.jpeg&oldid=1143164143",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/RWS1909_-_05_Hierophant.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        832,
+        1416
+      ],
+      "sha256": "f68645f05b578cbb2efaa9ab7c4d14a30e7b9eaca3567d237b446568f21ea8d3"
+    },
+    {
+      "file": "06.jpg",
+      "description": "RWS1909 - 06 Lovers.jpeg Lovers card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_06_Lovers.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_06_Lovers.jpeg&oldid=868589881",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/RWS1909_-_06_Lovers.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        814,
+        1430
+      ],
+      "sha256": "11aa508b03fcf5c4542a77a0f4fcb36450193f7aaab05048aea3aff97e32657b"
+    },
+    {
+      "file": "07.jpg",
+      "description": "RWS1909 - 07 Chariot.jpeg Chariot card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_07_Chariot.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_07_Chariot.jpeg&oldid=914321982",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/RWS1909_-_07_Chariot.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        838,
+        1441
+      ],
+      "sha256": "791984b33e757222e9a64eb139a2cdbcd70034236d739fa0aeec7170d67494b7"
+    },
+    {
+      "file": "08.jpg",
+      "description": "RWS1909 - 08 Strength.jpeg Strength card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_08_Strength.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_08_Strength.jpeg&oldid=868589944",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/RWS1909_-_08_Strength.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        817,
+        1413
+      ],
+      "sha256": "115fc565055ec61dd037d1127f31e463defa17db0531969e133b00df9902b76c"
+    },
+    {
+      "file": "09.jpg",
+      "description": "RWS1909 - 09 Hermit.jpeg Hermit card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_09_Hermit.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_09_Hermit.jpeg&oldid=1189090008",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/RWS1909_-_09_Hermit.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        842,
+        1424
+      ],
+      "sha256": "27ed36b8579f553f5ed00407fa059d01d52d710454a300ccabecb7063d615bd6"
+    },
+    {
+      "file": "10.jpg",
+      "description": "RWS1909 - 10 Wheel of Fortune.jpeg Wheel of Fortune card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_10_Wheel_of_Fortune.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_10_Wheel_of_Fortune.jpeg&oldid=1194877691",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/RWS1909_-_10_Wheel_of_Fortune.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        814,
+        1437
+      ],
+      "sha256": "883f5e41b2d9697d42785c37ddbd3b70c13a169edc49a0313b9b85bdfe1f1fb0"
+    },
+    {
+      "file": "11.jpg",
+      "description": "RWS1909 - 11 Justice.jpeg Justice card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_11_Justice.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_11_Justice.jpeg&oldid=1155401352",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/RWS1909_-_11_Justice.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        828,
+        1441
+      ],
+      "sha256": "969039bf40d59837850ee000a2f3c494f09554b359097256c5f63f8fecc31f18"
+    },
+    {
+      "file": "12.jpg",
+      "description": "RWS1909 - 12 Hanged Man.jpeg Hanged Man card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_12_Hanged_Man.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_12_Hanged_Man.jpeg&oldid=868590097",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ab/RWS1909_-_12_Hanged_Man.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        812,
+        1423
+      ],
+      "sha256": "39b0b223a8541a68e957c944c302bb414473903abb79d0cba5905961018cf4fb"
+    },
+    {
+      "file": "13.jpg",
+      "description": "RWS1909 - 13 Death.jpeg Death card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_13_Death.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_13_Death.jpeg&oldid=868590143",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/RWS1909_-_13_Death.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        831,
+        1424
+      ],
+      "sha256": "4a7acac293935b022890843e11d5059fdeaa7930e1752cab918b5b3f79fd24fe"
+    },
+    {
+      "file": "14.jpg",
+      "description": "RWS1909 - 14 Temperance.jpeg Temperance card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_14_Temperance.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_14_Temperance.jpeg&oldid=910079552",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/RWS1909_-_14_Temperance.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        826,
+        1433
+      ],
+      "sha256": "91855cf4c4d98f2c8d89d8d9c1574768c81d0979d05619cb8f4065259f60f5e0"
+    },
+    {
+      "file": "15.jpg",
+      "description": "RWS1909 - 15 Devil.jpeg Devil card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_15_Devil.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_15_Devil.jpeg&oldid=1179920904",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/RWS1909_-_15_Devil.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        849,
+        1453
+      ],
+      "sha256": "f46c1904785439f26b6b054477b67488142c26d5fc87235d472d1d2b3e93981a"
+    },
+    {
+      "file": "16.jpg",
+      "description": "RWS1909 - 16 Tower.jpeg Tower card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_16_Tower.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_16_Tower.jpeg&oldid=868590322",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/RWS1909_-_16_Tower.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        814,
+        1424
+      ],
+      "sha256": "e1a8a02bc16dc524b9b4e2db4480fd648ddb2db90f327d5285d76e5c274e5951"
+    },
+    {
+      "file": "17.jpg",
+      "description": "RWS1909 - 17 Star.jpeg Star card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_17_Star.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_17_Star.jpeg&oldid=953961416",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/RWS1909_-_17_Star.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        839,
+        1421
+      ],
+      "sha256": "3e2579ec903c6126699a51733671d9237a90a2671d3e9fc2c4adad8cc38e7d49"
+    },
+    {
+      "file": "18.jpg",
+      "description": "RWS1909 - 18 Moon.jpeg Moon card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_18_Moon.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_18_Moon.jpeg&oldid=868590429",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/RWS1909_-_18_Moon.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        814,
+        1441
+      ],
+      "sha256": "1d576eca8f4703770cf230b23155451af6c0171add51036d43597322e42c75e5"
+    },
+    {
+      "file": "19.jpg",
+      "description": "RWS1909 - 19 Sun.jpeg Sun card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_19_Sun.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_19_Sun.jpeg&oldid=902314062",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/RWS1909_-_19_Sun.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        848,
+        1459
+      ],
+      "sha256": "864ce813adcdce64260037b3b6c7a45f7556f674e2cdec7756ed5eb2889b88e6"
+    },
+    {
+      "file": "20.jpg",
+      "description": "RWS1909 - 20 Judgement.jpeg Judgement card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_20_Judgement.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_20_Judgement.jpeg&oldid=1192157082",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/RWS1909_-_20_Judgement.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        832,
+        1421
+      ],
+      "sha256": "103432ece8efbc3e900cd24e0ebc79de944efaf658154c7bd44f732c9bf77e69"
+    },
+    {
+      "file": "21.jpg",
+      "description": "RWS1909 - 21 World.jpeg World card from the Waite–Smith Tarot deck. This card is from an original 1909 \"Roses & Lilies\" deck scanned by Saskia Jansen from her personal collection.",
+      "artist": "Pamela Colman Smith",
+      "year": 1909,
+      "source": "https://blog.goo.ne.jp/valet_de_coupe/e/10b39ab41d023e6b44bb7d7b7209c772",
+      "commons": "https://commons.wikimedia.org/wiki/File:RWS1909_-_21_World.jpeg",
+      "revision": "https://commons.wikimedia.org/w/index.php?title=File:RWS1909_-_21_World.jpeg&oldid=1194856111",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/RWS1909_-_21_World.jpeg",
+      "license": [
+        "PD-old-70-expired",
+        "CC-PD-Mark"
+      ],
+      "pixels": [
+        833,
+        1418
+      ],
+      "sha256": "7ec15febe913d061b8bf7fca99cc2304a91c56e7f1e520fcc820fc8e0463d823"
+    }
+  ]
+}

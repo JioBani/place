@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제타플레이스</title>
+<link rel="stylesheet" href="panel.css">
+<body>
+<svg width="0" height="0" style="display:none" aria-hidden="true">
+  <symbol id="angle" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="pad" viewBox="0 0 28 26">
+    <path d="M10 6h8c5 0 6 3 7 9 1 7-2 9-6 4l-1-1h-8l-1 1c-4 5-7 3-6-4C4 9 5 6 10 6Z"/>
+    <path d="M7 12h5m-2.5-2.5v5m8-1h.1m2.4-3h.1"/>
+  </symbol>
+</svg>
+<main id="home">
+  <header>
+    <svg class="pad" aria-hidden="true"><use href="#pad"/></svg>
+    <h1>제타플레이스</h1>
+    <nav aria-label="장소 이동">
+      <output></output>
+      <button id="prev" aria-label="이전 장소"><svg class="reverse"><use href="#angle"/></svg></button>
+      <button id="next" aria-label="다음 장소"><svg><use href="#angle"/></svg></button>
+    </nav>
+    <button id="close" aria-label="패널 닫기">×</button>
+  </header>
+  <section id="picker" aria-label="장소 선택">
+    <div id="deck"></div>
+    <button id="enter"><span></span></button>
+  </section>
+</main>
+<div id="activity" hidden></div>
+<script type="module" src="panel.js"></script>
+</body>
+</html>
+

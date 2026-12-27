@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#193850" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <title>출발 · 펑 하고 열린 병</title>
+  <g id="bottle" transform="rotate(21 30 37)">
+    <path fill="#193850" d="M24 19h13v11c0 8 7 7 7 13v16H17V43c0-6 7-5 7-13Z"/>
+    <path d="M22 18h17" stroke-width="6"/>
+    <path d="M28 24v8q0 4-4 7" stroke="#f7edd5" stroke-width="3"/>
+    <path d="M18 44h25v12H18Z" fill="#f7edd5" stroke="none"/>
+    <path d="M23 50h15" stroke="#c4452d" stroke-width="6"/>
+  </g>
+  <g id="pop" stroke="#c4452d">
+    <path d="m23 19-6-8m13 3-1-7m18 17 9-4m-8 11 6 1"/>
+    <path d="m39 6 11 4-2 3-11-4Z" fill="#c4452d"/>
+  </g>
+</svg>

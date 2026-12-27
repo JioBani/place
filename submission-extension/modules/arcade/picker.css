@@ -1,0 +1,358 @@
+/* 다섯 게임이 함께 쓰는 플레이어 선택창. 각 게임의 style.css가 불러온다.
+   게임마다 있는 id 선택자보다 우선하도록 레이어로 묶었고, 선택창이 열린 동안에만 적용된다. */
+@layer arcadePicker {
+  .arc-picker:not([hidden]) {
+    --ap-ink: #302139;
+    --ap-trim: #fff1cf;
+    --ap-line: max(1.5px, 0.32cqw) solid var(--ap-ink);
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 90 !important;
+    display: grid !important;
+    place-items: center !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    background: #1c16377a !important;
+    padding: 0 !important;
+    color: var(--ap-ink) !important;
+    font:
+      800 2.15cqw/1.16 Pretendard,
+      'Malgun Gothic',
+      sans-serif !important;
+    letter-spacing: -0.035em !important;
+  }
+  .arc-picker:not([hidden]),
+  .arc-picker .ap-panel {
+    translate: none !important;
+    transform: none !important;
+  }
+  .arc-picker:not([hidden]) {
+    width: auto !important;
+    height: auto !important;
+    max-width: none !important;
+    max-height: none !important;
+  }
+  .arc-picker
+    :is(
+      .ap-panel,
+      .ap-title,
+      .ap-row,
+      .ap-self,
+      .ap-other,
+      .ap-more,
+      .ap-actions,
+      .ap-actions :where(button),
+      .ap-face
+    ) {
+    box-sizing: border-box !important;
+    position: relative !important;
+    inset: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+  .arc-picker .ap-panel {
+    width: 66% !important;
+    max-width: none !important;
+    max-height: 96% !important;
+    display: block !important;
+    overflow: auto !important;
+    padding: 1.4cqw 2cqw 2cqw !important;
+    border: 0.4cqw solid var(--ap-ink) !important;
+    border-radius: 1.5cqw !important;
+    background: #ffe0b4 !important;
+    box-shadow:
+      1cqw 1cqw #24173360,
+      inset 0 -0.45cqw #ca855f !important;
+  }
+  .arc-picker .ap-title {
+    background: #664581 !important;
+    color: var(--ap-trim) !important;
+    border: var(--ap-line) !important;
+    border-radius: 0.8cqw !important;
+    font: inherit !important;
+    font-size: 3cqw !important;
+    padding: 0.75cqw 4cqw !important;
+  }
+  .arc-picker .ap-title::before,
+  .arc-picker .ap-title::after {
+    content: '' !important;
+    position: absolute !important;
+    top: 50% !important;
+    translate: 0 -50% !important;
+    margin: 0 !important;
+    width: 1.45cqw !important;
+    height: 1.45cqw !important;
+    background: #ffc263 !important;
+    border: 0.2cqw solid var(--ap-ink) !important;
+    box-shadow: inset 0 0.32cqw #fff1c4 !important;
+    border-radius: 50% !important;
+  }
+  .arc-picker .ap-title::before {
+    left: 1.2cqw !important;
+    right: auto !important;
+  }
+  .arc-picker .ap-title::after {
+    right: 1.2cqw !important;
+    left: auto !important;
+  }
+  .arc-picker :is(.ap-row, .ap-actions) {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    gap: 0 !important;
+    margin-top: 1.6cqw !important;
+    padding: 0 !important;
+  }
+  .arc-picker :is(.ap-self, .ap-other, .ap-more, .ap-actions :where(button)):not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font: inherit !important;
+    color: var(--ap-ink) !important;
+    border: var(--ap-line) !important;
+    border-radius: 1cqw !important;
+    background: var(--ap-fill, #eec596) !important;
+    box-shadow:
+      inset 0 0.42cqw #fff6cf88,
+      inset 0 -0.55cqw #59203545 !important;
+    width: auto !important;
+    min-height: 0 !important;
+    padding: 0.65cqw !important;
+    gap: 0.6cqw !important;
+  }
+  .arc-picker :is(.ap-self, .ap-other, .ap-more):not([hidden]) {
+    height: 21cqw !important;
+    flex: 1 1 0 !important;
+    font-size: 2.7cqw !important;
+  }
+  .arc-picker .ap-self {
+    --ap-fill: #f6b877;
+  }
+  .arc-picker:not(.ap-duel) .ap-self {
+    margin-right: 1.5cqw !important;
+  }
+  .arc-picker .ap-other {
+    --ap-fill: #e5a1aa;
+  }
+  .arc-picker .ap-other:has(+ .ap-more:not([hidden])) {
+    border-radius: 1cqw 0 0 1cqw !important;
+  }
+  .arc-picker .ap-more:not([hidden]) {
+    --ap-fill: #f2b7b1;
+    flex: 0 0 10cqw !important;
+    font-size: 2cqw !important;
+    border-radius: 0 1cqw 1cqw 0 !important;
+    border-left: 0 !important;
+    white-space: nowrap !important;
+  }
+  .arc-picker .ap-more svg,
+  .arc-picker .ap-more::after {
+    display: none !important;
+  }
+  .arc-picker .ap-more::before {
+    content: '' !important;
+    display: block !important;
+    position: static !important;
+    flex: none !important;
+    width: clamp(19px, 3.4cqw, 40px) !important;
+    aspect-ratio: 1 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    translate: none !important;
+    transform: none !important;
+    rotate: none !important;
+    background: url('./assets/picker-person.svg') center/contain no-repeat !important;
+  }
+  .arc-picker .ap-name {
+    max-width: 100% !important;
+    display: block !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    font: inherit !important;
+    color: inherit !important;
+  }
+  .arc-picker .ap-mode {
+    font: inherit !important;
+    font-size: 1.95cqw !important;
+    color: #512b39 !important;
+    white-space: nowrap !important;
+  }
+  .arc-picker .ap-face {
+    width: min(10.4cqw, 128px) !important;
+    height: auto !important;
+    aspect-ratio: 1 !important;
+    border-radius: 50% !important;
+    display: grid !important;
+    place-items: center !important;
+    flex: none !important;
+    overflow: hidden !important;
+    background: #654881 !important;
+    border: var(--ap-line) !important;
+    box-shadow:
+      0 0 0 0.25cqw #fff0cb,
+      0 0.5cqw #944b55 !important;
+  }
+  .arc-picker .ap-face img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  .arc-picker .ap-face svg {
+    width: 75% !important;
+    height: 75% !important;
+  }
+  .arc-picker .ap-actions {
+    gap: 1.5cqw !important;
+  }
+  .arc-picker .ap-notice {
+    display: block !important;
+    margin: 1.25cqw 0 0 !important;
+    padding: 0 !important;
+    color: #533044 !important;
+    font:
+      700 clamp(12px, 1.95cqw, 22px)/1.3 Pretendard,
+      'Malgun Gothic',
+      sans-serif !important;
+    letter-spacing: -0.035em !important;
+    text-align: center !important;
+    white-space: normal !important;
+    word-break: keep-all !important;
+  }
+  .arc-picker:has(.ap-list:not([hidden])) .ap-notice {
+    display: none !important;
+  }
+  .arc-picker .ap-actions button:not([hidden]) {
+    width: 22cqw !important;
+    height: 5.6cqw !important;
+    font-size: 2.2cqw !important;
+  }
+  .arc-picker.ap-duel .ap-self {
+    --ap-fill: transparent;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    cursor: default !important;
+  }
+  .arc-picker .ap-vs {
+    flex: 0 0 6cqw !important;
+    font: bold italic 2.6cqw/1 sans-serif !important;
+    color: #74334b !important;
+  }
+  .arc-picker.ap-duel .ap-actions button:last-child {
+    --ap-fill: #f6b877;
+  }
+  .arc-picker button:focus-visible {
+    outline: 3px solid #1b5694 !important;
+    outline-offset: -5px !important;
+  }
+  .arc-picker button:enabled:hover {
+    filter: brightness(1.06) !important;
+  }
+  .ap-list:not([hidden]) {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 1cqw !important;
+    margin: 1.6cqw 0 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-height: 33cqw !important;
+    overflow: auto !important;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #986478 #efbc9d;
+  }
+  .ap-list > button:not([hidden]) {
+    box-sizing: border-box !important;
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    gap: 1.2cqw !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 7.5cqw !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 1.25cqw !important;
+    border: max(1.5px, 0.27cqw) solid #302139 !important;
+    border-radius: 1cqw !important;
+    background: #f2b7b1 !important;
+    color: #302139 !important;
+    box-shadow:
+      inset 0 0.36cqw #fff6cf88,
+      inset 0 -0.39cqw #59203545 !important;
+    font:
+      800 2.2cqw/1.2 Pretendard,
+      'Malgun Gothic',
+      sans-serif !important;
+  }
+  .ap-list > button .ap-face {
+    width: 5.3cqw !important;
+  }
+  .ap-list > button .ap-name {
+    min-width: 0 !important;
+  }
+  .arc-picker:has(.ap-list:not([hidden])) .ap-actions button {
+    --ap-fill: #eec596;
+  }
+  @container (max-width:600px) {
+    .arc-picker .ap-panel {
+      width: 91% !important;
+    }
+    .arc-picker .ap-title {
+      font-size: 4.2cqw !important;
+      padding: 1.25cqw 5cqw !important;
+    }
+    .arc-picker :is(.ap-row, .ap-actions) {
+      margin-top: 2.25cqw !important;
+    }
+    .arc-picker :is(.ap-self, .ap-other, .ap-more):not([hidden]) {
+      height: 29cqw !important;
+      font-size: 3.8cqw !important;
+    }
+    .arc-picker .ap-more:not([hidden]) {
+      flex-basis: 14cqw !important;
+      font-size: 3.1cqw !important;
+    }
+    .arc-picker .ap-mode {
+      font-size: 2.95cqw !important;
+    }
+    .arc-picker .ap-face {
+      width: 14.5cqw !important;
+    }
+    .arc-picker:has(#manual:not([hidden]) #guestName) .ap-row button:not([hidden]) {
+      height: 24cqw !important;
+    }
+    .arc-picker:has(#manual:not([hidden]) #guestName) .ap-row .ap-face {
+      width: 11cqw !important;
+    }
+    .arc-picker .ap-actions button:not([hidden]) {
+      width: 31cqw !important;
+      height: 9cqw !important;
+      font-size: 3.25cqw !important;
+    }
+    .ap-list:not([hidden]) {
+      max-height: 31cqw !important;
+      margin-top: 2.25cqw !important;
+    }
+    .ap-list > button:not([hidden]) {
+      height: 10.8cqw !important;
+      font-size: 3.3cqw !important;
+    }
+    .ap-list > button .ap-face {
+      width: 7.8cqw !important;
+    }
+  }
+  .arc-picker[hidden],
+  .arc-picker.arc-picker [hidden] {
+    display: none !important;
+  }
+}

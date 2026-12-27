@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="104" viewBox="0 0 204 104" preserveAspectRatio="none"
+     stroke-linejoin="round" stroke="#1d2036" stroke-width="4">
+  <title>배출구</title>
+  <path d="M3 2L201 3V102H3Z" fill="#607ca4"/>
+  <path d="M10 10H195L194 29L10 74Z" fill="#3c5278" stroke="none"/>
+  <path d="M3 3L201 3L200 14L3 14Z" fill="#b0c8da" stroke-width="3"/>
+  <path d="M10 8H161" stroke="#fff0cc" stroke-width="2.8"/>
+  <g id="collection-sign" transform="translate(0 -4)" fill="#1d2036" stroke="none">
+    <path fill="#ffdea4" stroke="#1d2036" stroke-width="3.1" d="M32 21Q26 21 26 27V68Q26 75 32 75H172Q178 75 178 68V28Q178 21 172 21Z"/>
+    <text x="88" y="60" text-anchor="middle" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif"
+          font-size="33" letter-spacing="-1.2" font-weight="700">배출구</text>
+    <path d="M147 35H156V48H164L151 62L138 48H147Z"/>
+  </g>
+</svg>

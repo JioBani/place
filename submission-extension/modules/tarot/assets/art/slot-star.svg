@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>두 초승달이 감싸는 여덟 갈래 별</title>
+  <defs>
+    <g id="crescent">
+      <path fill="#e4a85d" d="M86 25C-2 53-1 146 86 175C-19 163-18 39 86 25Z"/>
+      <path fill="#ffdc93" d="M86 25Q19 42 17 99Q18 156 86 175C-2 146-1 53 86 25Z"/>
+      <path fill="#e3ab64" d="M46 70L81 83L59 61L81 72L71 44L88 70L90 90L62 89ZM46 130L81 117L59 139L81 128L71 156L88 130L90 110L62 111Z"/>
+      <path fill="#ffdb8c" d="M32 100Q43 98 44 84Q45 98 55 100Q45 102 44 116Q43 102 32 100Z"/>
+    </g>
+    <path id="star" d="M100 8L110 78L145 55L122 90L170 100L122 110L145 145L110 122L100 192L90 122L55 145L78 110L30 100L78 90L55 55L90 78Z"/>
+  </defs>
+  <use href="#crescent"/>
+  <use href="#crescent" transform="translate(200) scale(-1 1)"/>
+  <use href="#star" fill="#efb565" stroke="#2e1120" stroke-width="6"/>
+  <path fill="#ffe6ab" d="M100 8L100 100L110 78ZM145 55L100 100L122 90ZM170 100H100L122 110ZM145 145L100 100L110 122ZM100 192V100L90 122ZM55 145L100 100L78 110ZM30 100H100L78 90ZM55 55L100 100L90 78Z"/>
+  <path fill="#703428" d="M100 69L108 92L131 100L108 108L100 131L92 108L69 100L92 92Z"/>
+  <path fill="#fff3c2" d="M100 85L104 96L115 100L104 104L100 115L96 104L85 100L96 96Z"/>
+</svg>

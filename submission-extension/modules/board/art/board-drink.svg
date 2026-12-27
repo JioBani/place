@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360" stroke="#193850" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="none">
+  <title>두근두근 마블 · 술자리</title>
+  <desc>거품이 넘치는 맥주잔과 고양이 말, 청록색 주사위가 호박색 말판에 모였어요.</desc>
+
+  <g id="mat">
+    <path fill="#b95728" d="M16 305 87 78H454L524 306V318Q524 333 503 333L34 333Q14 333 16 305Z"/>
+    <path fill="#efae3d" d="M84 85Q88 73 104 73H435Q451 73 455 85L523 303Q529 321 506 321L30 321Q11 321 17 302Z"/>
+    <path stroke="#fff1ac" stroke-width="3.3" d="M96 85H444L512 309H28Z"/>
+    <g id="track" stroke-linecap="butt">
+      <path d="M64 273H401C469 273 459 191 394 191H142C85 191 99 120 157 120H411" stroke-width="58"/>
+      <path d="M70 273H401C469 273 459 191 394 191H142C85 191 99 120 157 120H405" stroke="#fff2cb" stroke-width="47"/>
+      <path stroke="#64beb0" stroke-width="47" d="M137 273H207M279 273H349M269 191H332M156 120H211M327 120H383"/>
+      <path stroke="#ffcf62" stroke-width="47" d="M70 273H137M206 273H279M394 191Q420 191 435 207M142 191H205M211 120H269"/>
+      <path stroke-width="4.6" d="M137 247V300M207 247V300M279 247V300M349 247V300M401 247V300M420 233L472 230M394 164V217M332 164V217M269 164V217M205 164V217M142 164V217M132 160L82 151M156 93V147M211 93V147M269 93V147M327 93V147M383 93V147"/>
+    </g>
+    <g id="print" fill="#193850" stroke="none">
+      <path d="M85 268H102V258L121 273 102 288V278H85ZM225 268H242V258L261 273 242 288V278H225ZM323 185H307V176L288 191 307 206V197H323Z"/>
+      <path d="M169 254L174 266 187 267 177 276 179 289 168 282 156 289 159 276 149 267 162 266ZM312 254L317 266 330 267 320 276 322 289 311 282 299 289 302 276 292 267 305 266Z" fill="#b94c22"/>
+    </g>
+  </g>
+
+  <g id="cat">
+    <ellipse cx="318" cy="167" rx="74" ry="16" stroke="none" fill="#83411a" fill-opacity=".31"/>
+    <g transform="translate(220 6) scale(1.74) rotate(3 50 92)" fill="#ffb441" stroke="#193850" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#da6329" d="M13 77Q13 65 50 65T87 77V82C87 97 13 97 13 82Z"/>
+      <ellipse cx="50" cy="76" rx="37" ry="10" stroke-width="3.5"/>
+      <path d="M19 36L20 13Q20 4 27 9L41 19Q50 17 59 19L73 9Q80 4 80 13L81 36C93 61 77 77 50 77S7 61 19 36Z"/>
+      <path d="M26 30L27 17L36 24ZM74 30L73 17L64 24Z" fill="#ff8466" stroke="none"/>
+      <path d="M44 25L45 30M56 25L55 30" stroke="#d96526"/>
+      <path d="M25 58Q50 43 75 58L71 69Q50 81 29 69Z" fill="#fff2d9" stroke="none"/>
+      <path d="M35 46V49M61 45L68 48L61 50" stroke-width="6"/>
+      <path d="M43 56Q46 62 50 56Q54 62 57 56" fill="none" stroke-width="3.2"/>
+      <path d="M26 55H31M69 55H74" stroke="#ef7657"/>
+      <path d="M27 73C27 64 41 65 41 74C41 82 27 82 27 73ZM59 74C59 65 73 64 73 73C73 82 59 82 59 74Z" stroke-width="3.5"/>
+    </g>
+  </g>
+  <ellipse cx="181" cy="179" rx="57" ry="13" stroke="none" fill="#83411a" fill-opacity=".26"/>
+  <g id="beer" transform="translate(150 93) rotate(-13)" stroke-width="7">
+    <path fill="#fff1d1" fill-rule="evenodd" d="M-35 -13H-64Q-85-13-85 6V36Q-85 57-64 57H-35ZM-42 3H-62Q-69 3-69 11V34Q-69 42-62 42H-42Z"/>
+    <path fill="#fff6da" d="M-49-33H49V78Q49 90 38 90H-38Q-49 90-49 78Z"/>
+    <path fill="#ffb632" d="M-40-28H40V72Q40 78 34 78H-34Q-40 78-40 72Z" stroke="none"/>
+    <path fill="#e76e1d" d="M24-10H40V72Q40 78 34 78H-34Q-40 78-40 72V62Q18 74 24 46Z" stroke="none"/>
+    <path d="M-24 6V51M-5 22V57" stroke="#fff6d6" stroke-width="8"/>
+    <path d="M-48-27C-66-28-65-57-45-57Q-37-77-14-69Q0-77 15-67Q34-72 43-52C65-53 65-24 46-23Q38-19 32-26V-8C32 8 11 7 11-7V-27Q-3-20-11-28Q-29-15-48-27Z" fill="#fff9eb"/>
+    <path d="M-66-77-76-88M-50-83-53-91M-77-63-90-66"/>
+  </g>
+  <g id="die" transform="translate(424 251) rotate(14) scale(1.03)">
+    <ellipse cx="8" cy="55" rx="61" ry="13" stroke="none" fill="#4c211b" fill-opacity=".26"/>
+    <path fill="#117771" d="M-65 -32Q-66 -42 -55 -46L-15 -64Q-10 -67 0 -64L55 -47Q65 -44 65 -33V24Q65 34 56 39L15 63Q9 67 0 64L-55 43Q-65 39 -65 27Z"/>
+    <path fill="#124851" stroke="none" d="M10 -13 62 -39 62 27Q62 33 54 37L14 60 10 62Z"/>
+    <path fill="#37a798" d="M-63 -39Q-62 -43 -55 -46L-15 -64Q-10 -67 0 -64L55 -47Q62 -45 64 -40L17 -16Q8 -11 -1 -15Z"/>
+    <path d="M8 -13V63" stroke-width="5"/>
+    <g stroke="none" fill="#fff5d5">
+      <g transform="matrix(.97 .34 0 1 -29 14)">
+        <circle cx="-18" cy="-18" r="6.6"/><circle cx="18" cy="-18" r="6.6"/>
+        <circle r="6.6"/><circle cx="-18" cy="18" r="6.6"/><circle cx="18" cy="18" r="6.6"/>
+      </g>
+      <g transform="matrix(.75 .25 -.7 .34 0 -39)">
+        <circle cx="-19" cy="-19" r="8"/><circle cx="19" cy="-19" r="8"/>
+        <circle cx="-19" cy="19" r="8"/><circle cx="19" cy="19" r="8"/>
+      </g>
+    </g>
+    <ellipse transform="matrix(.8 -.41 0 1 37 11)" rx="16" ry="15" fill="#fff5d5" stroke="none"/>
+  </g>
+</svg>

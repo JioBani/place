@@ -1,0 +1,122 @@
+[
+  {
+    "file": "shuffle.ogg",
+    "creator": "Kenney Vleugels",
+    "url": "https://github.com/rowink/CC0-Sounds-Web/tree/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio",
+    "download": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/Audio/cardShuffle.ogg",
+    "original": "Audio/cardShuffle.ogg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidenceUrl": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/License.txt",
+    "evidence": "The download field identifies the actual source, a pinned rowink/CC0-Sounds-Web mirror. Its unedited file matches the official Casino Audio 1.1 archive entry byte for byte. Both bundled License.txt files credit Kenney Vleugels and specify CC0 1.0. sourceSha256 covers the original, sha256 the processed game audio.",
+    "processing": "0.06 to 2.14 s, fade in 5 ms, fade out 40 ms, gain -0.92 dB, stereo 48 kHz Vorbis q6",
+    "sourceSha256": "96c84883a30845ede723a4cf2e8369e9837e7dd4e0d4eb0212b0a7ed21b0f544",
+    "sha256": "f843dc6422e15c5312876e50e5b4f99c80447eb37d9005fdc8309e9b7fc6fbc0",
+    "scenes": [
+      "두 묶음 섞기"
+    ],
+    "publisherUrl": "https://kenney.nl/assets/casino-audio",
+    "officialVerification": {
+      "page": "https://kenney.nl/assets/casino-audio",
+      "downloadInstructions": "Download > Continue without donating... (expiring link)",
+      "version": "1.1",
+      "archive": "kenney_casino-audio.zip",
+      "archiveSha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18",
+      "entry": "Audio/card-shuffle.ogg",
+      "entrySha256": "96c84883a30845ede723a4cf2e8369e9837e7dd4e0d4eb0212b0a7ed21b0f544",
+      "licenseEntry": "License.txt",
+      "licenseSha256": "3d9c53acb6e236d760da14030f54bc53e1d8c2599f78470c36b96fddcde09221",
+      "licenseCopy": "Kenney-Casino-Audio-1.1-License.txt"
+    }
+  },
+  {
+    "file": "brush1.ogg",
+    "creator": "Kenney Vleugels",
+    "url": "https://github.com/rowink/CC0-Sounds-Web/tree/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio",
+    "download": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/Audio/cardSlide4.ogg",
+    "original": "Audio/cardSlide4.ogg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidenceUrl": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/License.txt",
+    "evidence": "The download field identifies the actual source, a pinned rowink/CC0-Sounds-Web mirror. Its unedited file matches the official Casino Audio 1.1 archive entry byte for byte. Both bundled License.txt files credit Kenney Vleugels and specify CC0 1.0. sourceSha256 covers the original, sha256 the processed game audio.",
+    "processing": "0.012 to 0.245 s, fade in 5 ms, fade out 40 ms, gain -1.26 dB, stereo 48 kHz Vorbis q6",
+    "sourceSha256": "b9c82bcdbe6b7d00a06e2546bd2683a9ab082ca5fd090a42882f33eddd925b7f",
+    "sha256": "d81d9579f3cfed1ec402f65b36db8fd59c01ddb7eba38a4552788c1e8b6b5754",
+    "scenes": [
+      "나·관계 카드 놓기"
+    ],
+    "publisherUrl": "https://kenney.nl/assets/casino-audio",
+    "officialVerification": {
+      "page": "https://kenney.nl/assets/casino-audio",
+      "downloadInstructions": "Download > Continue without donating... (expiring link)",
+      "version": "1.1",
+      "archive": "kenney_casino-audio.zip",
+      "archiveSha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18",
+      "entry": "Audio/card-slide-4.ogg",
+      "entrySha256": "b9c82bcdbe6b7d00a06e2546bd2683a9ab082ca5fd090a42882f33eddd925b7f",
+      "licenseEntry": "License.txt",
+      "licenseSha256": "3d9c53acb6e236d760da14030f54bc53e1d8c2599f78470c36b96fddcde09221",
+      "licenseCopy": "Kenney-Casino-Audio-1.1-License.txt"
+    }
+  },
+  {
+    "file": "brush2.ogg",
+    "creator": "Kenney Vleugels",
+    "url": "https://github.com/rowink/CC0-Sounds-Web/tree/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio",
+    "download": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/Audio/cardSlide5.ogg",
+    "original": "Audio/cardSlide5.ogg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidenceUrl": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/License.txt",
+    "evidence": "The download field identifies the actual source, a pinned rowink/CC0-Sounds-Web mirror. Its unedited file matches the official Casino Audio 1.1 archive entry byte for byte. Both bundled License.txt files credit Kenney Vleugels and specify CC0 1.0. sourceSha256 covers the original, sha256 the processed game audio.",
+    "processing": "0.085 to 0.25 s, fade in 5 ms, fade out 40 ms, gain -0.92 dB, stereo 48 kHz Vorbis q6",
+    "sourceSha256": "8638ab0c17f029aded0e27a4f9b9bb9f8c621b19a6e9975e855cb40ea63e2201",
+    "sha256": "314ce114e32f1acbdc01bc04579b0847e0b51e214df5f5ddfba1999be04da97d",
+    "scenes": [
+      "상대 카드 놓기"
+    ],
+    "publisherUrl": "https://kenney.nl/assets/casino-audio",
+    "officialVerification": {
+      "page": "https://kenney.nl/assets/casino-audio",
+      "downloadInstructions": "Download > Continue without donating... (expiring link)",
+      "version": "1.1",
+      "archive": "kenney_casino-audio.zip",
+      "archiveSha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18",
+      "entry": "Audio/card-slide-5.ogg",
+      "entrySha256": "8638ab0c17f029aded0e27a4f9b9bb9f8c621b19a6e9975e855cb40ea63e2201",
+      "licenseEntry": "License.txt",
+      "licenseSha256": "3d9c53acb6e236d760da14030f54bc53e1d8c2599f78470c36b96fddcde09221",
+      "licenseCopy": "Kenney-Casino-Audio-1.1-License.txt"
+    }
+  },
+  {
+    "file": "flip2.ogg",
+    "creator": "Kenney Vleugels",
+    "url": "https://github.com/rowink/CC0-Sounds-Web/tree/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio",
+    "download": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/Audio/cardShove3.ogg",
+    "original": "Audio/cardShove3.ogg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidenceUrl": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/d1ec58d4340219a8c0f6b1e3b10a6738ff57478f/public/sounds/kenney_casinoaudio/License.txt",
+    "evidence": "The download field identifies the actual source, a pinned rowink/CC0-Sounds-Web mirror. Its unedited file matches the official Casino Audio 1.1 archive entry byte for byte. Both bundled License.txt files credit Kenney Vleugels and specify CC0 1.0. sourceSha256 covers the original, sha256 the processed game audio.",
+    "processing": "0.09 to 0.43 s, fade in 5 ms, fade out 40 ms, gain -2.29 dB, stereo 48 kHz Vorbis q6",
+    "sourceSha256": "399520d483a1466fcaa850b9c407b4edbd5c7f0cbdf17e84dea12e9636326d0d",
+    "sha256": "aef81bac9fd0d800f663b100fc9da286cd70b7f025af76c5d050aab972185e9e",
+    "scenes": [
+      "처음 뒤집기"
+    ],
+    "publisherUrl": "https://kenney.nl/assets/casino-audio",
+    "officialVerification": {
+      "page": "https://kenney.nl/assets/casino-audio",
+      "downloadInstructions": "Download > Continue without donating... (expiring link)",
+      "version": "1.1",
+      "archive": "kenney_casino-audio.zip",
+      "archiveSha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18",
+      "entry": "Audio/card-shove-3.ogg",
+      "entrySha256": "399520d483a1466fcaa850b9c407b4edbd5c7f0cbdf17e84dea12e9636326d0d",
+      "licenseEntry": "License.txt",
+      "licenseSha256": "3d9c53acb6e236d760da14030f54bc53e1d8c2599f78470c36b96fddcde09221",
+      "licenseCopy": "Kenney-Casino-Audio-1.1-License.txt"
+    }
+  }
+]

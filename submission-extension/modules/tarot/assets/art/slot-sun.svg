@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>해의 금실 문양</title>
+  <defs>
+    <g id="rays">
+      <path fill="#df9b52" d="M91 55Q98 30 100 4Q102 30 109 55ZM122 57C134 39 119 34 135 18C129 34 148 39 133 65Z"/>
+      <path fill="#ffe1a2" d="M91 55Q98 30 100 4L99 51ZM122 57C134 39 119 34 135 18C126 34 141 40 128 58Z"/>
+      <path fill="#e1ad66" d="M110 45l6-16-1 17Zm31 16 14-9-11 13Z"/>
+    </g>
+    <g id="quarter">
+      <use href="#rays"/>
+      <use href="#rays" transform="rotate(45 100 100)"/>
+    </g>
+  </defs>
+  <g id="corona">
+    <use href="#quarter"/>
+    <use href="#quarter" transform="rotate(90 100 100)"/>
+    <use href="#quarter" transform="rotate(180 100 100)"/>
+    <use href="#quarter" transform="rotate(270 100 100)"/>
+  </g>
+  <circle cx="100" cy="100" r="47" fill="#2b1420" stroke="#f4c67a" stroke-width="4"/>
+  <circle cx="100" cy="100" r="40" fill="#e9b169"/>
+  <path fill="#ffdf98" d="M64 115a40 40 0 0 1 72-35Q123 67 108 73C100 87 117 95 117 103L108 107L114 114L111 117L114 121L108 130Q78 134 64 115Z"/>
+  <g id="face" fill="#411d23">
+    <path d="M68 95Q81 79 98 90Q111 80 129 90C112 85 106 91 109 96L116 104Q111 111 102 108L110 104L104 97Q100 84 68 95Z"/>
+    <path d="M70 97Q84 105 95 96Q85 114 70 97ZM113 95Q122 100 132 93Q123 107 113 95ZM89 114Q102 118 117 112Q106 126 89 114Z"/>
+    <path d="M94 78Q101 77 103 68Q105 77 112 78Q105 79 103 87Q101 79 94 78Z"/>
+  </g>
+</svg>

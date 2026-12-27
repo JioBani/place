@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360">
+  <defs>
+    <filter id="flecks" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="23" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <pattern id="paper" patternUnits="userSpaceOnUse" width="144" height="144">
+      <rect width="144" height="144" filter="url(#flecks)"/>
+    </pattern>
+    <path id="heart" d="M0 13C-4 10-15 3-15-4A8 8 0 0 1 0-8A8 8 0 0 1 15-4C15 3 4 10 0 13Z"/>
+  </defs>
+  <rect width="540" height="360" rx="22" fill="#fffaf0"/>
+  <g transform="translate(270 32)" fill="#d92e40">
+    <use href="#heart" transform="rotate(-7) scale(1.02)"/>
+    <path d="M-24-8l3 2m-7 4h5m-3 6 4-1m46-11-3 2m7 4h-5m3 6-4-1" fill="none" stroke="#f55f55" stroke-linecap="round" stroke-width="2.8"/>
+  </g>
+  <g transform="translate(270 330) scale(.65)">
+    <use href="#heart" x="-9" fill="#ff9986"/>
+    <use href="#heart" x="9" fill="#e53440"/>
+  </g>
+  <rect width="540" height="360" rx="22" fill="url(#paper)" opacity="0.155"/>
+</svg>

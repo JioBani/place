@@ -1,0 +1,66 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>두 잔을 부딪치며 건배</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .glass {transform-origin:137px 157px;animation: toast 1.04s both}
+      .drops {transform-origin:200px 91px;animation: splash .68s .39s both}
+      .marks {transform-origin:200px 140px;animation: print .5s .4s both}
+      @keyframes toast {
+        0% {transform:translate(-75px,32px) rotate(-13deg);opacity:0}
+        24% {opacity:1}
+        39% {transform:translate(3px,-5px) rotate(2deg)}
+        53% {transform:translate(-8px,2px) rotate(-3deg)}
+        72% {transform:translate(-3px,0px) rotate(-1deg)}
+      }
+      @keyframes splash {
+        from {opacity:0;transform:translateY(23px) scale(.1)}
+        55% {opacity:1;transform:translateY(-4px) scale(1.05)}
+      }
+      @keyframes print {
+        from {opacity:0;transform:scale(.72)}
+        60% {opacity:1;transform:scale(1.05)}
+      }
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#c4452d"/>
+      <circle cx="5" cy="5" r="1.35" fill="#c4452d"/>
+    </pattern>
+    <g id="mug" transform="rotate(13 137 157)" stroke="#193850" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#f7edd5" fill-rule="evenodd" d="M98 110H76Q48 110 48 137V169Q48 196 74 196H99ZM94 126H77Q64 126 64 138V168Q64 180 77 180H94Z"/>
+      <path fill="#f7edd5" d="M89 88H184V214Q184 224 175 224H99Q89 224 89 214Z"/>
+      <path fill="#e5a23b" stroke="none" d="M99 100H174V201Q174 207 168 207H105Q99 207 99 201Z"/>
+      <path fill="url(#dots)" stroke="none" d="M99 113H118V181Q118 199 174 190V207H99Z"/>
+      <path d="M110 131V180M123 163V189M161 141V188" stroke="#fff4dd" stroke-width="6"/>
+      <path d="M100 214H172" stroke-width="3"/>
+      <g fill="#fff4dd" stroke="none">
+        <circle cx="139" cy="137" r="5"/><circle cx="149" cy="152" r="3"/>
+        <circle cx="135" cy="165" r="3"/><circle cx="145" cy="179" r="4"/>
+      </g>
+      <path fill="#fff4dd" d="M86 91Q81 73 100 69C106 49 131 49 140 64Q158 54 170 71Q190 70 188 94Q187 104 171 104V118C171 131 153 130 153 118V105Q139 112 129 104Q118 117 102 105Q87 108 86 91Z"/>
+      <path d="M99 85Q101 78 109 78Q112 67 121 68" stroke-width="3"/>
+    </g>
+    <g id="cheer" stroke-linecap="round">
+      <path stroke="#c4452d" stroke-width="6" d="M76 83L44 61M63 95L34 90M87 69L76 47"/>
+      <path stroke="#193850" stroke-width="4" d="M46 189L21 200M55 204L42 217"/>
+      <path fill="#207268" d="M33 125L14 118 12 128 32 131Z"/>
+      <circle cx="36" cy="156" r="5" fill="#c4452d"/>
+      <path fill="#c4452d" d="M176 46Q148 35 159 27Q169 20 176 46"/>
+    </g>
+  </defs>
+  <g class="marks">
+    <use href="#cheer"/>
+    <use href="#cheer" transform="translate(400 0) scale(-1 1)"/>
+  </g>
+  <g class="glass"><use href="#mug"/></g>
+  <g transform="translate(400 0) scale(-1 1)">
+    <g class="glass"><use href="#mug"/></g>
+  </g>
+  <g class="drops" fill="#c4452d">
+    <path d="M200 61C188 44 174 38 180 26Q188 13 200 27Q212 13 220 26C226 38 212 44 200 61Z"/>
+    <circle cx="139" cy="32" r="5" fill="#e5a23b"/>
+    <circle cx="263" cy="29" r="6" fill="#e5a23b"/>
+    <path d="M200 228L196 206H204ZM186 224L180 219 191 205ZM214 224L209 205 220 219Z"/>
+  </g>
+</svg>

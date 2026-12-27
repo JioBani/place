@@ -1,0 +1,729 @@
+/* 펀치머신 화면의 모양. HTML은 index.js의 markup에 있다. */
+@import "../picker.css";
+
+/* 기본값. 색은 --ink(외곽선)와 --cream(글자), 선 굵기는 --line으로 맞춘다.
+   cqw는 무대(#stage) 폭의 1%다. 게임 화면은 cqw로 적어 무대와 함께 커지고 작아진다. */
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+:host {
+  --ink: #1d1b32;
+  --cream: #ffe3b6;
+  --line: clamp(1.6px, 0.4cqw, 5px);
+  display: block;
+  height: 100%;
+  color: var(--cream);
+  font:
+    16px Pretendard,
+    "Malgun Gothic",
+    sans-serif;
+  letter-spacing: -0.035em;
+}
+main {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #19243f;
+  overflow: hidden;
+}
+button,
+header {
+  display: flex;
+  align-items: center;
+}
+button {
+  justify-content: center;
+  letter-spacing: inherit;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+  font-weight: 800;
+}
+button:focus-visible {
+  outline: 3px solid #fff0bd;
+  outline-offset: 4px;
+}
+button:disabled {
+  opacity: 0.54;
+  cursor: default;
+}
+
+/* 머리글 */
+header {
+  height: clamp(56px, 9vh, 90px);
+  padding: 0 2vw;
+  gap: 10px;
+}
+h1 {
+  font-size: clamp(18px, 2.4vh, 26px);
+  margin: 0 auto 0 0;
+  color: #ffedd4;
+}
+#mute {
+  height: clamp(38px, 5.4vh, 54px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #3e527b;
+  border: 2px solid #12172e;
+  box-shadow:
+    inset 1px 2px #7586a6,
+    0 3px #101529;
+  font-size: 21px;
+}
+#mute:hover {
+  background: #a03a3e;
+}
+svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#mute[aria-pressed="true"] .wave,
+#mute[aria-pressed="false"] .silent {
+  display: none;
+}
+
+/* 무대. 가로세로 비율은 기기 그림과 같은 3:2다. */
+#room {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+  padding-bottom: 2vh;
+}
+#stage {
+  width: min(100cqw, 150cqh);
+  aspect-ratio: 3/2;
+  position: relative;
+  container-type: inline-size;
+  overflow: hidden;
+  outline: 0;
+  background: #283a60;
+  color: var(--ink);
+  border-radius: 16px;
+  user-select: none;
+  touch-action: none;
+  isolation: isolate;
+}
+#stage:after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: url(finish.webp) 0/46% auto;
+  mix-blend-mode: overlay;
+  opacity: 0.2;
+  z-index: 4;
+}
+#stage > div,
+#stage > .art,
+#dial {
+  position: absolute;
+  pointer-events: none;
+}
+#case,
+#dial {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+/* 돌아가기 버튼. 왼쪽 사격 부스에 걸린 표지판처럼 보이게 한다. */
+#back {
+  position: absolute;
+  z-index: 3;
+  left: 1.25%;
+  top: 16.3%;
+  translate: 0 -50%;
+  width: 20.5cqw;
+  min-width: 80px;
+  height: max(44px, 6.5cqw);
+  background: transparent;
+  touch-action: manipulation;
+}
+#back span {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: max(23px, 5.15cqw);
+  gap: 0.72cqw;
+  rotate: -1.5deg;
+  pointer-events: none;
+  white-space: nowrap;
+  font-size: clamp(12px, 2.62cqw, 28px);
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  color: #39223a;
+  background: #ffda94;
+  border: max(1.5px, 0.33cqw) solid #251b36;
+  border-radius: 0.9cqw;
+  box-shadow:
+    inset 0 0.3cqw #fff1c3,
+    inset 0 -0.3cqw #de915d,
+    0 0.36cqw #321f41;
+}
+#back span::before,
+#back span::after {
+  content: "";
+  position: absolute;
+  width: 0.55cqw;
+  aspect-ratio: 1;
+  background: #9b674d;
+  border-radius: 50%;
+  box-shadow: 0 0.13cqw #fff2ca;
+}
+#back span::before {
+  left: 0.65cqw;
+}
+#back span::after {
+  right: 0.65cqw;
+}
+#back svg {
+  width: 3.65cqw;
+  height: auto;
+  fill: #c54941;
+  stroke: #432438;
+  stroke-width: 2.1;
+}
+#back:hover span {
+  background: #ffedb4;
+}
+#back:active span {
+  translate: 0 0.26cqw;
+  box-shadow:
+    inset 0 0.3cqw #de915d,
+    0 0.1cqw #321f41;
+}
+#back:focus-visible {
+  outline: none;
+}
+#back:focus-visible span {
+  outline: 3px solid #fff1bf;
+  outline-offset: 2px;
+}
+#stage.ready {
+  cursor: pointer;
+}
+
+/* 점수 전광판. --light는 켜진 숫자의 색이다. */
+.meter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7cqw;
+  left: 39.7%;
+  width: 14.9%;
+  height: 9%;
+  top: 8.5%;
+  font-size: clamp(10px, 1.92cqw, 20px);
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+  color: #ffebbb;
+  --light: #ffb076;
+}
+#high {
+  left: 55.7%;
+  width: 19%;
+  --light: #ffd98d;
+}
+.meter svg {
+  width: 9.7cqw;
+  min-width: 0;
+  height: 5.35cqw;
+  stroke: none;
+  fill: #483044;
+  background: #2a233a;
+  border: 0.3cqw solid #201c32;
+  border-radius: 0.68cqw;
+  padding: 0.4cqw;
+  box-shadow:
+    inset 0.15cqw 0.28cqw #19192b,
+    0 0.22cqw #ef7b61;
+}
+.lit {
+  fill: var(--light);
+}
+
+/* 샌드백. #hinge가 기기 지붕에 가리는 부분을 잘라 낸다.
+   bag.webp의 6열 5행 중 한 칸만 보이며, 칸은 index.js의 drawBag()이 고른다. */
+#hinge {
+  inset: 0;
+  clip-path: polygon(
+    0 20%,
+    42% 20%,
+    45% 22%,
+    48% 23.3%,
+    50% 23.5%,
+    52% 23.3%,
+    55% 22%,
+    58% 20%,
+    100% 20%,
+    100% 100%,
+    0 100%
+  );
+}
+#bag {
+  position: absolute;
+  width: 18%;
+  aspect-ratio: 450/740;
+  top: 14.15%;
+  left: 41%;
+  overflow: hidden;
+  transform-origin: 50% 23.88%;
+}
+#bag img {
+  display: block;
+  width: 600%;
+  height: 500%;
+}
+
+/* 글러브. 위치와 크기는 index.js의 drawGlove()가 정한다. */
+#glove {
+  left: 0;
+  top: 0;
+  width: 11.4%;
+  aspect-ratio: 230/294;
+  transform-origin: 50% 25%;
+  z-index: 1;
+}
+#glove > .art {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#current {
+  position: absolute;
+  inset: 0;
+}
+/* 얼굴이 손목 밴드와 엄지를 가리지 않게 파란 가죽 위에 둔다. */
+#current .face {
+  position: absolute;
+  left: 56%;
+  top: 33%;
+  transform: translate(-50%, -50%);
+  width: 52%;
+  --rim: max(1px, 0.22cqw);
+  box-shadow:
+    0 0 0 var(--rim) #ffdfa7,
+    0 0 0 calc(2 * var(--rim)) #232542;
+}
+
+/* 조준 안내. 만점 구간에서 .aligned, 자동 플레이에서 .cpu가 붙는다. */
+#guide {
+  inset: 0;
+}
+#guide svg {
+  width: 100%;
+  height: 100%;
+  stroke: #1f1b33;
+  stroke-width: 5;
+}
+#tap {
+  transform: translate(18px, -1px);
+  opacity: 0.92;
+}
+#rays,
+.cpu #tap {
+  display: none;
+}
+.aligned #mark {
+  transform: scale(0.78);
+}
+.aligned #tap {
+  transform: translate(5px, -14px);
+  opacity: 1;
+}
+.aligned #rays {
+  display: inline;
+}
+#stage.paused #insert :is(#token, #slot-light) {
+  animation-play-state: paused;
+}
+
+/* 동전 투입구 */
+#insert {
+  position: absolute;
+  left: 60.1%;
+  width: 15%;
+  top: 62.5%;
+  height: 19.4%;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.17cqw;
+  border-radius: 1.3cqw;
+  background: transparent;
+}
+#insert:disabled {
+  opacity: 1;
+}
+#insert span {
+  order: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5cqw;
+  width: 12.8cqw;
+  height: 3.35cqw;
+  flex: none;
+  white-space: nowrap;
+  color: #742b31;
+  background: #ffdb87;
+  border: 0.28cqw solid var(--ink);
+  border-radius: 0.53cqw;
+  font-size: 2.18cqw;
+  line-height: 1;
+  box-shadow:
+    inset 0 0.25cqw #fff0bc,
+    0 0.26cqw #682936;
+}
+#coin-slot {
+  width: 10.8cqw;
+  height: 8.64cqw;
+  stroke: var(--ink);
+  stroke-width: 5;
+  flex: none;
+}
+#token,
+#insert:disabled #slot-light {
+  opacity: 0;
+}
+#insert:disabled span {
+  background: #d9af7c;
+  box-shadow: inset 0 0.24cqw #aa724f;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #insert:enabled #slot-light {
+    animation: ready-light 2.6s ease-in-out 3;
+  }
+  #insert:disabled #token {
+    transform-origin: 100px 45px;
+    animation: feed 0.44s ease-in both;
+  }
+}
+@keyframes ready-light {
+  50% {
+    opacity: 0.52;
+  }
+}
+@keyframes feed {
+  0% {
+    opacity: 0;
+    transform: scale(0.75) rotate(-16deg);
+  }
+  20%,
+  42% {
+    opacity: 1;
+    transform: translateY(3px) rotate(-6deg);
+  }
+  78% {
+    opacity: 1;
+    transform: translateY(55px) scaleY(0.45);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(82px) scaleY(0.22);
+  }
+}
+
+/* 결과 점수판과 전송 안내 */
+#finish {
+  position: absolute;
+  left: 5%;
+  bottom: 8%;
+  width: 49%;
+  min-height: 36%;
+  max-height: 86%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65cqw;
+  padding: 1.3cqw 1.55cqw;
+  background: #252038;
+  color: #ffebcb;
+  border: var(--line) solid #ffcb87;
+  border-radius: 1.2cqw;
+  box-shadow:
+    0 0 0 var(--line) #762e39,
+    0 0 0 calc(2 * var(--line)) var(--ink),
+    0 1.2cqw 0 calc(2 * var(--line)) #16152a66,
+    inset 0 0.55cqw #17162a;
+  text-align: center;
+  font-size: clamp(11px, 1.9cqw, 19px);
+  font-weight: 700;
+  line-height: 1.3;
+  word-break: keep-all;
+}
+#finish-title {
+  display: flex;
+  align-items: center;
+  gap: 1.3cqw;
+  margin: 0;
+  font-size: clamp(16px, 3cqw, 32px);
+  color: #ffd38c;
+  letter-spacing: 0.04em;
+}
+#finish-title:before,
+#finish-title:after {
+  content: "";
+  width: 4.4cqw;
+  height: 0.55cqw;
+  border-block: max(1px, 0.2cqw) solid #c86a55;
+}
+#record {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25cqw;
+  width: 100%;
+  padding: 0.35cqw 0.7cqw;
+  background: #151426;
+  border-radius: 0.6cqw;
+  font-size: clamp(13px, 2.3cqw, 24px);
+}
+#final-score {
+  flex: none;
+  color: #ffb373;
+  font-size: clamp(16px, 3.1cqw, 32px);
+  font-variant-numeric: tabular-nums;
+}
+#receipt {
+  margin: 0;
+}
+#receipt:empty {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #finish {
+    animation: score-in 0.19s ease-out;
+  }
+  #stage.paused #finish {
+    animation-play-state: paused;
+  }
+  @keyframes score-in {
+    from {
+      opacity: 0;
+      transform: translateY(1.8cqw);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+#delivery {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 1cqw;
+}
+#delivery [role="status"] {
+  min-width: 0;
+  max-width: 100%;
+}
+#send-status {
+  font-size: clamp(13px, 2.25cqw, 24px);
+  color: #ffc388;
+}
+#send-detail {
+  display: block;
+  max-height: 4em;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+#delivery button,
+dialog button {
+  background: #cf4c44;
+  color: #fff2d6;
+  border: var(--line) solid var(--ink);
+  border-radius: 1.7cqw;
+  box-shadow:
+    inset 0.1cqw 0.33cqw #f37b62,
+    0 0.45cqw #943442,
+    0 0.76cqw var(--ink);
+}
+#delivery button {
+  min-height: 32px;
+  padding: 0.7cqw 2.2cqw;
+  margin-bottom: 1cqw;
+  font-size: clamp(13px, 2.1cqw, 22px);
+}
+
+/* 선택창. 공통 모양은 ../picker.css에 있고, 여기에는 펀치머신에만 필요한 부분을 둔다. */
+#picker {
+  outline: 0;
+}
+#pick-status {
+  position: absolute;
+  bottom: 1%;
+  margin: 0;
+  background: #fff1cf;
+  border: var(--ap-line);
+  border-radius: 1cqw;
+  padding: 0.45cqw 1.5cqw;
+  text-align: center;
+  font-size: clamp(12px, 2cqw, 18px);
+  color: #8b2735;
+}
+#pick-status:empty {
+  display: none;
+}
+#rival-list {
+  touch-action: pan-y;
+}
+#guest-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+#guest-entry button {
+  padding: 8px;
+  background: #e5a1aa;
+  color: #302139;
+}
+#guest-dialog button:focus-visible {
+  outline: 3px solid #1b5694;
+  outline-offset: 1px;
+}
+#close-guest {
+  width: 52%;
+  margin: 16px auto 4px;
+}
+#guest {
+  appearance: none;
+  min-width: 0;
+  width: 100%;
+  min-height: 43px;
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  padding: 0 6px;
+  background: #fff0cf;
+  box-shadow: inset 0 4px #d99c73;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  font-size: clamp(14px, 3cqw, 18px);
+  text-align: center;
+  user-select: text;
+}
+#guest::placeholder {
+  color: #785449;
+}
+#guest:focus {
+  outline: 0.42cqw solid #465e94;
+  outline-offset: 0.22cqw;
+}
+#insert:enabled:hover span,
+#delivery button:enabled:hover,
+dialog button:hover {
+  filter: brightness(1.12);
+  transform: translateY(-0.13cqw);
+}
+#insert:enabled:active span,
+#delivery button:enabled:active,
+dialog button:active {
+  transform: translateY(0.38cqw);
+}
+
+/* 글러브 손등의 얼굴. --photo-size는 원본 사진 크기이며 그보다 크게 늘리지 않는다. */
+.face {
+  --rim: 0.22cqw;
+  display: grid;
+  place-items: center;
+  width: 5.4cqw;
+  max-width: calc(var(--photo-size, 100cqw) + 2 * var(--rim));
+  aspect-ratio: 1;
+  flex: none;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #fff4cd;
+  border: var(--rim) solid var(--ink);
+}
+.face img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 0;
+}
+.face img[src$="/glove.svg"] {
+  object-fit: contain;
+  height: 86%;
+  transform: rotate(18deg);
+}
+b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 이름 입력창 */
+dialog {
+  width: min(460px, 93%);
+  background: #fadaaa;
+  color: #34233b;
+  border: 4px solid var(--ink);
+  border-radius: 24px;
+  padding: clamp(18px, 3vw, 32px);
+  box-shadow:
+    inset 0 6px #fff1cb,
+    inset -4px -5px #dfa277,
+    0 7px var(--ink);
+  font-weight: 600;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+dialog::backdrop {
+  background: #11152b96;
+}
+dialog h2 {
+  text-align: center;
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+dialog h2:before,
+dialog h2:after {
+  content: "★";
+  display: inline-block;
+  font-size: 0.7em;
+  margin: 0 12px;
+  color: #bc443d;
+}
+dialog button {
+  font-size: 16px;
+  padding: 9px 18px;
+  border-radius: 13px;
+  border-width: 3px;
+  box-shadow:
+    inset 0 3px #ffe7bc44,
+    0 3px var(--ink);
+}
+
+/* 무대가 좁을 때 */
+@container (max-width:570px) {
+  #insert {
+    left: 59.7%;
+    width: 15.8%;
+  }
+  #insert span {
+    width: 15.8cqw;
+    height: 4.2cqw;
+    font-size: min(3cqw, 13px);
+  }
+}

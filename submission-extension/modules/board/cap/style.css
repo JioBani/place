@@ -1,0 +1,304 @@
+/* 병뚜껑 꼬리치기 화면. 게임이 자기 Shadow DOM 안에서만 쓰므로 선택자가 다른 게임과 섞이지 않는다. */
+
+/* ── 글꼴과 전체 틀 ── */
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+:host {
+  display:block;width:100%;height:100%;font:600 16px Pretendard,"Malgun Gothic",sans-serif;
+  letter-spacing:-.035em;
+}
+/* 게임 칸 크기를 기준으로 삼아(cqw·cqh·cqmin) 확장 옆 패널과 넓은 화면에서 함께 쓴다. */
+main {
+  container-type:size;position:relative;isolation:isolate;overflow:hidden;display:flex;
+  flex-direction:column;align-items:center;width:100%;height:100%;background:#165077;
+  color:#fff8e6;user-select:none;
+}
+
+/* ── 배경: 탁자, 병, 잔, 젓가락 ── */
+/* 누를 수 없고 항상 게임 뒤에 깔린다. */
+#table,main::after,.bottle,.glass,.sticks {position:absolute;pointer-events:none;z-index:-1}
+#table {width:100%;height:100%;inset:0;object-fit:cover}
+.bottle {width:23cqmin;right:max(6cqmin,104px);top:-11cqmin;transform:rotate(23deg)}
+.glass {width:13cqmin;left:10cqmin;bottom:-6cqmin}
+/* 위아래를 어둡게 해 제목과 버튼이 읽히게 한다. */
+main::after {
+  content:"";inset:0;
+  background:linear-gradient(#00182e54,transparent 40%,transparent 62%,#00142760);
+}
+/* 젓가락 한 벌. i 하나가 한 짝이다. */
+.sticks {
+  width:42cqmin;left:-17cqmin;bottom:10cqh;transform:rotate(-49deg);
+  filter:drop-shadow(0 6px 4px #031220aa);
+}
+.sticks i {
+  display:block;height:1.55cqmin;min-height:7px;border-radius:4px 8px 8px 4px;
+  box-shadow:inset -2px 0 1px #eee8ce,inset -3px 0 1px #1c3348;
+  background:linear-gradient(94deg,#aab9b944,#fff3d645 25%,#05132633 54%,transparent 82%),linear-gradient(#404948,#e8edf0 7%,#fbfbe8 10%,#979f9f 24%,#c3cfce 45%,#bfc2bd 50%,#64707d 63%,#272d30 88%,#b6bfc3 96%,#4d4442);
+}
+.sticks i::after {
+  content:"";display:block;margin-left:auto;margin-right:2cqmin;width:5cqmin;height:100%;
+  background:repeating-linear-gradient(90deg,#02142866 0 1px,#fff9 1px 2px,transparent 2px 5px);
+}
+.sticks i+i {margin-top:1.2cqmin;transform:rotate(-1.7deg) translateX(-1cqmin)}
+
+/* ── 버튼과 입력칸 공통 ── */
+header,footer,button,form,#seats {display:flex;align-items:center}
+button,input {
+  font:inherit;letter-spacing:inherit;appearance:none;border:none;color:inherit;
+  border-radius:12px;padding:0 18px;height:48px;
+}
+button {
+  justify-content:center;cursor:pointer;background:#e7e0cf;
+  box-shadow:inset 0 1px #fffef3,0 3px #b9ad97;white-space:nowrap;font-weight:800;
+}
+button:hover {filter:brightness(1.08)}
+button:active {transform:translateY(2px);box-shadow:none}
+button:focus-visible,input:focus-visible {outline:3px solid #ffbe36;outline-offset:3px}
+button:disabled {opacity:.55;cursor:default}
+
+/* ── 위쪽 막대와 도움말 버튼 ── */
+header {position:relative;width:100%;padding:clamp(14px,3cqmin,30px);gap:14px}
+header button {
+  border-radius:50%;width:44px;height:44px;padding:0;color:#fffdf0;background:#0025356b;
+  box-shadow:inset 0 1px 1px #0005,0 1px #fff2;border:1px solid #e1f9ff55;
+}
+/* 도움말 버튼은 셸이 만든다. 고르기 창이 열리면 창 안으로 옮겨진다. */
+.tutorial-help {box-shadow:none}
+dialog>.tutorial-help {position:absolute;top:14px;right:12px}
+svg {width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+[aria-pressed=true] .off,[aria-pressed=false] .on {display:none}
+h1 {font-size:clamp(17px,2.45cqmin,25px);margin:0 auto 0 0;text-shadow:0 1px 3px #0c223a}
+
+/* ── 지금 차례와 결과 제목 ── */
+section {
+  position:relative;z-index:1;pointer-events:none;text-align:center;max-width:96%;
+  text-shadow:0 2px 3px #051e37a6;
+}
+#turn {
+  display:flex;margin:5px auto 7px;align-items:center;justify-content:center;
+  gap:clamp(10px,1.8cqmin,18px);
+}
+#turn .avatar {
+  width:clamp(44px,7.2cqmin,72px);font-size:clamp(20px,3cqmin,30px);border-color:#ffe1a2;
+  animation:arrive .44s ease-out both;
+}
+/* 아래 참가자 줄과 같은 사람은 같은 색으로 보인다. */
+#turn .avatar[data-seat="0"] {background:#11684c}
+#turn .avatar[data-seat="1"] {background:#ad4331}
+#turn .avatar[data-seat="2"] {background:#524981}
+#turn .avatar+strong {margin:0;animation:announce .44s ease-out both}
+strong {
+  display:block;font-size:clamp(28px,5cqmin,52px);font-weight:900;margin:.22em 0;
+  line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  letter-spacing:-.05em;
+}
+#help {font-size:clamp(13px,2cqmin,19px);color:#f1fafb;word-break:keep-all;min-height:1lh}
+
+/* ── 탁자 위의 병뚜껑과 꼬리 ── */
+article {position:relative;width:100%;flex:1;container-type:size;display:grid;place-items:center}
+/* 창을 닫으면 포커스가 탁자로 돌아온다. 테두리는 실제 버튼에만 보인다. */
+article:focus {outline:none}
+/* --ratio는 index.js가 탁자 좌표계의 가로세로 비율로 넣는다. */
+#stage {
+  position:relative;width:min(100cqw,calc(100cqh * var(--ratio)));
+  aspect-ratio:var(--ratio);touch-action:none;
+}
+/* 뚜껑과 꼬리를 한 묶음으로 두어 타격 때 함께 돌린다. 뚜껑이 꼬리 위에 보인다. */
+#assembly,#strip,#cap {position:absolute;pointer-events:none}
+#assembly {inset:0}
+#strip {z-index:1}
+#cap {z-index:2;filter:drop-shadow(2px 4px 2px #0315248c) drop-shadow(9px 15px 11px #05162fa6)}
+/* 게이지까지 포함한 탁자 전체가 하나의 투명한 버튼이다. */
+#strike {
+  position:absolute;inset:0;z-index:3;width:100%;height:100%;background:transparent;
+  box-shadow:none;filter:none;transform:none;touch-action:manipulation;
+}
+#strike:focus-visible {outline-offset:-4px}
+/* 게이지 자리를 비우려고 탁자를 조금 오른쪽으로 옮긴다. */
+.playing #stage {left:clamp(14px,2.4cqw,27px);width:min(95cqw,calc(100cqh * var(--ratio)))}
+
+/* ── 힘 게이지 ── */
+/* --power는 index.js가 넣는 힘(0~100%), --marker는 손잡이의 지름이다. */
+#power {
+  --power:0%;--marker:clamp(32px,4.7cqw,48px);position:absolute;z-index:2;
+  left:clamp(12px,3.2cqw,46px);top:50%;transform:translateY(-50%);display:grid;
+  justify-items:center;grid-template-rows:auto 1fr auto;width:calc(var(--marker) + 10px);
+  height:min(88cqh,390px);padding:10px 0;font-size:clamp(13px,1.8cqw,17px);font-weight:900;
+  text-shadow:0 1px 2px #051b2a;border:2px solid #c9c1a9;border-radius:40px;
+  background:linear-gradient(90deg,#0a2435,#164564 18%,#132f42 78%,#0b283e);
+  box-shadow:inset 0 2px 6px #041e2b,0 1px #6a7368,0 3px #8c9b99,2px 6px 10px #001d38a8;
+}
+#power>span:first-child {color:#ffd27d}
+#power>span:last-child {color:#b9ffdf}
+.rail {position:relative;width:100%;margin:calc(var(--marker)*.6) auto}
+.rail::before,.scale,.scale::after {content:"";position:absolute;inset:0;border-radius:14px}
+.rail::before {margin:0 12%;background:repeating-linear-gradient(0deg,#fdf8ec91 0 1px,transparent 1px 5%)}
+/* 색 띠. 위에서부터 강(빨강)·중(노랑)·약(초록)이다. */
+.scale {
+  width:26%;margin:0 auto;box-shadow:0 0 0 2px #071b29;overflow:hidden;
+  background:linear-gradient(#ff855d,#ffd269 33%,#75d39e 80%,#39a880);
+}
+/* 어두운 덮개를 힘만큼 올려 아래쪽 색만 드러낸다. */
+.scale::after {border-radius:0;background:#092030b0}
+.slider {position:absolute;inset:0;pointer-events:none}
+/* 덮개와 손잡이를 같은 값으로 옮긴다. transform만 바꿔 매 프레임 배치 계산을 피한다. */
+.scale::after,.slider {transform:translateY(calc(-1 * var(--power)));will-change:transform}
+/* 손잡이. 가운데에 힘이라고 적힌 병뚜껑 모양이다. */
+.needle {
+  position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);width:var(--marker);
+  aspect-ratio:1;border-radius:50%;
+  background:repeating-conic-gradient(#fff7d3 0deg 4deg,#817549 5deg 8deg,#c6ae75 9deg 12deg);
+  box-shadow:0 2px 4px #031523b5,0 0 0 1px #594c28;
+}
+.needle span {
+  display:grid;place-content:center;position:absolute;inset:7%;border-radius:50%;
+  background:linear-gradient(155deg,#16876e,#054934);
+  box-shadow:inset 0 0 0 2px #ecdca7,inset 0 2px 6px #0f2718;color:#fff2b5;
+}
+.needle span::before {content:"힘";font-size:clamp(13px,1.7cqw,17px)}
+.needle::after {
+  content:"";position:absolute;top:50%;right:-21%;transform:translateY(-50%);
+  border-block:6px solid transparent;border-left:9px solid #ffdf93;
+}
+/* 게이지가 멈추면 손잡이가 주황색이 된다. */
+.locked .needle span {
+  background:linear-gradient(155deg,#f37a39,#ba391c);
+  box-shadow:inset 0 0 0 2px #fff1bc,0 0 15px #ffe281;
+}
+
+/* ── 아래쪽 버튼과 참가자 줄 ── */
+footer {
+  position:relative;flex-wrap:wrap;justify-content:center;gap:clamp(10px,2cqmin,20px) 12px;
+  width:min(90%,680px);height:clamp(140px,19cqh,180px);align-content:center;
+  margin:0 auto 5cqh;
+}
+.playing footer {height:clamp(94px,12cqh,120px)}
+footer button {
+  border-radius:16px;gap:7px;width:min(46%,210px);height:clamp(46px,6.2cqmin,58px);
+  font-size:clamp(15px,2cqmin,19px);background:linear-gradient(#fffdf2,#ece2cd);
+  color:#103b52;box-shadow:inset 0 2px #fffeee,0 4px #baae98,0 10px 16px #00162775;
+}
+.primary {
+  color:#fffaf0;background:linear-gradient(#f5633e,#d53e21);
+  text-shadow:0 2px 2px #86271970;
+  box-shadow:inset 0 2px #ffab7c,0 4px #9d3218,0 10px 16px #00203263;
+}
+#choose.primary {width:min(76%,300px)}
+#seats {
+  flex:1 0 100%;justify-content:safe center;gap:clamp(7px,2cqmin,22px);padding:9px 5px 3px;
+  overflow:auto;scrollbar-width:none;
+}
+#seats>div {display:grid;justify-items:center;gap:6px;flex:none;min-width:clamp(54px,8cqmin,85px)}
+#seats>div>span:last-child {
+  font-size:clamp(14px,1.85cqmin,18px);text-shadow:0 1px 3px #031f32;overflow:hidden;
+  white-space:nowrap;text-overflow:ellipsis;max-width:14ch;
+}
+
+/* ── 프로필 표시 ── */
+.avatar {
+  display:grid;place-items:center;position:relative;flex:none;
+  width:clamp(42px,6cqmin,56px);aspect-ratio:1;color:#fff8dc;background:#11684c;
+  border-radius:50%;font-size:18px;overflow:hidden;border:3px solid #fffae8;
+  box-shadow:inset 0 2px 6px #002c3080,0 3px #acb3af,0 6px 8px #02182d70;
+}
+/* 사진이 없을 때의 바탕색. #turn .avatar[data-seat]의 세 색과 같은 순서여야 한다. */
+:nth-child(3n+2)>.avatar {background:#ad4331}
+:nth-child(3n)>.avatar {background:#524981}
+.avatar img {position:absolute;width:100%;height:100%;object-fit:cover}
+.active {color:#ffd772}
+.active .avatar {
+  outline:3px solid #ffc343;box-shadow:0 0 13px #ffb331bb;
+  animation:spotlight .45s ease-out both;
+}
+
+/* ── 차례가 바뀔 때의 움직임 ── */
+@keyframes spotlight {
+  0% {transform:scale(.9)}
+  50% {transform:scale(1.2)}
+  100% {transform:scale(1.1)}
+}
+@keyframes arrive {
+  0% {opacity:.3;transform:translateX(-12px) scale(.7)}
+  55% {opacity:1;transform:scale(1.13)}
+  100% {transform:scale(1)}
+}
+@keyframes announce {
+  0% {opacity:.45;transform:translateX(10px)}
+  52% {color:#ffde85;transform:scale(1.06)}
+  100% {opacity:1;transform:none}
+}
+/* 화면이 가려지면 CSS 움직임도 함께 멈춘다. */
+.paused * {animation-play-state:paused!important}
+
+/* ── 참가자 고르기 창 ── */
+dialog {
+  color:#143543;width:min(90%,420px);padding:26px;max-height:92%;overflow:auto;
+  background:linear-gradient(105deg,#fffef4,#f5efdd);border:1px solid #fffaec;
+  border-radius:18px;box-shadow:0 5px #d5c9b2,0 18px 32px #00142073;
+}
+dialog::backdrop {background:#00192ba8;backdrop-filter:blur(4px)}
+h2,p {margin:0 0 10px}
+p {font-size:14px;color:#42545b}
+#list {display:grid;gap:8px;max-height:38vh;overflow:auto;scrollbar-color:#6d898a transparent;padding:6px}
+#list:empty {display:none}
+#list+#done {margin-top:16px}
+#list button {
+  gap:10px;justify-content:flex-start;white-space:normal;word-break:break-all;
+  min-height:58px;height:auto;padding:6px 12px;
+}
+#list .avatar {width:40px;font-size:15px;box-shadow:none}
+#list button::after {
+  content:"";margin-left:auto;min-width:20px;border-radius:50%;background:#fff9e8;
+  height:20px;
+}
+/* 고른 사람 */
+#list [aria-pressed=true] {background:#195476;color:white;box-shadow:0 3px #10374f}
+#list [aria-pressed=true]::after {content:"✓";color:#165b43}
+form {gap:8px;margin:16px 0 20px}
+input {min-width:0;flex:1;background:#fffdf3;box-shadow:inset 0 1px 4px #805e384f}
+#done {width:100%}
+
+/* ── 화면 크기별 조정 ── */
+/* 좁거나 낮은 화면: 소품을 작게 해 버튼을 가리지 않게 한다. */
+@container (width<920px) or (height<650px) {
+  .sticks {
+    width:32cqmin;left:-12cqmin;bottom:calc(clamp(140px,19cqh,180px) + 5cqh - 9px);
+    transform:rotate(-12deg);
+  }
+  .glass {width:min(18cqw,9.5cqh);left:-7cqmin;bottom:-5cqmin}
+}
+/* 확장 옆 패널과 휴대폰 폭 */
+@container (width<520px) {
+  .playing #stage {left:6cqw;width:min(88cqw,calc(100cqh * var(--ratio)))}
+  #power {left:2.5cqw;height:min(82cqh,320px)}
+  strong {font-size:clamp(22px,6.5cqw,28px)}
+  #table {object-position:90% 50%}
+  footer {gap:12px 8px}
+  footer button {height:44px;padding:0 10px}
+  .bottle {width:min(26cqw,105px);top:max(-16cqw,-64px)}
+}
+/* 좁고 긴 화면 */
+@container (width<460px) and (height>750px) {
+  .sticks {transform:rotate(-30deg)}
+}
+/* 아주 낮은 화면: 게이지 손잡이를 줄인다. */
+@container (height<305px) {
+  #power {--marker:30px;padding:6px 0}
+}
+/* 낮은 화면: 제목과 버튼을 줄여 탁자 높이를 확보한다. */
+@container (height<650px) {
+  .glass {left:-2cqmin;bottom:-6cqmin}
+  .sticks {bottom:calc(100px + 4cqh);transform:rotate(-4deg) translateY(6px)}
+  header {padding:8px 12px}
+  header button {width:34px;height:34px}
+  footer {height:100px;gap:8px;margin-bottom:4cqh;flex-wrap:nowrap}
+  footer button {height:38px;padding:0 9px;width:auto}
+  #seats {flex:1;gap:5px}
+  #turn .avatar {width:36px;font-size:16px}
+  strong {font-size:22px}
+  .avatar {width:33px;font-size:14px}
+}
+/* 움직임 줄이기를 켠 사용자에게는 차례 강조 움직임을 끈다. */
+@media(prefers-reduced-motion:reduce) {
+  .active .avatar,#turn .avatar,#turn .avatar+strong {animation:none}
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 400" width="1024" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#191e49"/>
+      <stop offset=".92" stop-color="#242d66"/>
+    </linearGradient>
+    <path id="rays" d="M5 -17Q13 -85 38 -116C48 -127 62 -114 53 -103Q28 -75 5 -17Z
+      M17 -12Q60 -87 103 -80C120 -77 116 -59 103 -61Q65 -62 17 -12Z
+      M23 -3Q84 -36 132 -8C146 1 138 14 123 7Q85 -12 23 -3Z
+      M19 8Q91 18 113 60C119 74 102 80 95 66Q73 29 19 8Z
+      M8 16Q43 44 50 95C52 111 32 112 32 97Q29 58 8 16Z"/>
+    <g id="burst">
+      <use href="#rays"/>
+      <use href="#rays" transform="scale(-.96 .91)"/>
+    </g>
+  </defs>
+  <path fill="url(#sky) #242d66" d="M0 0H1024V400H0Z"/>
+  <g fill="#9c90e8" opacity=".76">
+    <use href="#burst" transform="translate(210 250) scale(.6 .54)"/>
+    <circle cx="119" cy="207" r="6"/>
+    <circle cx="281" cy="180" r="5"/>
+    <circle cx="313" cy="246" r="4"/>
+  </g>
+  <g fill="#ffc275">
+    <use href="#burst" transform="translate(743 174) rotate(-9) scale(.94 .88)"/>
+    <circle cx="576" cy="180" r="6"/>
+    <circle cx="633" cy="62" r="8"/>
+    <circle cx="893" cy="119" r="6"/>
+    <circle cx="845" cy="283" r="7"/>
+  </g>
+</svg>
