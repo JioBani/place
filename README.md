@@ -2,9 +2,9 @@
 
 대화하던 캐릭터와 오락실 게임, 타로, 보드게임을 함께 즐기는 Chrome 확장 프로그램입니다.
 
-![시연 영상 미리보기](docs/images/demo.webp)
+[![시연 영상 미리보기](docs/images/demo.webp)](https://youtu.be/fNg61eO2e4M)
 
-**시연 영상 전체 보기(3분 20초):** 〔유튜브 주소〕
+**[시연 영상 전체 보기(3분 20초)](https://youtu.be/fNg61eO2e4M)**
 
 ## 소개
 
