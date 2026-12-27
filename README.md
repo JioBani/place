@@ -65,4 +65,3 @@
 - `submission-extension/`: 확장 프로그램 전체 코드. 빌드 없이 그대로 실행됩니다.
 - `tests/`: 자동 검사
 - [개발 안내](docs/DEVELOPMENT.md): 폴더 구조, 메시지 전송 과정, 게임과 장소 추가 방법
-- [자료 출처와 이용 조건](submission-extension/SOURCES.md)
