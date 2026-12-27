@@ -4,6 +4,12 @@
   "name": "제타플레이스",
   "version": "1.0.0",
   "description": "제타에서 대화하던 캐릭터와 게임센터에 가고, 보드게임도 하고, 연애 타로도 봐요.",
+  "icons": {
+    "16": "assets/icon16.png",
+    "32": "assets/icon32.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
   "background": {"service_worker":"relay.js"},
   "content_scripts": [{
     "matches":["https://zeta-ai.io/*","https://frame.pingpong.ai/*"],
